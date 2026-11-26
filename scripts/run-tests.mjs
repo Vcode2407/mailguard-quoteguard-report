@@ -1,0 +1,17 @@
+import { spawnSync } from 'node:child_process';
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import { fileURLToPath } from 'node:url';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const tests=fs.readdirSync(path.join(root,'tests')).filter(name=>name.endsWith('.test.mjs')).map(name=>path.join('tests',name));
+const result=spawnSync(process.execPath,['--test','--test-concurrency=1','--test-reporter=tap',...tests],{cwd:root,encoding:'utf8'});
+const output=(result.stdout||'')+(result.stderr||'');
+fs.mkdirSync(path.join(root,'evidence'),{recursive:true});
+fs.writeFileSync(path.join(root,'evidence/unit-tests.txt'),output);
+const number=label=>Number(output.match(new RegExp(`# ${label} (\\d+)`))?.[1]||0);
+const files=['demo/mail-icons.js','demo/mail-refinement.css','extension/popup-refinement.css','extension/core/model-support.js','extension/core/reported-threat-context.js','demo/campus-cases.js','demo/realistic-cases.js','demo/showcase-cases.js','extension/core/definition-policy.js','extension/core/quote-guard-v3.js','extension/core/request-lexicon.js','extension/core/residual-policy.js','extension/core/conversation-agent.js','extension/core/local-language-router.js','extension/conversation-view.js','extension/privacy.html','extension/core/quote-guard.js','extension/quote-guard-view.js','demo/quote-cases.js','extension/core/request-passport.js','extension/core/passport-trust.js','extension/passport-collector.js','extension/passport-view.js','scripts/passport-fixtures.mjs','demo/passport.js','demo/passport.html','demo/passport.css','extension/core/request-audit.js','extension/request-audit-view.js','demo/college-cases.js','demo/mail.js','demo/mail.html','demo/mail.css','extension/core/sender-policy.js','demo/cases.js','extension/core/stress-test.js','extension/core/email-agent.js','extension/email-collector.js','extension/popup.js','extension/popup.html','extension/popup.css','extension/core/analyzer.js','extension/core/sources.js','extension/core/text-model.js','extension/core/model-data.js','extension/manifest.json',...tests];
+const hashes=Object.fromEntries(files.map(file=>[file,crypto.createHash('sha256').update(fs.readFileSync(path.join(root,file))).digest('hex')]));
+fs.writeFileSync(path.join(root,'evidence/unit-tests.json'),JSON.stringify({checkedAt:new Date().toISOString(),node:process.version,tests:number('tests'),passed:number('pass'),failed:number('fail'),exitCode:result.status,hashes},null,2));
+process.stdout.write(output);
+process.exitCode=result.status??1;

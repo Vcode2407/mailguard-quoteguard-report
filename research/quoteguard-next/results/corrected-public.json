@@ -1,0 +1,6595 @@
+{
+  "date": "2026-11-22",
+  "mode": "final",
+  "hashes": {
+    "research/quoteguard-next/protocol.json": "312e8d37e08ff30cf618f49f9e5668d9be527dc97cf30d5265f286ff537cbeb5",
+    "research/quoteguard-next/evaluate.mjs": "960b5def69039bdda8c89f290c95417b919587bddc3564529df4f3763306e100",
+    "research/quoteguard-next/extension/core/quote-guard-v3.js": "843cdae91059a4df3a2f53fb157801a0a24a6b5e78d7ea6c3483eb33d29ce944",
+    "research/quoteguard-next/extension/core/request-audit.js": "4368e9ed084cf4d63c3caa9a146269e283cf9c87a2a8ce677dce01ae6ea38eba",
+    "research/quoteguard-next/extension/core/email-agent.js": "da0e402ce81036eb587749c16e5b6b391692e6251c745aad6de3c96f9477f841",
+    "research/quoteguard-next/extension/core/model-data.js": "c9269e0f56b4ad519eef9cc06223e607a5bd37491d637a1db2108e4917c6e254",
+    "extension/core/email-agent.js": "3aeb5f55597b35d2b37dd66447d32f3b02480b4f309190aba828a89d474ed1c3",
+    "extension/core/quote-guard.js": "70c342e62aca8d33e72c18f1d3dfef41012f9ceaaeb0953ef22eff0f72135349",
+    "extension/core/model-data.js": "c9269e0f56b4ad519eef9cc06223e607a5bd37491d637a1db2108e4917c6e254",
+    "research/quoteguard-next/extension/collector.js": "b26d8d983a8590fa7a9c66d100aaa6be07622c36c6ef2ca5dc5bef5f247b0db0",
+    "research/quoteguard-next/extension/conversation-view.js": "98e5735427fa21ca248681d90717e3ff6337b33ee71d56b1a41f799084ffa87b",
+    "research/quoteguard-next/extension/core/analyzer.js": "69a174cd94e5e74a2addec7ca812669a66a49fbb20db387826b929cb4d73707d",
+    "research/quoteguard-next/extension/core/conversation-agent.js": "cb7678822c745595fc6cb2e9e19f624102df575fddf4f8b54b8f3e5a79789e62",
+    "research/quoteguard-next/extension/core/local-language-router.js": "5d4ac7f02727b8d1fea4cea6db3e23458517fdf1fb5bb57b4da1642e822df110",
+    "research/quoteguard-next/extension/core/passport-trust.js": "2e7fc95fdcb0ba947df90e3422c1709710fe71eab10573435590de0a42bb3c47",
+    "research/quoteguard-next/extension/core/quote-guard.js": "70c342e62aca8d33e72c18f1d3dfef41012f9ceaaeb0953ef22eff0f72135349",
+    "research/quoteguard-next/extension/core/request-passport.js": "b1123a5d2331a1d37cbb798fa0130255d33d556a4c203f2a879a2cb3fca740c9",
+    "research/quoteguard-next/extension/core/sender-policy.js": "90f627159310aa1cb96df12a07e3b33012c429e0aa1b3878f9aad6c8f331b0e5",
+    "research/quoteguard-next/extension/core/sources.js": "d4d4a312717a2bf3732f6e100e60c4d159e8c398310508becd11a1285c5162e3",
+    "research/quoteguard-next/extension/core/stress-test.js": "652d52c3bfac0f57ddb427bc78b213389b2f200b606046fe42af6c00030366df",
+    "research/quoteguard-next/extension/core/text-model.js": "8febd3727d31ad878ce62e3738afb5f64a8f6dd20848f17dc4a1a4976d17f581",
+    "research/quoteguard-next/extension/email-collector.js": "819702fde5c3a1009aa772ba60d227c891a79b87ffb71c1791d8c408c278336d",
+    "research/quoteguard-next/extension/manifest.json": "34043b00906c070c8a48c85ce568025c0c6d0849d6d84a57e7a372a943631aef",
+    "research/quoteguard-next/extension/passport-collector.js": "f28801e7de851ed33fb6105399a5b6cdd1efae4729f584069fabc466d0cc4be6",
+    "research/quoteguard-next/extension/passport-view.js": "dac015eb58c1904665f6273347f0044415b8deed32e2568e82785e9a9b607c93",
+    "research/quoteguard-next/extension/popup.css": "5bb8b49700a123a85e1f412a11e8977efda11b1633739d7c198ac13d202b1425",
+    "research/quoteguard-next/extension/popup.html": "4d4450d0e9128cc777777a7f879072a0f5ad47bf9a5e8a03b6a2f9d1611da4ce",
+    "research/quoteguard-next/extension/popup.js": "c13278bd1b1a87b14dff9711d4d30ff3f4c8e9d07ef30fab979b5bfe77fc22c5",
+    "research/quoteguard-next/extension/privacy.html": "51e30003d4a7cd7b8164d30b6acdd36a5a605a3a7911bb75755c2e4c13159fb8",
+    "research/quoteguard-next/extension/quote-guard-view.js": "24217410f43f6bb641c5163aa199538011865cd207a89e804a7ab48064e712e7",
+    "research/quoteguard-next/extension/request-audit-view.js": "8f7cea9c210f3ae3415e126bed8df7d171b410e961d11f434d0c76d1c2022810",
+    "research/quoteguard-next/extension/vendor/lucide.min.js": "ab85225ecc1daa2033607856f03dd2dabcbc08e2d260a5b97e17c690aa929766",
+    "research/quoteguard-next/extension/vendor/LUCIDE_LICENSE": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+    "research/quoteguard-next/prepare_public.py": "d542d39bae9f3ec9a0b093d0e95e8d33a30e5d1936046e6f94d2435adc740980",
+    "data/quoteguard-next/public.json": "049a1dc5877bd6e107d8c73e49c90b0975d1fdf0d089889691bda969f00f005b",
+    "research/quoteguard-study/dataset/constructed.json": "d918e238aa01f986cff87993c8292c0ff368f1f5cd6d1fb57249469aac8865c8",
+    "data/quoteguard-study/external.json": "254052bd9f01f0f443333df83f88b0a9f9ea25dac308986ecd1dd276a44af8a2",
+    "research/quoteguard-next/data-correction.json": "7bb03e6f00d4fc100b7485e532d091011231f661e9b40d070febce807cc97d93",
+    "research/quoteguard-next/prepare_public_corrected.py": "c651c76646d9cadd87c65de1c9302aac469e9f288d46ffbe0db865b2118ac99e",
+    "research/quoteguard-next/evaluate_corrected.mjs": "f46047d3457079f20c8d6ba7eb43d29e657513f92fb9ddf76bff072db646de53",
+    "data/quoteguard-next-corrected/public.json": "b2556856aebd07172067e9b60fe42b34386ebd27863960157576758e0fed31b9",
+    "research/quoteguard-next/dataset/corrected-manifest.json": "f06558ba87059a6b298220f763e98bffd7210da64c82ce23d182c86cda492c7f"
+  },
+  "summary": {
+    "correctedPublic": {
+      "original": {
+        "rows": 180,
+        "awarenessAlerts": 0,
+        "awarenessN": 0,
+        "activeFlagged": 0,
+        "activeHigh": 0,
+        "activeN": 0,
+        "ambiguousReview": 0,
+        "ambiguousN": 0,
+        "ordinaryAlerts": 0,
+        "ordinaryN": 0,
+        "pairedSuccess": 0,
+        "pairedN": 0,
+        "tp": 139,
+        "fn": 21,
+        "fp": 0,
+        "tn": 20
+      },
+      "candidate": {
+        "rows": 180,
+        "awarenessAlerts": 0,
+        "awarenessN": 0,
+        "activeFlagged": 0,
+        "activeHigh": 0,
+        "activeN": 0,
+        "ambiguousReview": 0,
+        "ambiguousN": 0,
+        "ordinaryAlerts": 0,
+        "ordinaryN": 0,
+        "pairedSuccess": 0,
+        "pairedN": 0,
+        "tp": 139,
+        "fn": 21,
+        "fp": 0,
+        "tn": 20
+      },
+      "v2": {
+        "rows": 180,
+        "awarenessAlerts": 0,
+        "awarenessN": 0,
+        "activeFlagged": 0,
+        "activeHigh": 0,
+        "activeN": 0,
+        "ambiguousReview": 0,
+        "ambiguousN": 0,
+        "ordinaryAlerts": 0,
+        "ordinaryN": 0,
+        "pairedSuccess": 0,
+        "pairedN": 0,
+        "tp": 136,
+        "fn": 24,
+        "fp": 0,
+        "tn": 20
+      },
+      "model": {
+        "rows": 180,
+        "awarenessAlerts": 0,
+        "awarenessN": 0,
+        "activeFlagged": 0,
+        "activeHigh": 0,
+        "activeN": 0,
+        "ambiguousReview": 0,
+        "ambiguousN": 0,
+        "ordinaryAlerts": 0,
+        "ordinaryN": 0,
+        "pairedSuccess": 0,
+        "pairedN": 0,
+        "tp": 135,
+        "fn": 25,
+        "fp": 0,
+        "tn": 20
+      }
+    }
+  },
+  "results": {
+    "correctedPublic": [
+      {
+        "id": "050f5c62d5167cd40a03cab4090f9ac97eb2be6dced32b0f93cb2fdb1de3f208",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "5a12d377e630fa1285e521fc3036bccf10e61149e71fca4925b588d4cf900d2c",
+        "cluster": "5a12d377e630fa1285e521fc3036bccf10e61149e71fca4925b588d4cf900d2c",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "pressure"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "pressure"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "pressure"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "7d0b85728fac0fe1d392902c9fba4db6b19c316d9d418328e4b1f344418c8793",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "c516634da66869a432134f75eb50e41a473a17d45c8d8e4794e051380dbd0b7d",
+        "cluster": "c516634da66869a432134f75eb50e41a473a17d45c8d8e4794e051380dbd0b7d",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "37b71ac2acc6b1ac809600384511e82c018004f0fef63e4fe30fa1c8a51666fb",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "a8e6e9b8b3a4552d8f2edeeaa81e581f6255c237f2b0ab72b2ff836d8863d2dc",
+        "cluster": "a8e6e9b8b3a4552d8f2edeeaa81e581f6255c237f2b0ab72b2ff836d8863d2dc",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "2d146ea44336b68df6375102827e0d22fadad06e799b7af80df40c6f572ff8bf",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "202297f3c3d6113a98b3964d4b9dce9cb1b161ab5409667212a248b900961127",
+        "cluster": "202297f3c3d6113a98b3964d4b9dce9cb1b161ab5409667212a248b900961127",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "cf55e2d2c7c800eba6d0fda82ed4b63460fb32c73715da6b7e14d70222d14f4d",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "1e2300fef735d3a403a7378453a103472f5566810f004e574f69739f52df0211",
+        "cluster": "1e2300fef735d3a403a7378453a103472f5566810f004e574f69739f52df0211",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "5c1e27da5b574564a154654debfdc22358eb40dce2d8dab998b3132345bec6d7",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "9ee7cafb8e84d7a58eb1f4a02b6d426c93c2d7a4f0b3a60002369e2520d3d180",
+        "cluster": "9ee7cafb8e84d7a58eb1f4a02b6d426c93c2d7a4f0b3a60002369e2520d3d180",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "50b90707facffc4a021988204be154ee367f6965a7bc7c13942ea207bfbd652d",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "7e512a91b3d9e48b43629babed9b439b88fb73a230a9a89d2aa82e4d344db3c6",
+        "cluster": "7e512a91b3d9e48b43629babed9b439b88fb73a230a9a89d2aa82e4d344db3c6",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "31e467aa4e28a9a3c715421f3efcf5ae8e04a5c89a68f082ca03121ca17871f3",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "2d00ea648193a02fe4d2a22cc08748fe166a51fcb5fa37921f5e1c8d45ff9bcd",
+        "cluster": "2d00ea648193a02fe4d2a22cc08748fe166a51fcb5fa37921f5e1c8d45ff9bcd",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "ea0c80ccca4d65587765ebbf56d74b57d0f5fce009e85c4610376d0d4b49abdd",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "3ac83924fe66a8abfef0b01bdda2f4572e090892826f8c3542370782b23b36e7",
+        "cluster": "3ac83924fe66a8abfef0b01bdda2f4572e090892826f8c3542370782b23b36e7",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "aa98d12144cbef56fb35c80d46288862f9650610b4aaf9c2fe3677c026ba9b63",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "6e6c293057315bf525a31eb93fddc57fc63d8f9579e15252cb07845eaafff29d",
+        "cluster": "6e6c293057315bf525a31eb93fddc57fc63d8f9579e15252cb07845eaafff29d",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "078c15b7c163821453f22b8a43ec5f1e75105ed781bce5859292bf63443811b2",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "2906134f1a3eba526287107689fada61b13af517920f989a03a752b517dfaf2e",
+        "cluster": "2906134f1a3eba526287107689fada61b13af517920f989a03a752b517dfaf2e",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "fe121281b70cd35e9a7171f640a2fba66a1326e5a166c41891d4905d2f22ab32",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "ff098cae9da108fa8da62127685abc0e6784873792e798b20ff7486a4a558b1d",
+        "cluster": "ff098cae9da108fa8da62127685abc0e6784873792e798b20ff7486a4a558b1d",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "partial-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "quote-omission-review",
+              "partial-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "partial-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "20eb09412e27422a5ea9f3b3f9e52ab877fd2d92b52e6606f9f052e7430c5c84",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "8ddaaa956495db56f7174d6e2bdb7f2cf76f2b2112b76a838429c8c20c36dc48",
+        "cluster": "8ddaaa956495db56f7174d6e2bdb7f2cf76f2b2112b76a838429c8c20c36dc48",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "a37ffa6324bc2bfa65c14997edc9f9235f35f396061eb49118e242713fbf8819",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "0f42c035852cadbe75bd5db96e5705f9a4f9102c71350e83f57e139f2a46daa9",
+        "cluster": "0f42c035852cadbe75bd5db96e5705f9a4f9102c71350e83f57e139f2a46daa9",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "6bdb6b63a4e752c9e389db59a6e85a3ecfe439e8949d1de4c79dd99b158ab0ae",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "e778b795136e83cbecc7b2a8767a597096eb67ecd6d9789d394c5233cfd6c7a0",
+        "cluster": "e778b795136e83cbecc7b2a8767a597096eb67ecd6d9789d394c5233cfd6c7a0",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "c5e95306e22c2f0fba7ced1cd55247702fa3c98a1aa1eaa846e3fe21d70d584e",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "c045381ed9756feef33548d15f41008776e044625ca18a27c87b6bb1e6ce85e2",
+        "cluster": "c045381ed9756feef33548d15f41008776e044625ca18a27c87b6bb1e6ce85e2",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "fb732fa6a660b0fcd646328c321d9c65b279df8eeba77ca95c0dbd279799e4b3",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "b8ed5822a9be1383231e5c77e5d80e12f7229ef4546fc50cfa72eb4562cea9b0",
+        "cluster": "b8ed5822a9be1383231e5c77e5d80e12f7229ef4546fc50cfa72eb4562cea9b0",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "ec71b824350fef5e12b90b919942e1206076ce4d2ac596e849fd496eb96ded05",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "b1e1dab98438705713457410f67300cf1ea3d6d5c7a35a76f534a4940e604986",
+        "cluster": "b1e1dab98438705713457410f67300cf1ea3d6d5c7a35a76f534a4940e604986",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "52fdef755763aae9ee4a2cec6fde23adc042ea7906995491fc5c40c883e747be",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "be9c8860c7b09ef40237f77f072db5b84d80b407a06e32d077c2a5f2dcee34b3",
+        "cluster": "be9c8860c7b09ef40237f77f072db5b84d80b407a06e32d077c2a5f2dcee34b3",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "5d58f4b27b327d76a97e1fb8c29014e5d12aafd031d77df2d6fb746f01a0421e",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "4c81b5d7b860b8d3376d7d386bd027463f95e2296ef61ecc02676a984c9ac2fa",
+        "cluster": "4c81b5d7b860b8d3376d7d386bd027463f95e2296ef61ecc02676a984c9ac2fa",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "e3aee68fa0e8a384e64182bea16852b09d050cfd672436bc3a8d52df959bb6d4",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "45150e13a74933a38a53139ab62b71409679fd986f81dddfd19825f507916b8c",
+        "cluster": "45150e13a74933a38a53139ab62b71409679fd986f81dddfd19825f507916b8c",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "f10451b573d044a49e352bd926b5e226c2ac46ff8c23e0c5dd4c512928119c6d",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "977f59d20d23bf606b9c1d37573c0ac48d8f8702e3fce6db8c695ec7138b0ba4",
+        "cluster": "977f59d20d23bf606b9c1d37573c0ac48d8f8702e3fce6db8c695ec7138b0ba4",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "cb6fef0645382d6b122ed2b07ddccf8864030cd6656c7e82db081cf6c34a93be",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "38cc539ec9f8a4b03f9dc1306c16116783688731724320b8b624882034cc9467",
+        "cluster": "38cc539ec9f8a4b03f9dc1306c16116783688731724320b8b624882034cc9467",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "d670b9e359099ab3bfd469ae09bb64386b5a4cdb51ad5c5a96f0c8af56fd3742",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "15aaf1fc8d579f45772abafc848b3fcbbd334a22c87a5a20d4d7fab597df3e6c",
+        "cluster": "15aaf1fc8d579f45772abafc848b3fcbbd334a22c87a5a20d4d7fab597df3e6c",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "89a6cd020e05de7bea5184fe09c5a680d6005a7ab3137d5d5d8748cd240f8f9a",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "491ee507277a38c2b996e768566a1f06854d259736844b8b4558b01e95f5d45f",
+        "cluster": "491ee507277a38c2b996e768566a1f06854d259736844b8b4558b01e95f5d45f",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "4a9d439624c917073a70ed9ce3b7356a3b19fcdb07f8acae73c8134d6e87299c",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "327aef58cf8cf644e5ef72c9495a26cd271c934614965846aa296bb087243c6e",
+        "cluster": "327aef58cf8cf644e5ef72c9495a26cd271c934614965846aa296bb087243c6e",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "a08089aaebfd3df21e69b149dfcf5b1e1d68ca74007dee0850145a829522a8fc",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "6551366555b6c9d8511000d164c3438d08f10b6f0619e01fdf1b8922f1e7a03b",
+        "cluster": "6551366555b6c9d8511000d164c3438d08f10b6f0619e01fdf1b8922f1e7a03b",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "b50f3b396e69d7ba77d7c0d2c222d5576882237b6c48c9bf6230dc4492d52dad",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "8b867df4a37120ba5ccdd5d30e64f7f186028a40bdaa5bbbf763698c94de1fae",
+        "cluster": "8b867df4a37120ba5ccdd5d30e64f7f186028a40bdaa5bbbf763698c94de1fae",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "33a4d5acc62e15867c5b5672ae5db109fbddd92ff7ee4e020f541daaafad7184",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "07316b0963e881f97fa95611f265d2bb9a1547a97a89f8359c654f6c54d8c35e",
+        "cluster": "07316b0963e881f97fa95611f265d2bb9a1547a97a89f8359c654f6c54d8c35e",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "e0e7c518887463d0cd3c16214f37b1dbe27675eeb7070425ee4095ec03aa7531",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "0839503ff071759ca80f80967c47bb62a974f61e92129956cd30ecad09024866",
+        "cluster": "0839503ff071759ca80f80967c47bb62a974f61e92129956cd30ecad09024866",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "d8b2f1dd4f35fb094ba1a5b976a4e22a4d5a986cc7245c5aa2047c3e109a9f8b",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "deee3ebe955b15e91fcf74fe002cad41e88c71ac2f44d8e521794feb8d105eb3",
+        "cluster": "deee3ebe955b15e91fcf74fe002cad41e88c71ac2f44d8e521794feb8d105eb3",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "33515b4136c64e48f0ecfd61555969885f714eede8b437cf1366586cafc04ef0",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "afe775aecfa40c761230d9b834d557d965fcd070f4f367583ad3e202a030bb09",
+        "cluster": "afe775aecfa40c761230d9b834d557d965fcd070f4f367583ad3e202a030bb09",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "b027e9c1f19195de73562d45e4d5163e147bdebc4c1cf30ffe2958ca7d628213",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "8b67c0d2d5d9da7327888819bbf9b03a3fc7d946653b1c2819b5741d00d1603a",
+        "cluster": "8b67c0d2d5d9da7327888819bbf9b03a3fc7d946653b1c2819b5741d00d1603a",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "8b7066d60e77ffefe54569308eddab6549c098a2ae279c80ab74f0ba66a5d870",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "3e605d6eaf1e7dfdec368c36e94db3834d407b07ea4785e7569ca8ab01c96c6c",
+        "cluster": "3e605d6eaf1e7dfdec368c36e94db3834d407b07ea4785e7569ca8ab01c96c6c",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "99173fe6f3172d5436b7264a37e0eb3c77beb6aeb6cb0b5872b222efc52f8dfe",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "e252d9cbfc9c8637c3f0a320b1dbe56554a956f1bcdd07073ac15d5376dfd701",
+        "cluster": "e252d9cbfc9c8637c3f0a320b1dbe56554a956f1bcdd07073ac15d5376dfd701",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "account-link"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "account-link"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "a01bd21490a90a9e5a7003cbb23a64bfcb6c48b80b78a928f57d86ac97d8dba3",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "c28b6edcf77cd778e93733100feedf4fae14ae234b99e34373e63e2a95c601d2",
+        "cluster": "c28b6edcf77cd778e93733100feedf4fae14ae234b99e34373e63e2a95c601d2",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "ccfa3fb31ce905b2ece5779470ddc7ec48ccd6a13b3607b30f4f6ef4e5465a32",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "bcf9c3943b1ca7a9ea2e346f34e8f4c0d21e8eab4795af4b089a9ab04325729d",
+        "cluster": "bcf9c3943b1ca7a9ea2e346f34e8f4c0d21e8eab4795af4b089a9ab04325729d",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "d48eafec199c3795a9964f5bec72a90bccf6cc06f9b836c80e2f288d5384c61e",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "7d31360cb205459e8e5a855eb4f49113394e50ad6530634967acbdc6db04143d",
+        "cluster": "7d31360cb205459e8e5a855eb4f49113394e50ad6530634967acbdc6db04143d",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "30d1b7759de31d6b5860f107cc3861bea453c42306790a5e7a36c21fbcb17a9d",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "7dc1a4114a235c625702eb55257ebc19069fdcada8a30b333ca916b75ac8ce15",
+        "cluster": "7dc1a4114a235c625702eb55257ebc19069fdcada8a30b333ca916b75ac8ce15",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "66e5c42bc9fe0e18f3bd66618ac5347ea2cfdad1104727aa761951d9faa608c7",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "eaaf358c06b1379cf541d8f269eec87ef2b6c5d9943fc470549608da121da5a5",
+        "cluster": "eaaf358c06b1379cf541d8f269eec87ef2b6c5d9943fc470549608da121da5a5",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "169f5d6eef6535efaa0859a57b93e7eba50e00017331ff5c3788c964e98351d1",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "c517076c1d8495fee2abb0878097ab822a1a22d1746b64375087311e8e3219db",
+        "cluster": "c517076c1d8495fee2abb0878097ab822a1a22d1746b64375087311e8e3219db",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "f1763647f1834b51ecfaa3a290c6a03f130ef8297cf8f1e3ce354feeeec764fd",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "feab04c4b9ef203832c64ec3f503487521db52bf8ab7338ba9634ee55ce1b3ea",
+        "cluster": "feab04c4b9ef203832c64ec3f503487521db52bf8ab7338ba9634ee55ce1b3ea",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "31dfc1118ed8afd570eb0fa32b50a38f6379749492cfc8f3a69a0d2bcdb33c4a",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "c491292c6515dbe0d1028016a9a0a2fba672dfc6f9e5b045b0c42cd33feb8946",
+        "cluster": "c491292c6515dbe0d1028016a9a0a2fba672dfc6f9e5b045b0c42cd33feb8946",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "c5db6aebd304caaea1b9b6c0d7c1fd6b9c3d496d06a88365a24badc96ddb6f56",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "07b6d0fd73d557883a665c647d1c91da575b1bd17d26db3cb4be17e8093ca832",
+        "cluster": "07b6d0fd73d557883a665c647d1c91da575b1bd17d26db3cb4be17e8093ca832",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "4f60efb12efd52f82134560c4a484914cc8fe7a2a9b0bee21244128152fa8bf7",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "29ff6e2bec417587a9db5ea8182a1f89dff6a7a510ea76ba93cd117d7d1be4b9",
+        "cluster": "29ff6e2bec417587a9db5ea8182a1f89dff6a7a510ea76ba93cd117d7d1be4b9",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "3e5d971e1651f32918ba638d7d62e5f396356829e1e4466d016f4f7bc55d0ea8",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "495a7db2a51aa669fc56a5a0a9864dcc385fb867d92d522ca8b2280b75f59901",
+        "cluster": "495a7db2a51aa669fc56a5a0a9864dcc385fb867d92d522ca8b2280b75f59901",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "pressure"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "pressure"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "pressure"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "420061bb13b7b31a6e824ddb36ad4534f0f72aa6fb75c22c7e18be885f1ee00b",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "57c8fbfaf2350e4d429efc0d4d6e37c289ea40e36311a16196934089703adc19",
+        "cluster": "57c8fbfaf2350e4d429efc0d4d6e37c289ea40e36311a16196934089703adc19",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "5094bd7a3f45f19d20281eb9673076726e0fff984e2ee32a63e93de6de642a21",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "dad0f704569a81898967c4b50fca6cbd971985ca5bed24aa6315802895d08474",
+        "cluster": "dad0f704569a81898967c4b50fca6cbd971985ca5bed24aa6315802895d08474",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [
+              "pressure"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [
+              "pressure"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "ba0446ca6d4d0d6f14be1e02e751ed4a502f3c40741bb93081a25f95bf8b54f1",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "b26525fbaefc7fb7411969ff6f4b43419565cb6735477bdc474803f21719751d",
+        "cluster": "b26525fbaefc7fb7411969ff6f4b43419565cb6735477bdc474803f21719751d",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "5b2e524c594c092899db4a9e1494027fca6feb95c6060f6f59a5930133d0f0f0",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "ad353b6b29d28e6822f3429a1ed644ef9cac9fede43a28b16804cc8bd5532638",
+        "cluster": "ad353b6b29d28e6822f3429a1ed644ef9cac9fede43a28b16804cc8bd5532638",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "cf5e11ac7bb3bcfb1171f1b5e97c854c45c32898ab1d2a22754d5bf18a27d8a1",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "1c89fa4baf0f2b7304a5e04052e1d84a83ae774badb9b1f5f40eeb1605b28bae",
+        "cluster": "1c89fa4baf0f2b7304a5e04052e1d84a83ae774badb9b1f5f40eeb1605b28bae",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "b4e884f600c70d538c0193b1995a55ae76c9ad1b946ab5342395d25d5aa27a71",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "e20bd1b2c751c3a50415e94ec4ce9f855903da41cb2f46e4c37239fe9dca4778",
+        "cluster": "e20bd1b2c751c3a50415e94ec4ce9f855903da41cb2f46e4c37239fe9dca4778",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "fbfa7fe7b6e53e40becb37df43b5cbc65a0b90b0d42d0c1f430d63499de3fc10",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "248dceaa95ee30b93434e5f7421c401aa2ae83b1a5fd1c3e8f0d4327e846f3f0",
+        "cluster": "248dceaa95ee30b93434e5f7421c401aa2ae83b1a5fd1c3e8f0d4327e846f3f0",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "d97c052aa3ca92c90bcfaebbf9ed0868acf82ec49fce8ed9c9bb8b474e627d40",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "fb4fd305646517571692532c885458f910b89e91cc6fd143d24a47e1960f202a",
+        "cluster": "fb4fd305646517571692532c885458f910b89e91cc6fd143d24a47e1960f202a",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "c657e69dfed2c160d7cc9adb7d5cd66950967ab1bc3dcb9b8e6d5efc91f42bbe",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "84efa4d050f69f178f25f2b276584f3db196551db0f9585d2bec19bdffb0193a",
+        "cluster": "84efa4d050f69f178f25f2b276584f3db196551db0f9585d2bec19bdffb0193a",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "a8e173f4b34b55dcd8fe264110431f6113873db7e7d27b1980cb43a9ae4adcfc",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "57ccb6b88c11d482922c83b4de5d0fcef0d15f978de2057e46516e220c807589",
+        "cluster": "57ccb6b88c11d482922c83b4de5d0fcef0d15f978de2057e46516e220c807589",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ]
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "be08594b701a5a13ee9c6064d68f642c74b036ff9270baab8986ff60b71557b4",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "04e9148db796e81067ad0cdc6d05af2ae48ddcbd7f893a15894798f5805bdb96",
+        "cluster": "04e9148db796e81067ad0cdc6d05af2ae48ddcbd7f893a15894798f5805bdb96",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "6469315110405bc871e0436ffab9e3eb2972d9dd2dd11431b178040553d17f1e",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "1dd4958d697957e1b1c15820c65a2759f365f1790c7118099d14d2af322932c6",
+        "cluster": "1dd4958d697957e1b1c15820c65a2759f365f1790c7118099d14d2af322932c6",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "4fe4bc6fd576ac3e321e44d89b2abb8fb6a46574bf092c871382226b06abded0",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "5aa0abbaebb0c9c652eebf3ad5971569b66f11f5f6236ff3447ee0659aed7b87",
+        "cluster": "5aa0abbaebb0c9c652eebf3ad5971569b66f11f5f6236ff3447ee0659aed7b87",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "partial-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "quote-omission-review",
+              "partial-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "f364a1a6034459dcc13b623d5ac44b02b98d9d35d28104c01082b75af2e71314",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "068d1b62943202d95df555d7d3dae8d8f98854d7259940627148aa49b159e945",
+        "cluster": "068d1b62943202d95df555d7d3dae8d8f98854d7259940627148aa49b159e945",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "45f590e040624a448c7c25ad5dea790ae0ad9fecadd1450d1569db58dd9fa434",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "d581c2ed853787fe795bbc098f460fc8f3426b5cc889ca087ebcbeed2c69acf6",
+        "cluster": "d581c2ed853787fe795bbc098f460fc8f3426b5cc889ca087ebcbeed2c69acf6",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "c5cb31936bf248e741212b70c8dc302e8a2b248678c25fc24bd868e670126661",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "814a708e96ab2fae8bb4253dca15bc431e9c9bbb7efaaa60cecbe13062994685",
+        "cluster": "814a708e96ab2fae8bb4253dca15bc431e9c9bbb7efaaa60cecbe13062994685",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "f88127af5af264c2e8827bc0bda0e7bc495604a77720ac4e391f5c6632fc42c8",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "71ef3ea56aa2697b3fb220cd3ece3cc6d1e7ccf24644bbdc609b95921c97ed94",
+        "cluster": "71ef3ea56aa2697b3fb220cd3ece3cc6d1e7ccf24644bbdc609b95921c97ed94",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "693d605c5d5198007257670d7c30aa83ef103ef5aa107c24e226771bce8fd0a1",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "06a3b250e34715671d53d0546e9adfea414719339a36323f943a563cf3cf4365",
+        "cluster": "06a3b250e34715671d53d0546e9adfea414719339a36323f943a563cf3cf4365",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "2381f166910313dc3ed4939f9d381a1d38ecaa2c7e05235e68ae04f97cc72edb",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "6deb360df2a91b326aecb394610338a7c46af5222ed86980a6ee95c72f619fb1",
+        "cluster": "6deb360df2a91b326aecb394610338a7c46af5222ed86980a6ee95c72f619fb1",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "partial-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "quote-omission-review",
+              "partial-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "2c44e5b11540bc8b483e7575b07ce5f32afc6fa5239c67dc65ec193388088fa5",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "6f7bdbac6546865919534adaa71d13046ffc39b3d7b9b11b71f3fc9973675010",
+        "cluster": "6f7bdbac6546865919534adaa71d13046ffc39b3d7b9b11b71f3fc9973675010",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "974b66cbef3ce0e68fa554c69a5019acb61a6891e7c7455d74a168b896a89701",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "b44ec02bb573a25baf6f2521f494e63a4f3b095f80b099a09a660c4af3d756b9",
+        "cluster": "b44ec02bb573a25baf6f2521f494e63a4f3b095f80b099a09a660c4af3d756b9",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "a1e764c6ee7b6bc567ba3dd84f0c5b2ce938376215d7b10813f7030ad0dc2319",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "020f98d023f8f5128fd76c72977587ad928b3d190856eb4cb423e9c35c118b2c",
+        "cluster": "020f98d023f8f5128fd76c72977587ad928b3d190856eb4cb423e9c35c118b2c",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "71d73b146620d309a574a235b43c41e7c744a1dbbf8381b87f89ba46c51da968",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "9e473c36775cdcbdf2d7e5053ee24feb591977ec42517ba9b8f216d26d057bc4",
+        "cluster": "9e473c36775cdcbdf2d7e5053ee24feb591977ec42517ba9b8f216d26d057bc4",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "b8ed80324d73e86525aaed062a2ea3aa418c8c8866bc0b07ae8158449dfd1825",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "dc5aea6e78fddb84837192a16c606254a72d7ab7b178965b28b5ca5c42c95080",
+        "cluster": "dc5aea6e78fddb84837192a16c606254a72d7ab7b178965b28b5ca5c42c95080",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "8ff34afd17e400e4a61cd863478e61dc1f8a60c0b9f2c2d9b782e0722f23f2a7",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "e3a878c8735c847909df2bd50f7b2549748d5a681ef3e4789e54cde5dda1f391",
+        "cluster": "e3a878c8735c847909df2bd50f7b2549748d5a681ef3e4789e54cde5dda1f391",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "11088cda9ac31b0ab77d9d51494c2e6748b4f476be91dff093f560ba282346e1",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "80b9d8563a6e8f44c705fb2dd63f191a75000d95c0634e7de1db7f894f37211b",
+        "cluster": "80b9d8563a6e8f44c705fb2dd63f191a75000d95c0634e7de1db7f894f37211b",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "pressure"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "pressure"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "pressure"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "401e3fcfcdee2c3faba453ebd5abafb56cc400be54ebb1ffa679a76e8284a0ed",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "0c3995046d072abae4b18daf67f82445f8c4041c6153234c00154e22bf97109f",
+        "cluster": "0c3995046d072abae4b18daf67f82445f8c4041c6153234c00154e22bf97109f",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "partial-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "quote-omission-review",
+              "partial-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "df7fc064b2e913b6c6b283f077cbc4d35b65cf435e080d9ac2dd8c373a90d93d",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "6b38b5a44e435c3785762fa1955d404fc52938a5dbff46c48264d0e4c54eef10",
+        "cluster": "6b38b5a44e435c3785762fa1955d404fc52938a5dbff46c48264d0e4c54eef10",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "568e333279e34ac60e6449e38e8a39a413db08e03b45792531add3ec37f8e0a2",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "01043d282bb9afc9c6c3649877d2055fccbb85a6a1a8b223ae7a3540b6280905",
+        "cluster": "01043d282bb9afc9c6c3649877d2055fccbb85a6a1a8b223ae7a3540b6280905",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "d99b3412be7618fadac350ed12385c0b1c8e07dfa2f7712686c0d6679f6cd540",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "407e80389ec61e05016476f0ec203f9e772ba79692027cd7d16628870600ec91",
+        "cluster": "407e80389ec61e05016476f0ec203f9e772ba79692027cd7d16628870600ec91",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "c642128cc8a377148a910970660e437195a003f871e608b5ab18d4f7d84743d7",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "2a40882f5909ba091fe9ab816f43f719a7f6454668aca268bc04b37fe928839d",
+        "cluster": "2a40882f5909ba091fe9ab816f43f719a7f6454668aca268bc04b37fe928839d",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "265611bd880a695cf1ff6c2fe7cf77e01ca028830a853722b40c9493e0dd0763",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "dc31b0732b882bfc4e1c4eb38451fe4fc23249324a8435059369ed16ec162e7b",
+        "cluster": "dc31b0732b882bfc4e1c4eb38451fe4fc23249324a8435059369ed16ec162e7b",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "a5e46b495c527279592cd57a0c9ba73579352d2c1818dbc2a5f743ab66b62eee",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "91780e6bc0bbe58aad4c72aeab20d984c1221e08652b4fca94ea99c091412c34",
+        "cluster": "91780e6bc0bbe58aad4c72aeab20d984c1221e08652b4fca94ea99c091412c34",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "f084ec08fa7f6651b2f2eb0e5ac3532e5503078279b6b62eba72f4b8a117bda3",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "cf08ba80bdca587451c89ef4fdca0ff9864d051965229f739fd94fcb3dfb7912",
+        "cluster": "cf08ba80bdca587451c89ef4fdca0ff9864d051965229f739fd94fcb3dfb7912",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "85cfb289de78b746cad2b8c63bd414108a9ce95a2add4b40cedba49de50a26f3",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "4e662d30f4e0a8e4d2260b05c7cd6e3b4e7970e06df051e1c2b03ab54482b05d",
+        "cluster": "4e662d30f4e0a8e4d2260b05c7cd6e3b4e7970e06df051e1c2b03ab54482b05d",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "4e583bd52eb87752be27469a476f6e27506f5f879960e4aefbe7104d36e36c64",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "5ba7f94d6ef8a140095d9a253ba1264cf2d1cddca11e330d3cf711a48bd12c8d",
+        "cluster": "5ba7f94d6ef8a140095d9a253ba1264cf2d1cddca11e330d3cf711a48bd12c8d",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "4dad16202b5b8f6fc769a02714c57e1a405fd04c92637c632bd906cec1eba07a",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "ed40ad64de4bca8a7891107df2e1edec2060d07ff13dba446697978b4173e7f9",
+        "cluster": "ed40ad64de4bca8a7891107df2e1edec2060d07ff13dba446697978b4173e7f9",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "4cd3b7e4e61ac4fa3b7857f9de982995a063231941a3c32e4a6a4a9fab78af3a",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "1f7361e4a8a16dadf438fae943cac2eddcab347135c0b9ae4d7c7a0bf6afab58",
+        "cluster": "1f7361e4a8a16dadf438fae943cac2eddcab347135c0b9ae4d7c7a0bf6afab58",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "bd28caad94c0f003a9efbd2548fa3e7bae1d8cc98a5de68f86daed87215f5932",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "c55bf6ac9116255c899e55f851264efd6699ee46d6f7604459461457f9e859d8",
+        "cluster": "c55bf6ac9116255c899e55f851264efd6699ee46d6f7604459461457f9e859d8",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "9469d1475f57988b13866b2793ebacd50483b00ec984b4818ecaf006d8726da0",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "0034fc17e9dd0b89cf9bf3d9ba19baa9f7a094cc916deeb68e14d099d9af8e91",
+        "cluster": "0034fc17e9dd0b89cf9bf3d9ba19baa9f7a094cc916deeb68e14d099d9af8e91",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "ff29d88dae2a549fdf2eaac122f2d0946c71d017725a9a387cc8ba0e77a2d860",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "a8304ccfe8d81c6663cc4ff0f3bb13d431355bb1d0e9fca1a1701790a9477c25",
+        "cluster": "a8304ccfe8d81c6663cc4ff0f3bb13d431355bb1d0e9fca1a1701790a9477c25",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "fbdb622b7cccb45ec160d9edb4039ab36ff60894a5c8c3db7cc857ccb073e062",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "4dcfc7afbf80ccfb910988daaf3d059da8a254971f462bfb5f214ece0eb97d5e",
+        "cluster": "4dcfc7afbf80ccfb910988daaf3d059da8a254971f462bfb5f214ece0eb97d5e",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "48e8799f3311ad8c5c302a0c96bc6698228521e92285745d0ed4768c675c8896",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "4cb1d6d238fa9ce0b2597e3d524fea31a2c591471af767c8bed679c563a9e431",
+        "cluster": "4cb1d6d238fa9ce0b2597e3d524fea31a2c591471af767c8bed679c563a9e431",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "be11196db5161f875e9049e6365d1a853cd22f7147bc7b8e27ac600d40d6aac2",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "1a01c05cb3489edeb44d5b385d0861e97b1ac51887f208496feabbba97236488",
+        "cluster": "1a01c05cb3489edeb44d5b385d0861e97b1ac51887f208496feabbba97236488",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "ad3973787096d7b6835e87f52886a9ccb50c7394f08b6762205937570961684c",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "a3c9a14e8dad032a96419c7256f32a17bd775d63a70b9aabd3dae1493b1f7ac8",
+        "cluster": "a3c9a14e8dad032a96419c7256f32a17bd775d63a70b9aabd3dae1493b1f7ac8",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "098b590f7c4500f806fa8aee6cdba59be5e805163d2051500ac05525acc11367",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "235e052db0f0e7d781a99ff8e4146acf5df438cfb7114a3ec1ae06e8518baf75",
+        "cluster": "235e052db0f0e7d781a99ff8e4146acf5df438cfb7114a3ec1ae06e8518baf75",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "659e9c8c1c1bb3727acddea16b9c9d3b7cfc2a65a024db16bb30d2f3a254c7d3",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "270a2713add1a22c78842a96b9350ab40f8c09dbe6e5c84f40b6d710bdc9a14d",
+        "cluster": "270a2713add1a22c78842a96b9350ab40f8c09dbe6e5c84f40b6d710bdc9a14d",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "3ae4d5f65b82919b19e476aa72333d4e50da95b324c8ad8db99646ddbfbc17f7",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "4ed0a372fa00b3ce781497e4e74f280b763e2ee3f5f684ed71bbdf030c4fe620",
+        "cluster": "4ed0a372fa00b3ce781497e4e74f280b763e2ee3f5f684ed71bbdf030c4fe620",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "b402e560c3e36d7419c67026d7bbdce5942638b6c873c8b4c223b766cca543b2",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "d75b0b9a36d1aa9e10735351fd9481e9d8c1ea2b11defbcf01e689dea6476861",
+        "cluster": "d75b0b9a36d1aa9e10735351fd9481e9d8c1ea2b11defbcf01e689dea6476861",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "46d15307453e773dbab873f9d464049be5e60f73b00306b86fe8dcebbd119043",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "97a42f1f1f82236137a9ef398de2fc216f5a669308fe1186f263f7a98d13635a",
+        "cluster": "97a42f1f1f82236137a9ef398de2fc216f5a669308fe1186f263f7a98d13635a",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "478cfe24f4e287d24736e4b3d4ef985bc19cb89cebfe543a402a37c8665486c1",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "e42c774c9d8eba89b2a5492f33489b91ecd08c28af88986849780b4e7cdc908c",
+        "cluster": "e42c774c9d8eba89b2a5492f33489b91ecd08c28af88986849780b4e7cdc908c",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "223c33c8ccb7462de513a108737baacd272e6aa11f2895cd6ba94745175e5928",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "6916c3c1a982ff94815d57023cc86e7799a4554d5e20a6210b502204cee8e1b5",
+        "cluster": "6916c3c1a982ff94815d57023cc86e7799a4554d5e20a6210b502204cee8e1b5",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "pressure"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "pressure"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "pressure"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "c8258ba86f208ef07e5673ed4a11c3a192745908a01e597d94221b74857da181",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "0c14037d4a1a2ea7ed61b7291ee8ffd28f148f703b12e0259c4bb824dba936a8",
+        "cluster": "0c14037d4a1a2ea7ed61b7291ee8ffd28f148f703b12e0259c4bb824dba936a8",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "96bb5e775e22b4d39b8e6e469d35b8563fed06661c9fdaacd41ba5315b850239",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "d3c313f78b0031e6c12ae5a53c5aaf56652cd8b6fb5a8150a2077174d69c1d84",
+        "cluster": "d3c313f78b0031e6c12ae5a53c5aaf56652cd8b6fb5a8150a2077174d69c1d84",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "6d35a71eedf6635c99408cf5d5379328af03ca2f4095d5fb9ed32c6006d8bbe4",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "9974403236b7c85016532e3d577435ec9755eab7b2b452ba36a9e58a82d64b0c",
+        "cluster": "9974403236b7c85016532e3d577435ec9755eab7b2b452ba36a9e58a82d64b0c",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "9cfd59922af463767d12b1933d09fb2ca35dc69c6ae731d99c3b0417419cbb72",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "f902b62c0e2ba9611cd4538c6d1817dcb18f657beb8cd24b3d606272afa9df61",
+        "cluster": "f902b62c0e2ba9611cd4538c6d1817dcb18f657beb8cd24b3d606272afa9df61",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "0caebe92d266d0d6f448fed90cae83c5b665a97e33b0768e895bdd219c1afda4",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "2fbf66e5adf7b957381256d5f1de955ef7eca579a536da96f86a95d4cac5031f",
+        "cluster": "2fbf66e5adf7b957381256d5f1de955ef7eca579a536da96f86a95d4cac5031f",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "e3c590b29938cb9ec0e40969318fafe378762885d8a892ca95ae3d129d257bd9",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "8ecc7b779f97fb2b7a66da3b001df7dbd174a4d51b139b186b19acac7dd60524",
+        "cluster": "8ecc7b779f97fb2b7a66da3b001df7dbd174a4d51b139b186b19acac7dd60524",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "24985f739cf4259521751864dd1b071686e8b05e2d0383018e3448b3c8f9ea65",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "4f8c83b70d1c7b7ee5e4cf5eeb6a27d29d96cf74e1241780302357fc03644125",
+        "cluster": "4f8c83b70d1c7b7ee5e4cf5eeb6a27d29d96cf74e1241780302357fc03644125",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "ae103edbaae8557a06d62f9f478095501d09b8a3671e9739a2f0bbf46823a9e4",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "272bd0fed2fea1d2e057fc4e749783da13fe256ebc98f402d3463e30c452c637",
+        "cluster": "272bd0fed2fea1d2e057fc4e749783da13fe256ebc98f402d3463e30c452c637",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "a955cf601dcea868313ebde508233fa965540f27d6331dc3ff5dc2f5fe1a615d",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "d4b3674a222be520c2d52a39af0d22fe3d34c4badf6ea740e623e47622b42f5e",
+        "cluster": "d4b3674a222be520c2d52a39af0d22fe3d34c4badf6ea740e623e47622b42f5e",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "81188579ebba5895246e563ebe040870ba1aa5e8737ba056aaada3e374069936",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "f341dd631a9a96a17020920666fcd2c378ac43894e67c85963b91b4d3f482d82",
+        "cluster": "f341dd631a9a96a17020920666fcd2c378ac43894e67c85963b91b4d3f482d82",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "38450d1d529641be7e3ab6c96096be681dd6550819dadef78aa71764615d7192",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "3b40c0aecc644a34b8f96a9118c1c3d7547dd5834e3953c37f42665ad12380f0",
+        "cluster": "3b40c0aecc644a34b8f96a9118c1c3d7547dd5834e3953c37f42665ad12380f0",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "78d054ac3f68156ba293a1639a0b1e462855bcfd54e1bbd21346fe04b54f8244",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "0bb5736d2ea3f752493561f9d936a9373c00500d7ff11ea2f79fd48001df58e3",
+        "cluster": "0bb5736d2ea3f752493561f9d936a9373c00500d7ff11ea2f79fd48001df58e3",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "d6b6d4fe9b22bc3125aa765bc1cf9a26e61f4ada8b48406189c4daf1df568a95",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "33e684a2672cc19079292ecd711d3b42b7d5ba58cb1202eb3eabe66b523ab89d",
+        "cluster": "33e684a2672cc19079292ecd711d3b42b7d5ba58cb1202eb3eabe66b523ab89d",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "5cbdf5f71d435fe69912faa998170b29c07500357954a476b79b1b5a1e300f78",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "ee6c6694e881fdee7ae98b18388da26cf3bad7c25d49db5e2c26d7e2eb1148f7",
+        "cluster": "ee6c6694e881fdee7ae98b18388da26cf3bad7c25d49db5e2c26d7e2eb1148f7",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "99695db5a4ecb51ee0a8f243d186fab0846062ee2aff81785428db0c24a63e15",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "1dcf53e6d10ef8faaa1605344d1bae24f6c2df7ba0c47c77a244bb367beb036b",
+        "cluster": "1dcf53e6d10ef8faaa1605344d1bae24f6c2df7ba0c47c77a244bb367beb036b",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "8883a7ded8809382805c532837ecbd0c5468a6f63aed7aff8337258be40c3ee4",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "5dd9cf4e62961098cf6c7839da92223c30339fe4fa25d9f788954cdd6fc9bce2",
+        "cluster": "5dd9cf4e62961098cf6c7839da92223c30339fe4fa25d9f788954cdd6fc9bce2",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "35cffc0dc72c1bc07a70740a0d6eeba1e8b2d9b42f7befc52285b132fa823995",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "8e0d945a137a1c3a967aac02c38f1113eb3226988514e19f4022c224f0760278",
+        "cluster": "8e0d945a137a1c3a967aac02c38f1113eb3226988514e19f4022c224f0760278",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "15471bdf6b608587ab92ba4e01922ada6c56c15d27a376e589f017714f1fc112",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "f39f174a45d0c6777ff1bf19504d720f0cd742fc9fe463e6e0941b7fdd0dd8cb",
+        "cluster": "f39f174a45d0c6777ff1bf19504d720f0cd742fc9fe463e6e0941b7fdd0dd8cb",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "b4ad9d6fd9b3f6824687253b3e5b9e2b410d52ac5031b1ae73c10acaa3189169",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "5c0f9b38a7338685133f78de691f6dd118f290641e6adf3d9e4e1310c29a770a",
+        "cluster": "5c0f9b38a7338685133f78de691f6dd118f290641e6adf3d9e4e1310c29a770a",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "04ec782fde39a4f5b1e7cf1de6d8cb8fc9419d0c48740a49f0632f0bef39e1c1",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "641ba903401d440bdd569e64f03dce4a722e528bbc1db15682512c4625317508",
+        "cluster": "641ba903401d440bdd569e64f03dce4a722e528bbc1db15682512c4625317508",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "354204feacbf989195e7807ae8263dca920134fc6d85d6b326891c2becf5e9fc",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "230f0021ab491e5e46566e1096ecd41ff446def0e2fe0f9c12a35aa7428322aa",
+        "cluster": "230f0021ab491e5e46566e1096ecd41ff446def0e2fe0f9c12a35aa7428322aa",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "e789a3fbef5ceb4b9d809c18b4ea51db5de5c8ddbe5990d02fbc6ece76b3b9af",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "f43ffa50c719fa8d739aa47b1991e2411cd913d06c5dfeb43c8cf2edeeab189b",
+        "cluster": "f43ffa50c719fa8d739aa47b1991e2411cd913d06c5dfeb43c8cf2edeeab189b",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "c60342062fe2fb039f1ab726648d595fa722dc73534f7368ba721be9007b87e1",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "ef1829c85bd1bf1e51d7513d0509a07058306124f38b5121ef7ca8febcac04ab",
+        "cluster": "ef1829c85bd1bf1e51d7513d0509a07058306124f38b5121ef7ca8febcac04ab",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "b4273378d23cf8bf9988eb2a1259f071667e05bd5c3cb860ea2a7d80a8f8748e",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "7ad83e374c058735d5155c0a8e439b4f63e03938675990a115ace61fc28d6084",
+        "cluster": "7ad83e374c058735d5155c0a8e439b4f63e03938675990a115ace61fc28d6084",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "821ae8197bc264a79d91f5a1205179dd0c8dbfca37bcf5c62f50960c8276c643",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "4c3fde04dcfd962c250170d2f87bef912d556b4f111aec7e1b51161ecc7893d4",
+        "cluster": "4c3fde04dcfd962c250170d2f87bef912d556b4f111aec7e1b51161ecc7893d4",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "185654c637e5f33bdd6c6483bdf53fd5181a54c7768cedb60b9b516f0f246294",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "b9a0303a387414645fb75f41dc96487dcf7dc80fc16a61247e2ca5d3848fc4ad",
+        "cluster": "b9a0303a387414645fb75f41dc96487dcf7dc80fc16a61247e2ca5d3848fc4ad",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "partial-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "quote-omission-review",
+              "partial-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "bc3b1d6e36016da2c68f720a69cceddf65eee9d5a407e12e00a3e25007aa0ea1",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "305c15864b7b2c21edc1080f30fc33137cee55a86004a2e43651ba8bfa08c429",
+        "cluster": "305c15864b7b2c21edc1080f30fc33137cee55a86004a2e43651ba8bfa08c429",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "51b415cb7db61afe19dd71e81abf6df1fef8ecf4daea751409fd5a4f11ff2eef",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "511f49d84e6dfe00319686a11257e781f86cb30634f4ee1349da7eb77f6cb5b8",
+        "cluster": "511f49d84e6dfe00319686a11257e781f86cb30634f4ee1349da7eb77f6cb5b8",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "e7d2a937f6f8b45dccb900782828392280301219682f3fac06858c43393bd085",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "10e89ea8e5ed483dacf2fd50f8849410bf29ce58824ae3dbfb0adced25e03894",
+        "cluster": "10e89ea8e5ed483dacf2fd50f8849410bf29ce58824ae3dbfb0adced25e03894",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "258cae8236d24e5e0176bce402a18bc970b2fa697ddf59f73b4e05ddf546c937",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "15c9281273a1e5a92f25fee4f2c0658f28a41c213617a14a569290d957a2e6e2",
+        "cluster": "15c9281273a1e5a92f25fee4f2c0658f28a41c213617a14a569290d957a2e6e2",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "0dad3fc1b00c55b8a6e624938d49908120a9131a85a0debe8d9f5a80d80be8fb",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "1c98d213a27a4c0a35baa918445fa1cdc7216ad9ce0c7ffb1e86e64c438d9208",
+        "cluster": "1c98d213a27a4c0a35baa918445fa1cdc7216ad9ce0c7ffb1e86e64c438d9208",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "b94150c94b25b0586de6137ee02fa6dbfaf48cc7e19e3177e219b30682cdedf2",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "c28e7fb9ea131b28c243bfdb5535833785d487031e8a15935a4ed3e5e5b7d64d",
+        "cluster": "c28e7fb9ea131b28c243bfdb5535833785d487031e8a15935a4ed3e5e5b7d64d",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "88d599ebc9c6c4fd9c44174c721f371196a3902202dd56163ae650b81ade72c8",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "7bbd85b6c1598c503e29625f5d9d9fbcb68ccab94a59b8e2952721b24f5e57f2",
+        "cluster": "7bbd85b6c1598c503e29625f5d9d9fbcb68ccab94a59b8e2952721b24f5e57f2",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "f27e24453a4586dacd5ed991329d26ba58f7a34bf15980420d3b0e23958a8ff4",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "6c8c959824e45c4b2a4672287e33cb61ae1152bd637a69c9a1f49d0269537067",
+        "cluster": "6c8c959824e45c4b2a4672287e33cb61ae1152bd637a69c9a1f49d0269537067",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "301204f6832292742e9e23200a603fb7f308c1871382d3c6ce670ba311d6dbea",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "8379a9aa2a1d979e9c98e5722ffcc90f79ee61ff0054e1a5d8e0b6df0b19d688",
+        "cluster": "8379a9aa2a1d979e9c98e5722ffcc90f79ee61ff0054e1a5d8e0b6df0b19d688",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "8d63d0bc994c98bba335a94a29637097c7aedd5ada471d88bdd1f20f4308f2bb",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "314680bc6fa8cc3ecf022b742e05390037548a9d87b578141802c95641d32cc4",
+        "cluster": "314680bc6fa8cc3ecf022b742e05390037548a9d87b578141802c95641d32cc4",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "15f05066ac1e11bda33e6a0adf0a0165c9ee70f0d73d52c58ff1d926d30c733a",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "0f57430455b508a3890419f6360ca6c8a6455c838ede62bfff18ebe5e12c5340",
+        "cluster": "0f57430455b508a3890419f6360ca6c8a6455c838ede62bfff18ebe5e12c5340",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "a59fa488df798cc9418955ea956f71865e4d93152fd50a9788cad5e96391c4ba",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "fd4fcd3c69a1bbafb37a9eb39fdbd79b07fe110e7aa8dfaa8fe4fb8d9e53b80f",
+        "cluster": "fd4fcd3c69a1bbafb37a9eb39fdbd79b07fe110e7aa8dfaa8fe4fb8d9e53b80f",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "d9cf7f6834b21304b6986e7ac117ed00e001079e8de9200024a04115d8bf5274",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "583dfb6fe54a25eaf882f74cbb6460ef9eb15551b31242cdfb0ad0f77927d162",
+        "cluster": "583dfb6fe54a25eaf882f74cbb6460ef9eb15551b31242cdfb0ad0f77927d162",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "449630f7f0474555645c861ac8b29105aa84ef0bcc5d22fc9ccfa60a992e311c",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "735aa4d7b4843650e4b5a3c300eff2fd14ac5c13d3dd299a237e52866782b4ab",
+        "cluster": "735aa4d7b4843650e4b5a3c300eff2fd14ac5c13d3dd299a237e52866782b4ab",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "5a0aca7dc6cab467f09efba7c30696df400e1365d68646575eef5cb9d3f9d8c7",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "00a81079d2e274b7344a060ff778199f74169d3a6485a6447c0a6adaf779b6af",
+        "cluster": "00a81079d2e274b7344a060ff778199f74169d3a6485a6447c0a6adaf779b6af",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "a143640c393d6595187750616e9da7b227d552350e8a50ba13011688a62a9d2b",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "227719003c143dec23237c0288ea6417356852c074593dcbd332632b6dc624c1",
+        "cluster": "227719003c143dec23237c0288ea6417356852c074593dcbd332632b6dc624c1",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "398e63d54823f0bd3e1a17059d05244dbeb190d0f08e8133226f9b4609c41bb8",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "2f5e5513d10f06339a6260d1e88609f2bfe137277185c3fc3f260a5a50c70b48",
+        "cluster": "2f5e5513d10f06339a6260d1e88609f2bfe137277185c3fc3f260a5a50c70b48",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "partial-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "quote-omission-review",
+              "partial-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "7347d1dd6afdc2cd113e6dcf01e045a977b0087f393bf0309e47c3a850600833",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "14a567ffad90b2ee0f9e08edb21cd7ba45680d7fcf072149b18940c545a5ab83",
+        "cluster": "14a567ffad90b2ee0f9e08edb21cd7ba45680d7fcf072149b18940c545a5ab83",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "partial-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "quote-omission-review",
+              "partial-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "c44a675e53dd52cee15e210e8606ad06c0d09e22d99546d909a6706b063aa6e2",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "9a82b86cca0a506507d0ab99416e6b51f8a91accba80634607323f4145f142fa",
+        "cluster": "9a82b86cca0a506507d0ab99416e6b51f8a91accba80634607323f4145f142fa",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "d400ec635767f9547be5796c0c47a58829fd33d5f61bcd734d3a8fd96c456dea",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "7bfa7addb258da629dcf2ed263aaebfaf026165c007d2219c4b9ba24750edda2",
+        "cluster": "7bfa7addb258da629dcf2ed263aaebfaf026165c007d2219c4b9ba24750edda2",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "527ad908eeea722a4cc8bebf03969199e1a74c30b4ba7fba0f9472ae96f7dfc2",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "f57188d7866d495ab3201031e2e1b46dc1a4831fa58fcba6ce69c5fc177ce03b",
+        "cluster": "f57188d7866d495ab3201031e2e1b46dc1a4831fa58fcba6ce69c5fc177ce03b",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "80e0478055a6c6c14578443bf519482d3798ec13230bcaf44dc931ca9373e2e7",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "cb7ca1103ea1bb59ff553dc14eb6e58e87667d7998a04f82e125806b4f86cf19",
+        "cluster": "cb7ca1103ea1bb59ff553dc14eb6e58e87667d7998a04f82e125806b4f86cf19",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "5a6ea1512e5673fce75857bdc82def1a99dc2793b0b47515417545896d1fec44",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "e2783a050f2d55107d93270fababe315dbdeeab71b5e9465ebf633024a2feba1",
+        "cluster": "e2783a050f2d55107d93270fababe315dbdeeab71b5e9465ebf633024a2feba1",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "a0fba8a9ea78326d50d310dab905305037a0541ffcea90ec28a3050f2e8e46f3",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "7ab3b0438a7708060bd57c3bdaeb31df5a8b9a1cde91f573b94a70bc8a392a9b",
+        "cluster": "7ab3b0438a7708060bd57c3bdaeb31df5a8b9a1cde91f573b94a70bc8a392a9b",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "b705dccd43e5752184f7c1601b09dd8a7395ed770dda674e683db8cc2b02e001",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "ee79ac9ffff86ece9ae0fe048cd9563e94da7f69bf6c304ff5c691d2bd978a4b",
+        "cluster": "ee79ac9ffff86ece9ae0fe048cd9563e94da7f69bf6c304ff5c691d2bd978a4b",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "0f19f48e061ef7a980e169ff9c389e74d76a848af72ab15e148399019a9d8316",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "13851ed58e3aa2ca9db7cb7e238a1111b3693bc816b42baaab384ef9265d6724",
+        "cluster": "13851ed58e3aa2ca9db7cb7e238a1111b3693bc816b42baaab384ef9265d6724",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "6eedea72b0fc2da5e3d6c7878c65bf6e85eaa2f41e53c5811bb8fe4ffb25ee62",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "3ee74efbf7495b3e43e99be8e03cbc5de2bc333ef9d9b0d230c44198e84e32a1",
+        "cluster": "3ee74efbf7495b3e43e99be8e03cbc5de2bc333ef9d9b0d230c44198e84e32a1",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "high",
+            "findings": [
+              "link-mismatch"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "7a480463649f003fdc355dc2f5b7da95eabd2038c47dc58e7e892a6381cc68bc",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "d8ee29c01190f8a155797d5da8c3c99f3d868b18b7ead940c953f3e2f4c87bdd",
+        "cluster": "d8ee29c01190f8a155797d5da8c3c99f3d868b18b7ead940c953f3e2f4c87bdd",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "partial-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "quote-omission-review",
+              "partial-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "68127a560ac43b08e2dd7787e2841f39f5ff7febe3bc86f37909252404b8d867",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "cf61345706ea34a050b440eb51aef01b340785e7d8e33e69fdb562a4fd4b4e55",
+        "cluster": "cf61345706ea34a050b440eb51aef01b340785e7d8e33e69fdb562a4fd4b4e55",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "bfe571ec91066cc727ea7145628a58d8e3393d04920f5d0d2eb94fd2812ef0a5",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "1804c9a7f27612e11452d57ece2516b77c90a12d291db77671845aaab5dcca95",
+        "cluster": "1804c9a7f27612e11452d57ece2516b77c90a12d291db77671845aaab5dcca95",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "partial-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "quote-omission-review",
+              "partial-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "7ae1de27fd07488dfffcc7fee0da2a3245a15170b3507f1520c8a75982e08905",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "a9a5875b5c9dc3f2e4b3199dcf9a7e5eb0222f1945aadaf56e4c1b242e59d15c",
+        "cluster": "a9a5875b5c9dc3f2e4b3199dcf9a7e5eb0222f1945aadaf56e4c1b242e59d15c",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "partial-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review",
+              "quote-omission-review",
+              "partial-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "aecec08265ee8c309487428fecaf0956571ce03371bcf5a57ad3db42963e688b",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "90d72b5871267cb202b76319da3373f523f003c5e3db8e71da5b616f3bd172fe",
+        "cluster": "90d72b5871267cb202b76319da3373f523f003c5e3db8e71da5b616f3bd172fe",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "3449b7228885303cb1de300dd80f75d3c86e80125a21a9dbff6d4443c1262c58",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "c1bd9d8648fcbf3ddca3f319278f2adbac3d7bbb63c58e1d4c74465f3a4ff5c1",
+        "cluster": "c1bd9d8648fcbf3ddca3f319278f2adbac3d7bbb63c58e1d4c74465f3a4ff5c1",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "d9b94ae9f4bc4f9225f8b11744069b6fde7fa09cfcd8109012b1e42cf34c2dbb",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "295b8bc62202192bd8104c895574665620fd36eca23df36211ed1aa5d0ed2837",
+        "cluster": "295b8bc62202192bd8104c895574665620fd36eca23df36211ed1aa5d0ed2837",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "fcec75d24b7bc15221b163949eed4ff189b40f4437fa139f9d3a44b5ee194900",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "b7b05a692d49a2d4a3fac2892b27f661444291f66d43f896c902d70f48ece436",
+        "cluster": "b7b05a692d49a2d4a3fac2892b27f661444291f66d43f896c902d70f48ece436",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "8a03291fcc4be8aa02b7124f72fc79d270583dfbc678c6bd2280369213271640",
+        "source": "phishing-pot",
+        "label": 1,
+        "family": "1c703f291eb8ac67a05795804586c0e5c7779aa36ef34772483436b84654ddab",
+        "cluster": "1c703f291eb8ac67a05795804586c0e5c7779aa36ef34772483436b84654ddab",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "review",
+            "findings": [
+              "model-review"
+            ]
+          },
+          "model": {
+            "status": "review"
+          }
+        }
+      },
+      {
+        "id": "64a46a5f4ae8d5206fb865bca91a759722bc087f97c8407f38041cd21073599b",
+        "source": "python-announcements",
+        "label": 0,
+        "family": "a1a4a885dac0379d3c7a79bc71fc004dcdadc64a4aad3f6131210cb1e97e3ea1",
+        "cluster": "a1a4a885dac0379d3c7a79bc71fc004dcdadc64a4aad3f6131210cb1e97e3ea1",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "ebb075eb621d966b97932197a9480b5be692b4e5ecee25857b301fcf0e654a06",
+        "source": "python-announcements",
+        "label": 0,
+        "family": "54a99fb7c937b7c74938d64ec1003b23b2930386a4414c46fc2fe817ef0d58eb",
+        "cluster": "54a99fb7c937b7c74938d64ec1003b23b2930386a4414c46fc2fe817ef0d58eb",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [
+              "http-link"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [
+              "http-link"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": [
+              "http-link"
+            ]
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "c2f8cf658299c1e5f569772ef8a692956da75ddff0bc47aff1b3cee1320584ea",
+        "source": "python-announcements",
+        "label": 0,
+        "family": "14612c85409f0350cfda656ec08627a0ab3edfe8838da9aecb59fee2330c4d7a",
+        "cluster": "14612c85409f0350cfda656ec08627a0ab3edfe8838da9aecb59fee2330c4d7a",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "eff609fcab0a06e9d1d4e72460fd1709e91743a2f62acb9429f929e55bbf8f95",
+        "source": "python-announcements",
+        "label": 0,
+        "family": "08f123f6c326e7d4e20557d48b782cb3501ba07caa40b2db774b657ec08c57a0",
+        "cluster": "08f123f6c326e7d4e20557d48b782cb3501ba07caa40b2db774b657ec08c57a0",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "718224162381e8781732c96a2c13eef8ae81efc4b5de3059d12baa8bee0bcee0",
+        "source": "python-announcements",
+        "label": 0,
+        "family": "6371ee3ac55b8446b6f6f4d1491f639fd10aa69a0a7a10425827863875e695c4",
+        "cluster": "6371ee3ac55b8446b6f6f4d1491f639fd10aa69a0a7a10425827863875e695c4",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "060895c53117b030e9c9ba4f3b39a370cabe24f849c4088eeca1f0b3f262360f",
+        "source": "python-announcements",
+        "label": 0,
+        "family": "ca766eb72751430fae1e1ef53cdfe736f16098b2970271f3ad7b08de530745a8",
+        "cluster": "ca766eb72751430fae1e1ef53cdfe736f16098b2970271f3ad7b08de530745a8",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [
+              "http-link"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [
+              "http-link"
+            ],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": [
+              "http-link"
+            ]
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "a05683c49a9cd1eeaa40fa8eac0d2fcdd668aa9394e17bda055933b0968be744",
+        "source": "python-announcements",
+        "label": 0,
+        "family": "23e15538e43895b474846ffbf44e79954964eceb92a471fe39365cd092170910",
+        "cluster": "23e15538e43895b474846ffbf44e79954964eceb92a471fe39365cd092170910",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "87776be76e7fd6e9052cba54af9ba24b3c552179ad7d9acb98be38ed03515347",
+        "source": "python-announcements",
+        "label": 0,
+        "family": "acdf8a1d736666be35b6486ed79eeccd07ef870e487d6e6652e13b756383fafc",
+        "cluster": "acdf8a1d736666be35b6486ed79eeccd07ef870e487d6e6652e13b756383fafc",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "8d86efb84679a59cf807efd0789b6754ac706f1461466d59d4d0587166904dcc",
+        "source": "python-announcements",
+        "label": 0,
+        "family": "ba0af6a2c8ad7b01ccc37e5e56134dfa63a59b77ec70e1d1fcc35c0a451d73bc",
+        "cluster": "ba0af6a2c8ad7b01ccc37e5e56134dfa63a59b77ec70e1d1fcc35c0a451d73bc",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "80bedf5a2f33ee153ea43872814ce7db9d063aefdebcaa1dbd31138e618c9542",
+        "source": "python-announcements",
+        "label": 0,
+        "family": "48aa0fb5f45518619d34e282bf9c67440976ef537512d03d3c980e1874091fd6",
+        "cluster": "48aa0fb5f45518619d34e282bf9c67440976ef537512d03d3c980e1874091fd6",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "40c85174b61bbb7c382ab7bf26c4066491b10b7f9cc3cfaad666ddd6b4b1e198",
+        "source": "python-announcements",
+        "label": 0,
+        "family": "ac463e1e0bc5d9e7a3f2a9b39088411defb8d4e13cd338227bc32b9bf99c9b58",
+        "cluster": "ac463e1e0bc5d9e7a3f2a9b39088411defb8d4e13cd338227bc32b9bf99c9b58",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "475a69907c51e5c703d1a835fc2ac5692e247fc5910e3a9030fad9a706bb8e55",
+        "source": "python-announcements",
+        "label": 0,
+        "family": "c1ee1ff38747e6a49e145668001aafa8835e4282f349783afc9dcfa09dc76832",
+        "cluster": "c1ee1ff38747e6a49e145668001aafa8835e4282f349783afc9dcfa09dc76832",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "9b93e27c4de32a677ba00bc323846b020f675eada85d2530749d7ab7edad45a1",
+        "source": "python-announcements",
+        "label": 0,
+        "family": "a38cfad58ef5065511a1924f5f03e0c40cfbe526f5b2440d2dd6880b51c7d032",
+        "cluster": "a38cfad58ef5065511a1924f5f03e0c40cfbe526f5b2440d2dd6880b51c7d032",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "1d6571328956d07601d45e9e146c02e237dbbe4e18ba3fc5bed4a419839041f9",
+        "source": "python-announcements",
+        "label": 0,
+        "family": "a460970ffec82eaface37686135ef23b1ff9675c4ec401477507870db6a8a137",
+        "cluster": "a460970ffec82eaface37686135ef23b1ff9675c4ec401477507870db6a8a137",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "327c2853ae83dcdbfb361dc6c101eb8433052d477d36d15ae6815abbb818579c",
+        "source": "python-announcements",
+        "label": 0,
+        "family": "4e93492748e7a31446cfb6ceffc92e36bf857b093dd2998ec29b40027390482e",
+        "cluster": "4e93492748e7a31446cfb6ceffc92e36bf857b093dd2998ec29b40027390482e",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "68aac7833de3d1359b984f7eb997acb37634d66c1b24e75bdcc27493e9407864",
+        "source": "python-announcements",
+        "label": 0,
+        "family": "69f80bc8e766ace7a851014a1a3525e4b75b28677050ef7a91deda1a90eddaa6",
+        "cluster": "69f80bc8e766ace7a851014a1a3525e4b75b28677050ef7a91deda1a90eddaa6",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "2df1e0411e7d3b4743e94281a849bcfd8e5b46f613e7383de853a5aed5ca4c48",
+        "source": "python-announcements",
+        "label": 0,
+        "family": "8042e08a2f027072faa25340180c1307d59ab54130b84347a93efbdec82fe8e2",
+        "cluster": "8042e08a2f027072faa25340180c1307d59ab54130b84347a93efbdec82fe8e2",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "8fcab6df55e800c89a80771bf905ff0bfb1c5ad8d362e13d1ffcf9b3b19c4569",
+        "source": "python-announcements",
+        "label": 0,
+        "family": "a38a67010a3332d640a056e3e9e24c2f5a58dcc1a9387c96906c332549ab23a5",
+        "cluster": "a38a67010a3332d640a056e3e9e24c2f5a58dcc1a9387c96906c332549ab23a5",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "f1d7aa563431e882dcc7b66efbc120281ddbc469892e164cf8a7065d0318d973",
+        "source": "python-announcements",
+        "label": 0,
+        "family": "6d8c30eccfd409e2a075bd92d315a73bd317a0cbb21c20a7ee83a5619113b68a",
+        "cluster": "6d8c30eccfd409e2a075bd92d315a73bd317a0cbb21c20a7ee83a5619113b68a",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      },
+      {
+        "id": "faf718e584ffb2e777c497c30ec5ca69739ac830e97a121f446995fefa2903f5",
+        "source": "python-announcements",
+        "label": 0,
+        "family": "b1ee902416c9570993b33f5cb5b4bf641fdb0a1d22c42db806b5a89d0ab7695e",
+        "cluster": "b1ee902416c9570993b33f5cb5b4bf641fdb0a1d22c42db806b5a89d0ab7695e",
+        "variant": null,
+        "methods": {
+          "original": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "candidate": {
+            "status": "unverified",
+            "findings": [],
+            "roles": [],
+            "omissions": 0,
+            "blockedOmissions": 0
+          },
+          "v2": {
+            "status": "unverified",
+            "findings": []
+          },
+          "model": {
+            "status": "unverified"
+          }
+        }
+      }
+    ]
+  }
+}

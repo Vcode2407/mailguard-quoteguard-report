@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-26",
+  "extensionVersion": "4.1.3",
+  "copiedSourceFiles": 315,
+  "sourceByteChanges": [
+    "requirements-dev.txt: remove trailing blank line"
+  ],
+  "productionCodeUnchanged": true,
+  "unitTests": {
+    "passed": 206,
+    "failed": 0
+  },
+  "demoHttpAssets": {
+    "checked": 7,
+    "passed": 7
+  },
+  "privateRouteStatus": 404,
+  "scope": "Public distribution checks only; no training or full-corpus rerun."
+}

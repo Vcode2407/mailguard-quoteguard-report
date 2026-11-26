@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-22T14:22:09.282Z",
+  "coreFreeze": "freeze.json",
+  "hashes": {
+    "research/quoteguard-next/data-correction.json": "7bb03e6f00d4fc100b7485e532d091011231f661e9b40d070febce807cc97d93",
+    "research/quoteguard-next/prepare_public_corrected.py": "c651c76646d9cadd87c65de1c9302aac469e9f288d46ffbe0db865b2118ac99e",
+    "research/quoteguard-next/evaluate_corrected.mjs": "f46047d3457079f20c8d6ba7eb43d29e657513f92fb9ddf76bff072db646de53",
+    "data/quoteguard-next-corrected/public.json": "b2556856aebd07172067e9b60fe42b34386ebd27863960157576758e0fed31b9",
+    "research/quoteguard-next/dataset/corrected-manifest.json": "f06558ba87059a6b298220f763e98bffd7210da64c82ce23d182c86cda492c7f"
+  }
+}

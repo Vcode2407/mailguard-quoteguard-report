@@ -1,0 +1,9 @@
+beautifulsoup4==4.14.3
+email-reply-parser==0.5.12
+matplotlib==3.10.8
+reportlab==5.0.1
+numpy==2.5.2
+scipy==1.18.1
+scikit-learn==1.7.2
+pypdf==5.9.0
+pillow==12.2.0

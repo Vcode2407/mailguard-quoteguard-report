@@ -1,0 +1,14 @@
+{
+  "name": "mailguard-local-email-b4",
+  "version": "4.1.3",
+  "private": true,
+  "type": "module",
+  "description": "Local email safety assistant for Chrome; rules and an experimental on-device text model",
+  "scripts": {
+    "test": "node scripts/run-tests.mjs",
+    "demo": "node scripts/demo-server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

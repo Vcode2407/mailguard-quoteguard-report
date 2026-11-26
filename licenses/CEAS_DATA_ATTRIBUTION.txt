@@ -1,0 +1,11 @@
+Additional training source: CEAS_08.csv, Phishing Email Curated Datasets.
+Creator: Arifa Islam Champa. DOI: 10.5281/zenodo.8339691.
+Source: https://zenodo.org/records/8339691
+License declared by record API: Creative Commons Attribution 4.0 International (CC BY 4.0).
+License: https://creativecommons.org/licenses/by/4.0/
+Changes: normalisation, deduplication, grouped split, derived TF-IDF and logistic-regression parameters. Raw CSV not distributed.
+No endorsement by the creators or university is implied.
+Citations requested by record:
+A. I. Champa, M. F. Rabbi, M. F. Zibran, Why phishing emails escape detection: A closer look at the failure points, ISDFS, 2024, pp. 1–6.
+A. I. Champa, M. F. Rabbi, M. F. Zibran, Curated datasets and feature analysis for phishing email detection with machine learning, ICMI, 2024, pp. 1–7.
+Other source terms and third-party notices remain in this licenses directory.

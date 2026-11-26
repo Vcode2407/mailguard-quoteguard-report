@@ -1,0 +1,40 @@
+{
+  "version": "1.0",
+  "date": "2026-11-20",
+  "status": "Local protocol frozen before evaluation, not externally preregistered",
+  "researchQuestion": "Can quote-role interpretation reduce false alerts on protective reports while preserving detection of endorsed quoted requests?",
+  "methods": [
+    "full-visible",
+    "strip-quotes",
+    "reply-parser",
+    "model-only",
+    "quoteguard-v1",
+    "quoteguard-v2",
+    "no-role-ablation"
+  ],
+  "primaryEndpoints": [
+    "awareness alert rate including review",
+    "active-request flag recall",
+    "active-request high-confidence recall",
+    "ambiguous review rate",
+    "family paired success"
+  ],
+  "statistics": "95% cluster bootstrap by scenario template, 2000 resamples, seed 20261120; paired differences on same clusters; descriptive, not human-ground-truth significance",
+  "development": "Only development variants may inform candidate changes. Validation chooses no threshold for rule methods. Final test and external probe run once after freeze.",
+  "budget": {
+    "localOnly": true,
+    "meteredModelCalls": 0,
+    "candidateLimit": 1,
+    "developmentEvaluationBudget": 2,
+    "finalEvaluationBudget": 1
+  },
+  "labels": "Constructed labels from AI-authored scenario transformations, pending independent human annotation. Public corpus labels are spam/ham, not quote roles or phishing-only.",
+  "exclusions": "No raw private mail, no external message delivery, no cloud models; no retraining of frozen MailGuard classifier",
+  "limits": [
+    "Same-developer authorship bias",
+    "Shared structural constructors across splits",
+    "No contemporary university representativeness",
+    "No claim of peer-reviewed baseline reproduction",
+    "No patent novelty clearance"
+  ]
+}

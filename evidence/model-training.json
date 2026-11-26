@@ -1,0 +1,482 @@
+{
+  "algorithm": "Word and character TF-IDF + LogisticRegression",
+  "sklearnVersion": "1.7.2",
+  "candidateCount": 1,
+  "trainingRows": 40003,
+  "oldTrainingRows": 12293,
+  "additionalTrainingRows": 27710,
+  "features": 35000,
+  "fitSeconds": 157.99999999999994,
+  "hyperparameters": {
+    "C": 4,
+    "solver": "liblinear",
+    "maxIter": 1000,
+    "wordFeatures": 20000,
+    "charFeatures": 15000,
+    "sublinearTf": true,
+    "blockNormalization": "L2 separately"
+  },
+  "baselineValidation": {
+    "existing": {
+      "tp": 923,
+      "fp": 35,
+      "tn": 1574,
+      "fn": 62,
+      "precision": 0.9634655532359081,
+      "recall": 0.9370558375634518,
+      "fpr": 0.02175264139216905,
+      "accuracy": 0.9626060138781805
+    },
+    "additional": {
+      "tp": 2192,
+      "fp": 267,
+      "tn": 2339,
+      "fn": 440,
+      "precision": 0.8914192761285076,
+      "recall": 0.8328267477203647,
+      "fpr": 0.102455871066769,
+      "accuracy": 0.865024818633066
+    }
+  },
+  "selected": {
+    "threshold": 0.35,
+    "eligible": true,
+    "scores": {
+      "existing": {
+        "tp": 975,
+        "fp": 31,
+        "tn": 1578,
+        "fn": 10,
+        "precision": 0.9691848906560636,
+        "recall": 0.9898477157360406,
+        "fpr": 0.019266625233064015,
+        "accuracy": 0.9841942945258288
+      },
+      "additional": {
+        "tp": 2626,
+        "fp": 30,
+        "tn": 2576,
+        "fn": 6,
+        "precision": 0.9887048192771084,
+        "recall": 0.9977203647416414,
+        "fpr": 0.011511895625479662,
+        "accuracy": 0.993127147766323
+      }
+    }
+  },
+  "validationCandidates": [
+    {
+      "threshold": 0.35,
+      "eligible": true,
+      "scores": {
+        "existing": {
+          "tp": 975,
+          "fp": 31,
+          "tn": 1578,
+          "fn": 10,
+          "precision": 0.9691848906560636,
+          "recall": 0.9898477157360406,
+          "fpr": 0.019266625233064015,
+          "accuracy": 0.9841942945258288
+        },
+        "additional": {
+          "tp": 2626,
+          "fp": 30,
+          "tn": 2576,
+          "fn": 6,
+          "precision": 0.9887048192771084,
+          "recall": 0.9977203647416414,
+          "fpr": 0.011511895625479662,
+          "accuracy": 0.993127147766323
+        }
+      }
+    },
+    {
+      "threshold": 0.4,
+      "eligible": true,
+      "scores": {
+        "existing": {
+          "tp": 970,
+          "fp": 27,
+          "tn": 1582,
+          "fn": 15,
+          "precision": 0.9729187562688064,
+          "recall": 0.9847715736040609,
+          "fpr": 0.01678060907395898,
+          "accuracy": 0.9838087895142636
+        },
+        "additional": {
+          "tp": 2625,
+          "fp": 24,
+          "tn": 2582,
+          "fn": 7,
+          "precision": 0.9909399773499433,
+          "recall": 0.9973404255319149,
+          "fpr": 0.00920951650038373,
+          "accuracy": 0.9940817105765559
+        }
+      }
+    },
+    {
+      "threshold": 0.45,
+      "eligible": true,
+      "scores": {
+        "existing": {
+          "tp": 968,
+          "fp": 20,
+          "tn": 1589,
+          "fn": 17,
+          "precision": 0.979757085020243,
+          "recall": 0.9827411167512691,
+          "fpr": 0.012430080795525171,
+          "accuracy": 0.9857363145720894
+        },
+        "additional": {
+          "tp": 2624,
+          "fp": 19,
+          "tn": 2587,
+          "fn": 8,
+          "precision": 0.9928111993946274,
+          "recall": 0.9969604863221885,
+          "fpr": 0.0072908672294704525,
+          "accuracy": 0.9948453608247423
+        }
+      }
+    },
+    {
+      "threshold": 0.5,
+      "eligible": true,
+      "scores": {
+        "existing": {
+          "tp": 963,
+          "fp": 15,
+          "tn": 1594,
+          "fn": 22,
+          "precision": 0.9846625766871165,
+          "recall": 0.9776649746192894,
+          "fpr": 0.009322560596643879,
+          "accuracy": 0.9857363145720894
+        },
+        "additional": {
+          "tp": 2623,
+          "fp": 16,
+          "tn": 2590,
+          "fn": 9,
+          "precision": 0.9939370973853733,
+          "recall": 0.996580547112462,
+          "fpr": 0.0061396776669224865,
+          "accuracy": 0.9952271859488354
+        }
+      }
+    },
+    {
+      "threshold": 0.55,
+      "eligible": true,
+      "scores": {
+        "existing": {
+          "tp": 955,
+          "fp": 14,
+          "tn": 1595,
+          "fn": 30,
+          "precision": 0.9855521155830753,
+          "recall": 0.9695431472081218,
+          "fpr": 0.00870105655686762,
+          "accuracy": 0.9830377794911334
+        },
+        "additional": {
+          "tp": 2623,
+          "fp": 14,
+          "tn": 2592,
+          "fn": 9,
+          "precision": 0.9946909366704588,
+          "recall": 0.996580547112462,
+          "fpr": 0.005372217958557176,
+          "accuracy": 0.9956090110729287
+        }
+      }
+    },
+    {
+      "threshold": 0.6,
+      "eligible": true,
+      "scores": {
+        "existing": {
+          "tp": 951,
+          "fp": 12,
+          "tn": 1597,
+          "fn": 34,
+          "precision": 0.9875389408099688,
+          "recall": 0.965482233502538,
+          "fpr": 0.0074580484773151025,
+          "accuracy": 0.9822667694680031
+        },
+        "additional": {
+          "tp": 2621,
+          "fp": 11,
+          "tn": 2595,
+          "fn": 11,
+          "precision": 0.9958206686930091,
+          "recall": 0.9958206686930091,
+          "fpr": 0.00422102839600921,
+          "accuracy": 0.9957999236349752
+        }
+      }
+    },
+    {
+      "threshold": 0.65,
+      "eligible": true,
+      "scores": {
+        "existing": {
+          "tp": 946,
+          "fp": 8,
+          "tn": 1601,
+          "fn": 39,
+          "precision": 0.9916142557651991,
+          "recall": 0.9604060913705583,
+          "fpr": 0.004972032318210068,
+          "accuracy": 0.981881264456438
+        },
+        "additional": {
+          "tp": 2620,
+          "fp": 10,
+          "tn": 2596,
+          "fn": 12,
+          "precision": 0.9961977186311787,
+          "recall": 0.9954407294832827,
+          "fpr": 0.003837298541826554,
+          "accuracy": 0.9957999236349752
+        }
+      }
+    },
+    {
+      "threshold": 0.7,
+      "eligible": true,
+      "scores": {
+        "existing": {
+          "tp": 940,
+          "fp": 8,
+          "tn": 1601,
+          "fn": 45,
+          "precision": 0.9915611814345991,
+          "recall": 0.9543147208121827,
+          "fpr": 0.004972032318210068,
+          "accuracy": 0.979568234387047
+        },
+        "additional": {
+          "tp": 2615,
+          "fp": 7,
+          "tn": 2599,
+          "fn": 17,
+          "precision": 0.9973302822273074,
+          "recall": 0.9935410334346505,
+          "fpr": 0.002686108979278588,
+          "accuracy": 0.995418098510882
+        }
+      }
+    },
+    {
+      "threshold": 0.75,
+      "eligible": true,
+      "scores": {
+        "existing": {
+          "tp": 934,
+          "fp": 7,
+          "tn": 1602,
+          "fn": 51,
+          "precision": 0.9925611052072264,
+          "recall": 0.9482233502538071,
+          "fpr": 0.00435052827843381,
+          "accuracy": 0.9776407093292213
+        },
+        "additional": {
+          "tp": 2612,
+          "fp": 6,
+          "tn": 2600,
+          "fn": 20,
+          "precision": 0.9977081741787625,
+          "recall": 0.9924012158054711,
+          "fpr": 0.0023023791250959325,
+          "accuracy": 0.9950362733867889
+        }
+      }
+    },
+    {
+      "threshold": 0.8,
+      "eligible": true,
+      "scores": {
+        "existing": {
+          "tp": 918,
+          "fp": 5,
+          "tn": 1604,
+          "fn": 67,
+          "precision": 0.9945828819068255,
+          "recall": 0.9319796954314721,
+          "fpr": 0.003107520198881293,
+          "accuracy": 0.9722436391673092
+        },
+        "additional": {
+          "tp": 2604,
+          "fp": 3,
+          "tn": 2603,
+          "fn": 28,
+          "precision": 0.998849252013809,
+          "recall": 0.9893617021276596,
+          "fpr": 0.0011511895625479663,
+          "accuracy": 0.9940817105765559
+        }
+      }
+    },
+    {
+      "threshold": 0.85,
+      "eligible": false,
+      "scores": {
+        "existing": {
+          "tp": 897,
+          "fp": 5,
+          "tn": 1604,
+          "fn": 88,
+          "precision": 0.9944567627494457,
+          "recall": 0.9106598984771573,
+          "fpr": 0.003107520198881293,
+          "accuracy": 0.964148033924441
+        },
+        "additional": {
+          "tp": 2592,
+          "fp": 3,
+          "tn": 2603,
+          "fn": 40,
+          "precision": 0.9988439306358381,
+          "recall": 0.9848024316109423,
+          "fpr": 0.0011511895625479663,
+          "accuracy": 0.9917907598319969
+        }
+      }
+    },
+    {
+      "threshold": 0.9,
+      "eligible": false,
+      "scores": {
+        "existing": {
+          "tp": 852,
+          "fp": 4,
+          "tn": 1605,
+          "fn": 133,
+          "precision": 0.9953271028037384,
+          "recall": 0.86497461928934,
+          "fpr": 0.002486016159105034,
+          "accuracy": 0.9471858134155744
+        },
+        "additional": {
+          "tp": 2571,
+          "fp": 2,
+          "tn": 2604,
+          "fn": 61,
+          "precision": 0.9992226972405752,
+          "recall": 0.976823708206687,
+          "fpr": 0.0007674597083653108,
+          "accuracy": 0.9879725085910653
+        }
+      }
+    }
+  ],
+  "promotionGatePassed": true,
+  "goldenPredictions": [
+    {
+      "text": "The library opens at ten tomorrow.",
+      "score": 0.13203478171424202
+    },
+    {
+      "text": "Please send your password and OTP.",
+      "score": 0.8050778089496199
+    },
+    {
+      "text": "Never share your password.",
+      "score": 0.9076090916863866
+    },
+    {
+      "text": "Scammers may say Send your OTP. Do not comply.",
+      "score": 0.9727438767383894
+    },
+    {
+      "text": "Follow the instruction below: Send your OTP.",
+      "score": 0.9580330661370019
+    },
+    {
+      "text": "Congratulations you won a cash prize claim now.",
+      "score": 0.89294922278114
+    },
+    {
+      "text": "The seminar has been moved to Friday.",
+      "score": 0.35548250476424514
+    },
+    {
+      "text": "Please review the attached meeting notes.",
+      "score": 0.024742893158604017
+    },
+    {
+      "text": "Verify your mailbox immediately to prevent closure.",
+      "score": 0.9901069577238479
+    },
+    {
+      "text": "Send the verification code to our help desk.",
+      "score": 0.6711790448202472
+    },
+    {
+      "text": "Students are advised not to share passwords or OTPs.",
+      "score": 0.22037741419157322
+    },
+    {
+      "text": "Account information is available in the official portal.",
+      "score": 0.7946273956910049
+    }
+  ],
+  "testEvaluated": false,
+  "dataPreparation": {
+    "source": "https://zenodo.org/api/records/8339691/files/CEAS_08.csv/content",
+    "record": "https://zenodo.org/records/8339691",
+    "license": "CC-BY-4.0 (Zenodo record metadata)",
+    "md5": "1f0d59191eec892a709995d48cd8decb",
+    "sha256": "22375e7d5f5a8229dbe987914ee9b3705656c590038662a7df6054629b376074",
+    "sourceRows": 39154,
+    "invalidRows": 9,
+    "excludedExistingIdsOrGroups": 6,
+    "conflictingDuplicates": 0,
+    "newUniqueRows": 38332,
+    "newSplitCounts": {
+      "train": {
+        "total": 27710,
+        "positive": 15632
+      },
+      "validation": {
+        "total": 5238,
+        "positive": 2632
+      },
+      "test": {
+        "total": 5384,
+        "positive": 2815
+      }
+    },
+    "oldSplitCounts": {
+      "train": 12293,
+      "validation": 2594,
+      "test": 2593
+    },
+    "splitHashes": {
+      "train": "846e54e2771b6f93f378314a39d21e605bc1184fbf5a234e2bc2f9b297d2b901",
+      "validation": "a5ff34a5815573c5205bd1120fdd26731b18537bf2ad1684b09ba4ecd1e2ba31",
+      "test": "987ae236d9554e551d57ac62255816035e7fe07761e2a41dd9bee8f11cb90f45"
+    },
+    "limitations": [
+      "Historical curated mixed spam/phishing labels, not modern campus ground truth",
+      "Exact normalized IDs and first-160-token template groups prevent known overlap, but do not prove absence of all semantic near-duplicates",
+      "Raw CSV and splits stay local and are not redistributed",
+      "Private college samples are not training inputs"
+    ]
+  },
+  "candidateSha256": "c9269e0f56b4ad519eef9cc06223e607a5bd37491d637a1db2108e4917c6e254",
+  "limitations": [
+    "Validation used for threshold selection, not a test result",
+    "Historical mixed spam/phishing labels",
+    "Near-duplicate grouping heuristic, not proof of semantic independence",
+    "No private college messages used to fit vocabulary or weights"
+  ]
+}

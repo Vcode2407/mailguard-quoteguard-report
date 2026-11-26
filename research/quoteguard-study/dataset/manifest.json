@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-20",
+  "constructedRows": 1920,
+  "families": 240,
+  "scenarioClusters": 24,
+  "splits": {
+    "development": 640,
+    "validation": 320,
+    "test": 960
+  },
+  "constructedSha256": "d918e238aa01f986cff87993c8292c0ff368f1f5cd6d1fb57249469aac8865c8",
+  "externalRows": 1266,
+  "externalLabels": {
+    "0": 522,
+    "1": 744
+  },
+  "externalQuoted": 333,
+  "excludedPriorCorpusOverlap": 1291,
+  "externalSha256": "254052bd9f01f0f443333df83f88b0a9f9ea25dac308986ecd1dd276a44af8a2",
+  "archives": [
+    {
+      "url": "https://spamassassin.apache.org/old/publiccorpus/20030228_easy_ham_2.tar.bz2",
+      "sha256": "b4bd3dc5ae5b40f38e99a0e41ad7d16b428b56e818e3a6ffa07330d62004dd38",
+      "bytes": 1077892
+    },
+    {
+      "url": "https://spamassassin.apache.org/old/publiccorpus/20050311_spam_2.tar.bz2",
+      "sha256": "44280a0e28bf7645b2279e8e42659271ad82c6f40bf8d364dbda7f1df344a765",
+      "bytes": 2059029
+    }
+  ],
+  "licenseNotice": "SpamAssassin corpus copyright remains with original senders. Only hashes/aggregate results packaged. Constructed messages are AI-authored, not publicly released; licensing decision pending, with provenance label retained.",
+  "externalLimits": [
+    "Historical spam/ham labels, not awareness labels",
+    "Source-family overlap may remain despite exact/group exclusions",
+    "HTML converted to inert text, not original-client rendering",
+    "No raw headers, attachments or source body exported into release"
+  ]
+}

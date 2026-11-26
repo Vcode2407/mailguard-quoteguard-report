@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-22",
+  "paidCalls": 0,
+  "checks": "One at a time; reuse v4 saved predictions. No model training.",
+  "scope": "Fix known false alerts, preserve saved real-source positive detections, add paired adversarial regression and improve demo UI.",
+  "cohorts": "The prior 80 and 960 authored sets are now development regression. Real-source saved corpora are also reused regression. No independent natural-mail or novelty claim.",
+  "gates": [
+    "All project unit tests",
+    "Known false alerts resolved",
+    "No lost previously detected positives on public/historical regression",
+    "No new false alerts on those corpora",
+    "Interactive UI outcomes match actual engine"
+  ],
+  "quota": "No quota-limited service involved; no paid inference."
+}

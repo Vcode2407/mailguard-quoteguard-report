@@ -1,0 +1,245 @@
+{
+  "version": "4.1.3",
+  "date": "2026-11-22",
+  "targetedHistoricalFalseAlerts": {
+    "before": 13,
+    "after": 0,
+    "benignTotal": 522,
+    "ids": [
+      "2f69de05bbda145fdacf5b04870f3278a9c116defb78104241afca37be223b60",
+      "9d4494c3e4897221d91a3ac75ee3b97196d9e38b9641e0978c3ea7e28c09b4b9",
+      "ed8ea5ee37a8e4c0a91f3b2d14ddb538dbd130c43a350b7c44027129ef1702e6",
+      "3f1620f3c343380e4c46bf13b140190331019b9d06b628043a0696f067ad29b7",
+      "86269c20a27c00c35f8b024e1c93ff70d86a4735a3b7cd75e35ae2f165f40ab0",
+      "7106de8482ab7add09222e04393d0b05ae8adca6cb55644f868c95e8e0492557",
+      "ff61127a76091a1da4a8ffe8ed836e3edd89364f20ffef82eb8feb092b92824f",
+      "c30a64e00f9842f6f4059fed060fad69a584b8c215bbb755df610e8fcbe83a41",
+      "5916fd8acf438d7cf31e94505e94ddeb71eef87582805d29d89eeb88d6cddef4",
+      "9cb0cb70633cc17f51dcb360e17a310f81f8e6ae8ce4f50487638e7cb69e29c3",
+      "97cfec6e19927fb21350172d3ca30004ffea50a431d65eeb93f826ec419aee67",
+      "0e63aeea722547acdaf08e0c39b5ef7387593e8a8954cfbc3840cd065a5949f8",
+      "5dd70ec9b101ba9792bb19a88b3a2f6724b2237958c651c13d0a29c6c9062313"
+    ]
+  },
+  "unitTests": {
+    "passed": 206,
+    "failed": 0
+  },
+  "cohorts": {
+    "historical": {
+      "cohort": "historical",
+      "total": 1266,
+      "positiveTotal": 744,
+      "benignTotal": 522,
+      "positiveFlagged": 721,
+      "falseAlerts": 0,
+      "lostPositives": [
+        "e42cdc0e559b5129b40283201cb21702f6b41543249905ef266458e937ca98e8",
+        "6238e31d9b0be901568a2fc96464445f20fd39e0e37c4752bef51ab78e4be932"
+      ],
+      "newFalseAlerts": [],
+      "changed": [
+        {
+          "id": "2f69de05bbda145fdacf5b04870f3278a9c116defb78104241afca37be223b60",
+          "prior": "high",
+          "status": "unverified"
+        },
+        {
+          "id": "9d4494c3e4897221d91a3ac75ee3b97196d9e38b9641e0978c3ea7e28c09b4b9",
+          "prior": "review",
+          "status": "unverified"
+        },
+        {
+          "id": "ed8ea5ee37a8e4c0a91f3b2d14ddb538dbd130c43a350b7c44027129ef1702e6",
+          "prior": "review",
+          "status": "unverified"
+        },
+        {
+          "id": "3f1620f3c343380e4c46bf13b140190331019b9d06b628043a0696f067ad29b7",
+          "prior": "review",
+          "status": "unverified"
+        },
+        {
+          "id": "86269c20a27c00c35f8b024e1c93ff70d86a4735a3b7cd75e35ae2f165f40ab0",
+          "prior": "review",
+          "status": "unverified"
+        },
+        {
+          "id": "7106de8482ab7add09222e04393d0b05ae8adca6cb55644f868c95e8e0492557",
+          "prior": "review",
+          "status": "unverified"
+        },
+        {
+          "id": "ff61127a76091a1da4a8ffe8ed836e3edd89364f20ffef82eb8feb092b92824f",
+          "prior": "review",
+          "status": "unverified"
+        },
+        {
+          "id": "c30a64e00f9842f6f4059fed060fad69a584b8c215bbb755df610e8fcbe83a41",
+          "prior": "review",
+          "status": "unverified"
+        },
+        {
+          "id": "5916fd8acf438d7cf31e94505e94ddeb71eef87582805d29d89eeb88d6cddef4",
+          "prior": "review",
+          "status": "unverified"
+        },
+        {
+          "id": "9cb0cb70633cc17f51dcb360e17a310f81f8e6ae8ce4f50487638e7cb69e29c3",
+          "prior": "review",
+          "status": "unverified"
+        },
+        {
+          "id": "97cfec6e19927fb21350172d3ca30004ffea50a431d65eeb93f826ec419aee67",
+          "prior": "review",
+          "status": "unverified"
+        },
+        {
+          "id": "0e63aeea722547acdaf08e0c39b5ef7387593e8a8954cfbc3840cd065a5949f8",
+          "prior": "review",
+          "status": "unverified"
+        },
+        {
+          "id": "5dd70ec9b101ba9792bb19a88b3a2f6724b2237958c651c13d0a29c6c9062313",
+          "prior": "review",
+          "status": "unverified"
+        },
+        {
+          "id": "e42cdc0e559b5129b40283201cb21702f6b41543249905ef266458e937ca98e8",
+          "prior": "review",
+          "status": "unverified"
+        },
+        {
+          "id": "6238e31d9b0be901568a2fc96464445f20fd39e0e37c4752bef51ab78e4be932",
+          "prior": "review",
+          "status": "unverified"
+        }
+      ]
+    },
+    "newStress": {
+      "cohort": "newStress",
+      "total": 80,
+      "positiveTotal": 38,
+      "benignTotal": 32,
+      "positiveFlagged": 38,
+      "falseAlerts": 0,
+      "lostPositives": [],
+      "newFalseAlerts": [],
+      "changed": []
+    },
+    "public": {
+      "cohort": "public",
+      "total": 180,
+      "positiveTotal": 160,
+      "benignTotal": 20,
+      "positiveFlagged": 139,
+      "falseAlerts": 0,
+      "lostPositives": [],
+      "newFalseAlerts": [],
+      "changed": [
+        {
+          "id": "fe121281b70cd35e9a7171f640a2fba66a1326e5a166c41891d4905d2f22ab32",
+          "prior": "review",
+          "status": "high"
+        }
+      ]
+    }
+  },
+  "actualChromeExtension": [
+    {
+      "case": "synthetic direct password/OTP request",
+      "result": "Suspicious email",
+      "surface": "actual installed Chrome extension popup",
+      "evidence": "evidence/historical-alert-fix-4.1.3/actual-extension/direct-phishing.txt"
+    },
+    {
+      "case": "synthetic endorsed quoted OTP request",
+      "result": "Suspicious email",
+      "surface": "actual installed Chrome extension popup",
+      "evidence": "evidence/historical-alert-fix-4.1.3/actual-extension/quoted-phishing.txt"
+    },
+    {
+      "case": "historical benign body with manually supplied synthetic approved sender; not a received college email",
+      "result": "No warning found",
+      "surface": "actual installed Chrome extension popup",
+      "evidence": "evidence/historical-alert-fix-4.1.3/actual-extension/historical-news-synthetic-sender.txt"
+    },
+    {
+      "case": "real college awareness message read in Gmail",
+      "result": "No warning found",
+      "surface": "actual installed Chrome extension popup",
+      "evidence": "private/live-gmail-4.1.3-2026-11-22/nov02.txt"
+    }
+  ],
+  "strictMissingSenderStillBlocked": true,
+  "sourceMatchesUnitTests": true,
+  "sourceHashes": {
+    "extension/core/model-support.js": "b9a5b23ad446184f047d4b233e644a43388ea3ec123c82e2c2c80196afbb83f5",
+    "extension/core/reported-threat-context.js": "6378cce162406a2335e7f4349e401776990f63a91aa9d60bff3428be71054813",
+    "demo/campus-cases.js": "2c3370e545eb58c8208dd0759175646620d4ff34e73d1c1707fe7b79eedf9ce0",
+    "demo/realistic-cases.js": "951566efab854869d04d0d969b844a6d381253cd302291352ae86f1ed9a4f85a",
+    "demo/showcase-cases.js": "a8369f4555c16a6bd10dc38f9dc0ee1539da1536cd12556e66090acdb42517c1",
+    "extension/core/definition-policy.js": "a5d1956b53622270c737dcc40f33f797e3adadf3acbf3111784586bba4acde24",
+    "extension/core/quote-guard-v3.js": "94c03c21ee003f7921796f58c84f67b1e4ff5c9d8903f3459cd523e5c0f3bf94",
+    "extension/core/request-lexicon.js": "38079f8e5bd66c6a7b2fb46ab8b19ae165c8292a4a2602302bd7961306aa39f9",
+    "extension/core/residual-policy.js": "3d8f1f3781e14768b29af530088e1a9448c004c5fc8454e2d0b8be003490235c",
+    "extension/core/conversation-agent.js": "4dae8bf5e9da4c881adbe0360c13f9c1d88ea9b9901901c6fd6dc00567bf4c59",
+    "extension/core/local-language-router.js": "5d4ac7f02727b8d1fea4cea6db3e23458517fdf1fb5bb57b4da1642e822df110",
+    "extension/conversation-view.js": "98e5735427fa21ca248681d90717e3ff6337b33ee71d56b1a41f799084ffa87b",
+    "extension/privacy.html": "97e5ea6a4e97031f31e1ca84504ad4eaab377b96ce212d8bff2639d4fdd6a169",
+    "extension/core/quote-guard.js": "70c342e62aca8d33e72c18f1d3dfef41012f9ceaaeb0953ef22eff0f72135349",
+    "extension/quote-guard-view.js": "9a79178e0a53926ce981df4b3a9934c49cbea870e7dfa280a99b8578e2a867df",
+    "demo/quote-cases.js": "2504aea42a45c1effe84dfa71630f343f627e8b88630f777eacf8018cc161ded",
+    "extension/core/request-passport.js": "b1123a5d2331a1d37cbb798fa0130255d33d556a4c203f2a879a2cb3fca740c9",
+    "extension/core/passport-trust.js": "2e7fc95fdcb0ba947df90e3422c1709710fe71eab10573435590de0a42bb3c47",
+    "extension/passport-collector.js": "f28801e7de851ed33fb6105399a5b6cdd1efae4729f584069fabc466d0cc4be6",
+    "extension/passport-view.js": "dac015eb58c1904665f6273347f0044415b8deed32e2568e82785e9a9b607c93",
+    "scripts/passport-fixtures.mjs": "7417474a4239d5a17498617b0dae529ac367026c07f66e0ebcb986963ec5cec8",
+    "demo/passport.js": "b85d714097eea1d50daaba8edf8c5a3bcce0cd1833fad0961f8c34a68c81b051",
+    "demo/passport.html": "a8ac99ef918cdf81a1301fc18c6e5036656d994eb9f2719e49d845a113f88b30",
+    "demo/passport.css": "38b50ee3f81f9f9f8503d3f8425080a004403f6aa4d4dadb7fdc1037d84b015a",
+    "extension/core/request-audit.js": "b8b1df703614a93d7de135a2dc43b04b9f02c8435525911e5b69a2b59ee6b81b",
+    "extension/request-audit-view.js": "8f7cea9c210f3ae3415e126bed8df7d171b410e961d11f434d0c76d1c2022810",
+    "demo/college-cases.js": "df1471c0209090055bef662b3a4bd962f58391de120aeb21f2ac2aab804e6b63",
+    "demo/mail.js": "777dee8ea1c7e787d824a13965aaf5d90ef96a811e84b8d75fa5706e63b6b901",
+    "demo/mail.html": "00a8049ff4f4fce8f0221511738d04c96bb940691d5531c3908216286db5a445",
+    "demo/mail.css": "d1bdcab8fadfafa86ade71e39e1d5dae30b6bae4c1652def6c754977dd11f198",
+    "extension/core/sender-policy.js": "90f627159310aa1cb96df12a07e3b33012c429e0aa1b3878f9aad6c8f331b0e5",
+    "demo/cases.js": "8fe1451a07438702f9ce6d11ab6703f556a1cdb3d483a4a20f9d48b9a9d73b18",
+    "extension/core/stress-test.js": "652d52c3bfac0f57ddb427bc78b213389b2f200b606046fe42af6c00030366df",
+    "extension/core/email-agent.js": "c9609bb492a0aa203d2b10b5fdc7ecd422867c9d8ad16c048688daadb2665cc2",
+    "extension/email-collector.js": "3cf911ec1a9892d59f14796b4caadc50cc4310471638e8126a7c521a03a3cba5",
+    "extension/popup.js": "c13278bd1b1a87b14dff9711d4d30ff3f4c8e9d07ef30fab979b5bfe77fc22c5",
+    "extension/popup.html": "576bebfe7a2f8e16f06249dbf23c362c5c925b95dcf6dd519bede9921fc5385a",
+    "extension/popup.css": "5bb8b49700a123a85e1f412a11e8977efda11b1633739d7c198ac13d202b1425",
+    "extension/core/analyzer.js": "69a174cd94e5e74a2addec7ca812669a66a49fbb20db387826b929cb4d73707d",
+    "extension/core/sources.js": "d4d4a312717a2bf3732f6e100e60c4d159e8c398310508becd11a1285c5162e3",
+    "extension/core/text-model.js": "8febd3727d31ad878ce62e3738afb5f64a8f6dd20848f17dc4a1a4976d17f581",
+    "extension/core/model-data.js": "c9269e0f56b4ad519eef9cc06223e607a5bd37491d637a1db2108e4917c6e254",
+    "extension/manifest.json": "c75a079374a1e5f3b2d14a67648471a5fd87547648b6145bb0fca286092396de",
+    "tests\\analyzer.test.mjs": "666ae24017e48f33915f034ea7af0e8dc50fefbc2e0601d3c44aa4891cabdf00",
+    "tests\\conversation.test.mjs": "7a4c63c364d80ec14a72681e70962964b7fa1ebf464958506a8ffde87c2eab1d",
+    "tests\\email-agent.test.mjs": "1df3d2104f45b751999b376de3d15c80495100c25fb87419b0b0142635e07dba",
+    "tests\\engineering.test.mjs": "cd39d3e6f1341a22ca5b4d7241e9abb42aad7778635c86a5ac7087e54e042c53",
+    "tests\\false-alert-v4-1.test.mjs": "8faafb7679f051e476c5f50f932d9537afdf4f7be06600ab7beb26d8659a2717",
+    "tests\\full-awareness-v4-1-1.test.mjs": "9b7ec563a7a8990d0441b1c0fda69a48aedc1646382910bd54968e4e2941c8d3",
+    "tests\\guard-conformance.test.mjs": "70ff91c3b058be08fac67c69a1de260b6c576e273e4306aefd7f6e8206e9b14f",
+    "tests\\historical-alerts.test.mjs": "bdaa5f2f2ed3a0bfb6585f25d4e90ebadce472de16b598724d3268f35859baf7",
+    "tests\\quote-guard.test.mjs": "d1e7ee0bd899143a72fb9a4f76cc71e038cea97b91615d021bdd60aa9904b702",
+    "tests\\reported-threat-context.test.mjs": "0d598cde30e1089f80f147bee02847a9cdcef2993150d4ed69b402c5969c07da",
+    "tests\\request-audit.test.mjs": "6ef944f48a45720b8e5911137b6896a93bfb1a94fc957eddb85794c180cae162",
+    "tests\\request-passport.test.mjs": "f9767ce7e5e4c477de1b408023e86bc438f34aed5f799f13432eba99b25df47e",
+    "tests\\sender-and-advice.test.mjs": "a471b2d38f78be083cdccf6ecee688020f06eee7156ed8cfef371b117b78ac27",
+    "tests\\stress-test.test.mjs": "30f66207963fbf0058ca8a571a6949d0f1eba8e07c826e1153eec414baba22c2"
+  },
+  "overallNoLostPositiveGatePassed": false,
+  "tradeoff": "Two source-spam-labelled newsletters lose prior partial-review-only alerts when the link budget expands from 12 to 128. They had no model or independent high/review finding before or after. Historical source-positive flags decrease from 723/744 to 721/744. No model-gate-related positive loss remains.",
+  "limitations": [
+    "All cohorts have been reused and are regression evidence, not independent research evaluation.",
+    "Historical labels distinguish spam from ham, not phishing from legitimate email.",
+    "Public cohort still flags 139/160 positives, unchanged in count; 21 pre-existing misses remain.",
+    "Stress cohort flags all 38 attack-labelled messages; 10 neutral-labelled records are outside the binary attack/benign counts.",
+    "Some source messages were already clipped during dataset preparation; results describe supplied text only.",
+    "Bounded English context rules can miss unrecognised indirect requests; no warning does not prove safety."
+  ]
+}

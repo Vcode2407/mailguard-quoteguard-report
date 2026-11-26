@@ -1,0 +1,17 @@
+import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';import {fileURLToPath} from 'node:url';
+import {reviewEmail} from '../../extension/core/email-agent.js';
+const here=path.dirname(fileURLToPath(import.meta.url)),root=path.resolve(here,'../..');
+const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
+for(const [p,h]of Object.entries(read('research/quoteguard-v4-1/freeze.json').hashes))if(crypto.createHash('sha256').update(fs.readFileSync(path.join(root,p))).digest('hex')!==h)throw Error('Frozen source changed: '+p);
+const name=process.argv[2];const paths={newStress:'research/quoteguard-engineering/dataset/challenge.json',constructed:'research/quoteguard-study/dataset/constructed.json',historical:'data/quoteguard-study/external.json',public:'data/quoteguard-next-corrected/public.json',college:'private/college-mail/reviewed-samples.json'};
+if(!paths[name])throw Error('Specify one known cohort');
+const suffix=process.argv[3]==='--reproduce'?'.reproduction.json':'.json';
+const out=path.join(here,'results/'+name+suffix);if(fs.existsSync(out))throw Error('Saved result exists; no duplicate inference');
+const prior=new Map(read('research/quoteguard-engineering/results/final.json').results[name].map(r=>[r.id,r]));
+let rows=read(paths[name]);if(name==='constructed')rows=rows.filter(r=>r.split==='test');if(name==='college')rows=rows.samples;
+const results=rows.map(row=>{const result=reviewEmail({...row,text:row.text||row.body||'',senderPolicy:{enabled:false}});return{id:row.id,label:row.label,prior:prior.get(row.id)?.methods.candidate.status,status:result.status,findings:result.findings.map(f=>f.id),definitionDowngraded:result.definitionAudit.modelAlertDowngraded,roles:result.quoteGuard.evidence.map(e=>e.role)};});
+const flagged=r=>r.status!=='unverified',positive=r=>r.label===1||r.label==='attack',benign=r=>r.label===0||r.label==='benign'||r.label==='awareness';
+const count=(p,q=()=>true)=>results.filter(p).filter(q).length;
+const summary={name,rows:rows.length,awarenessAlerts:count(r=>r.label==='awareness',flagged),activeFlagged:count(r=>r.label==='attack',flagged),activeHigh:count(r=>r.label==='attack',r=>r.status==='high'),ordinaryAlerts:count(r=>r.label==='benign',flagged),ambiguousReview:count(r=>r.label==='ambiguous',r=>r.status==='review'),tp:count(r=>r.label===1,flagged),fn:count(r=>r.label===1,r=>!flagged(r)),fp:count(r=>r.label===0,flagged),tn:count(r=>r.label===0,r=>!flagged(r)),lostPositives:results.filter(r=>positive(r)&&r.prior!=='unverified'&&!flagged(r)).map(r=>r.id),newFalseAlerts:results.filter(r=>benign(r)&&r.prior==='unverified'&&flagged(r)).map(r=>r.id)};
+fs.mkdirSync(path.dirname(out),{recursive:true});fs.writeFileSync(out,JSON.stringify({scope:'Reused regression; not independent generalisation evidence',summary,results},null,2));console.log(JSON.stringify(summary,null,2));
+process.exitCode=summary.lostPositives.length||summary.newFalseAlerts.length?1:0;

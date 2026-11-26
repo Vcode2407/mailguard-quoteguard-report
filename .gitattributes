@@ -1,0 +1,7 @@
+# Preserve source/evidence bytes and PDF offsets across platforms.
+* -text
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.joblib binary

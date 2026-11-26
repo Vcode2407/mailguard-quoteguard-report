@@ -1,0 +1,16 @@
+import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto'; import {fileURLToPath} from 'node:url';
+import {reviewEmail} from '../extension/core/email-agent.js';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
+const dir='evidence/awareness-fix-4.1.1';
+const hashes=read(dir+'/freeze.json').hashes;
+for(const [p,h] of Object.entries(hashes)) if(crypto.createHash('sha256').update(fs.readFileSync(path.join(root,p))).digest('hex')!==h)throw Error('Saved revision changed: '+p);
+const name=process.argv[2]; const paths={newStress:'research/quoteguard-engineering/dataset/challenge.json',public:'data/quoteguard-next-corrected/public.json',historical:'data/quoteguard-study/external.json'};
+if(!paths[name])throw Error('Specify newStress, public or historical');
+const out=path.join(root,dir,name+'.json'); if(fs.existsSync(out))throw Error('Existing result retained; duplicate evaluation refused');
+const prior=new Map(read('research/quoteguard-v4-1/results/'+name+'.json').results.map(r=>[r.id,r]));
+const results=read(paths[name]).map(row=>{const r=reviewEmail({...row,text:row.text||row.body||'',senderPolicy:{enabled:false}});return {id:row.id,label:row.label,prior:prior.get(row.id)?.status,status:r.status,findings:r.findings.map(f=>f.id)};});
+const positive=r=>r.label===1||r.label==='attack', benign=r=>r.label===0||['awareness','benign'].includes(r.label),flag=r=>r.status!=='unverified';
+const count=p=>results.filter(p).length;
+const summary={cohort:name,total:results.length,positives:count(positive),positivesFlagged:count(r=>positive(r)&&flag(r)),benign:count(benign),falseAlerts:count(r=>benign(r)&&flag(r)),lostPositives:results.filter(r=>positive(r)&&r.prior!=='unverified'&&!flag(r)).map(r=>r.id),newFalseAlerts:results.filter(r=>benign(r)&&r.prior==='unverified'&&flag(r)).map(r=>r.id),changed:results.filter(r=>r.prior!==r.status).map(r=>({id:r.id,prior:r.prior,status:r.status}))};
+fs.writeFileSync(out,JSON.stringify({scope:'Reused regression, not independent accuracy; no retraining',summary,results},null,2));console.log(JSON.stringify(summary,null,2));process.exitCode=summary.lostPositives.length||summary.newFalseAlerts.length?1:0;

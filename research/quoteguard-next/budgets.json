@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-22",
+  "limits": {
+    "developmentEvaluations": 2,
+    "finalEvaluations": 1,
+    "conformanceSuites": 2,
+    "browserIntegration": 1,
+    "modelFits": 0,
+    "meteredCalls": 0,
+    "correctedPublicEvaluations": 1
+  },
+  "used": {
+    "developmentEvaluations": 2,
+    "finalEvaluations": 1,
+    "conformanceSuites": 2,
+    "browserIntegration": 1,
+    "modelFits": 0,
+    "meteredCalls": 0,
+    "correctedPublicEvaluations": 1
+  },
+  "notes": [
+    "Second Node conformance: 13/14 passed; suffix endorsement regression fixed before remaining reserved browser integration. Browser integration includes the same 14 assertions plus four DOM collector fixtures and popup interaction; no additional model fit or paid call.",
+    "One affected-cohort rerun reserved under data-correction.json; local computation only, no metered quota. Core stays frozen."
+  ]
+}

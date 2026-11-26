@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-22",
+  "revision": "QuoteGuard v3 natural-email follow-up",
+  "status": "Declared before new candidate evaluations",
+  "objective": "Reduce quotation-related awareness alerts without sacrificing recognised active requests; compare honestly against fixed baselines",
+  "dataUse": {
+    "development": "Original 640 constructed development rows, six previously reviewed private college examples, new authored conformance fixtures",
+    "legacyTest": "Original 960 constructed rows and 1266 external rows are reused regression evidence, not fresh holdouts",
+    "freshPublic": "Received Phishing Pot messages from a pinned repository commit (mixed unsolicited/malicious source labels), plus recent Python announce-list messages as source-labelled benign proxies; no use in tuning",
+    "freshCollege": "Only if mailbox access becomes available; do not invent independent labels",
+    "selection": "Deterministic source selection, deduplicate against all earlier data by normalized identity and first-160-token group; report exclusions; no selection based on predictions"
+  },
+  "changesPlanned": [
+    "Precise quotation/context span boundaries",
+    "Broader compositional rejection recognition with endorsement and exception guards",
+    "Per-clause outside-request checks and explicit omission accounting",
+    "Preserve independent sender/link evidence"
+  ],
+  "budgets": {
+    "developmentEvaluations": 2,
+    "finalEvaluations": 1,
+    "conformanceSuites": 2,
+    "browserIntegration": 1,
+    "modelFits": 0,
+    "meteredCalls": 0
+  },
+  "budgetPolicy": "Run checks sequentially. Review each result. Freeze candidate before final evaluation. Do not tune against final outcomes.",
+  "baselines": {
+    "constructed": "Saved four-role TF-IDF/LR baseline and existing QG-v1/QG-v2 outputs",
+    "natural": "Same existing full-mail pipeline with old quotation rules; generic model-only and frozen QG-v2 reported separately; do not call four-role intent predictions phishing ground truth"
+  },
+  "claims": "No guaranteed win, worldwide novelty, independent human annotation, natural-mail representativeness or sender authentication",
+  "privacy": "Keep raw source mail local, never execute attachments or follow message URLs; publish only metadata/hashes and aggregates"
+}

@@ -1,0 +1,1507 @@
+{
+  "issuedAt": 1794984168058,
+  "expiresAt": 1794987768058,
+  "cases": [
+    {
+      "id": "valid-request",
+      "expected": "matched",
+      "envelope": {
+        "algorithm": "ECDSA-P256-SHA256",
+        "contract": {
+          "version": 1,
+          "issuer": "mailguard-demo",
+          "keyId": "demo-1",
+          "requestId": "research-registration-01",
+          "purpose": "Register interest in a student research seminar",
+          "issuedAt": 1794984167058,
+          "expiresAt": 1794987768058,
+          "page": "http://127.0.0.1:8767/demo/passport.html",
+          "action": "http://127.0.0.1:8767/demo/submit",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "student_name",
+              "tag": "input",
+              "type": "text",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            },
+            {
+              "name": "college_email",
+              "tag": "input",
+              "type": "email",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            }
+          ]
+        },
+        "signature": "ZNQDTDIFzfG3u2patQObmNH8RTw2MEnUPeERf29KkIaO9Zomgwb4e-1ZB43RW837Dm0l3v0F5SedUe5Ms5AyXg"
+      },
+      "evidence": {
+        "page": "http://127.0.0.1:8767/demo/passport.html",
+        "action": "http://127.0.0.1:8767/demo/submit",
+        "method": "POST",
+        "fields": [
+          {
+            "name": "student_name",
+            "tag": "input",
+            "type": "text",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          },
+          {
+            "name": "college_email",
+            "tag": "input",
+            "type": "email",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          }
+        ],
+        "complete": true
+      }
+    },
+    {
+      "id": "changed-destination",
+      "expected": "mismatch",
+      "envelope": {
+        "algorithm": "ECDSA-P256-SHA256",
+        "contract": {
+          "version": 1,
+          "issuer": "mailguard-demo",
+          "keyId": "demo-1",
+          "requestId": "research-registration-01",
+          "purpose": "Register interest in a student research seminar",
+          "issuedAt": 1794984167058,
+          "expiresAt": 1794987768058,
+          "page": "http://127.0.0.1:8767/demo/passport.html",
+          "action": "http://127.0.0.1:8767/demo/submit",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "student_name",
+              "tag": "input",
+              "type": "text",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            },
+            {
+              "name": "college_email",
+              "tag": "input",
+              "type": "email",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            }
+          ]
+        },
+        "signature": "ZNQDTDIFzfG3u2patQObmNH8RTw2MEnUPeERf29KkIaO9Zomgwb4e-1ZB43RW837Dm0l3v0F5SedUe5Ms5AyXg"
+      },
+      "evidence": {
+        "page": "http://127.0.0.1:8767/demo/passport.html",
+        "action": "https://attacker.example/collect",
+        "method": "POST",
+        "fields": [
+          {
+            "name": "student_name",
+            "tag": "input",
+            "type": "text",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          },
+          {
+            "name": "college_email",
+            "tag": "input",
+            "type": "email",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          }
+        ],
+        "complete": true
+      }
+    },
+    {
+      "id": "same-origin-path-change",
+      "expected": "mismatch",
+      "envelope": {
+        "algorithm": "ECDSA-P256-SHA256",
+        "contract": {
+          "version": 1,
+          "issuer": "mailguard-demo",
+          "keyId": "demo-1",
+          "requestId": "research-registration-01",
+          "purpose": "Register interest in a student research seminar",
+          "issuedAt": 1794984167058,
+          "expiresAt": 1794987768058,
+          "page": "http://127.0.0.1:8767/demo/passport.html",
+          "action": "http://127.0.0.1:8767/demo/submit",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "student_name",
+              "tag": "input",
+              "type": "text",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            },
+            {
+              "name": "college_email",
+              "tag": "input",
+              "type": "email",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            }
+          ]
+        },
+        "signature": "ZNQDTDIFzfG3u2patQObmNH8RTw2MEnUPeERf29KkIaO9Zomgwb4e-1ZB43RW837Dm0l3v0F5SedUe5Ms5AyXg"
+      },
+      "evidence": {
+        "page": "http://127.0.0.1:8767/demo/passport.html",
+        "action": "http://127.0.0.1:8767/demo/other",
+        "method": "POST",
+        "fields": [
+          {
+            "name": "student_name",
+            "tag": "input",
+            "type": "text",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          },
+          {
+            "name": "college_email",
+            "tag": "input",
+            "type": "email",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          }
+        ],
+        "complete": true
+      }
+    },
+    {
+      "id": "extra-otp-field",
+      "expected": "mismatch",
+      "envelope": {
+        "algorithm": "ECDSA-P256-SHA256",
+        "contract": {
+          "version": 1,
+          "issuer": "mailguard-demo",
+          "keyId": "demo-1",
+          "requestId": "research-registration-01",
+          "purpose": "Register interest in a student research seminar",
+          "issuedAt": 1794984167058,
+          "expiresAt": 1794987768058,
+          "page": "http://127.0.0.1:8767/demo/passport.html",
+          "action": "http://127.0.0.1:8767/demo/submit",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "student_name",
+              "tag": "input",
+              "type": "text",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            },
+            {
+              "name": "college_email",
+              "tag": "input",
+              "type": "email",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            }
+          ]
+        },
+        "signature": "ZNQDTDIFzfG3u2patQObmNH8RTw2MEnUPeERf29KkIaO9Zomgwb4e-1ZB43RW837Dm0l3v0F5SedUe5Ms5AyXg"
+      },
+      "evidence": {
+        "page": "http://127.0.0.1:8767/demo/passport.html",
+        "action": "http://127.0.0.1:8767/demo/submit",
+        "method": "POST",
+        "fields": [
+          {
+            "name": "student_name",
+            "tag": "input",
+            "type": "text",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          },
+          {
+            "name": "college_email",
+            "tag": "input",
+            "type": "email",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          },
+          {
+            "name": "otp",
+            "tag": "input",
+            "type": "text",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          }
+        ],
+        "complete": true
+      }
+    },
+    {
+      "id": "missing-field",
+      "expected": "mismatch",
+      "envelope": {
+        "algorithm": "ECDSA-P256-SHA256",
+        "contract": {
+          "version": 1,
+          "issuer": "mailguard-demo",
+          "keyId": "demo-1",
+          "requestId": "research-registration-01",
+          "purpose": "Register interest in a student research seminar",
+          "issuedAt": 1794984167058,
+          "expiresAt": 1794987768058,
+          "page": "http://127.0.0.1:8767/demo/passport.html",
+          "action": "http://127.0.0.1:8767/demo/submit",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "student_name",
+              "tag": "input",
+              "type": "text",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            },
+            {
+              "name": "college_email",
+              "tag": "input",
+              "type": "email",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            }
+          ]
+        },
+        "signature": "ZNQDTDIFzfG3u2patQObmNH8RTw2MEnUPeERf29KkIaO9Zomgwb4e-1ZB43RW837Dm0l3v0F5SedUe5Ms5AyXg"
+      },
+      "evidence": {
+        "page": "http://127.0.0.1:8767/demo/passport.html",
+        "action": "http://127.0.0.1:8767/demo/submit",
+        "method": "POST",
+        "fields": [
+          {
+            "name": "student_name",
+            "tag": "input",
+            "type": "text",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          }
+        ],
+        "complete": true
+      }
+    },
+    {
+      "id": "changed-field-type",
+      "expected": "mismatch",
+      "envelope": {
+        "algorithm": "ECDSA-P256-SHA256",
+        "contract": {
+          "version": 1,
+          "issuer": "mailguard-demo",
+          "keyId": "demo-1",
+          "requestId": "research-registration-01",
+          "purpose": "Register interest in a student research seminar",
+          "issuedAt": 1794984167058,
+          "expiresAt": 1794987768058,
+          "page": "http://127.0.0.1:8767/demo/passport.html",
+          "action": "http://127.0.0.1:8767/demo/submit",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "student_name",
+              "tag": "input",
+              "type": "text",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            },
+            {
+              "name": "college_email",
+              "tag": "input",
+              "type": "email",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            }
+          ]
+        },
+        "signature": "ZNQDTDIFzfG3u2patQObmNH8RTw2MEnUPeERf29KkIaO9Zomgwb4e-1ZB43RW837Dm0l3v0F5SedUe5Ms5AyXg"
+      },
+      "evidence": {
+        "page": "http://127.0.0.1:8767/demo/passport.html",
+        "action": "http://127.0.0.1:8767/demo/submit",
+        "method": "POST",
+        "fields": [
+          {
+            "name": "student_name",
+            "tag": "input",
+            "type": "password",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          },
+          {
+            "name": "college_email",
+            "tag": "input",
+            "type": "email",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          }
+        ],
+        "complete": true
+      }
+    },
+    {
+      "id": "changed-method",
+      "expected": "mismatch",
+      "envelope": {
+        "algorithm": "ECDSA-P256-SHA256",
+        "contract": {
+          "version": 1,
+          "issuer": "mailguard-demo",
+          "keyId": "demo-1",
+          "requestId": "research-registration-01",
+          "purpose": "Register interest in a student research seminar",
+          "issuedAt": 1794984167058,
+          "expiresAt": 1794987768058,
+          "page": "http://127.0.0.1:8767/demo/passport.html",
+          "action": "http://127.0.0.1:8767/demo/submit",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "student_name",
+              "tag": "input",
+              "type": "text",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            },
+            {
+              "name": "college_email",
+              "tag": "input",
+              "type": "email",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            }
+          ]
+        },
+        "signature": "ZNQDTDIFzfG3u2patQObmNH8RTw2MEnUPeERf29KkIaO9Zomgwb4e-1ZB43RW837Dm0l3v0F5SedUe5Ms5AyXg"
+      },
+      "evidence": {
+        "page": "http://127.0.0.1:8767/demo/passport.html",
+        "action": "http://127.0.0.1:8767/demo/submit",
+        "method": "GET",
+        "fields": [
+          {
+            "name": "student_name",
+            "tag": "input",
+            "type": "text",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          },
+          {
+            "name": "college_email",
+            "tag": "input",
+            "type": "email",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          }
+        ],
+        "complete": true
+      }
+    },
+    {
+      "id": "changed-page",
+      "expected": "mismatch",
+      "envelope": {
+        "algorithm": "ECDSA-P256-SHA256",
+        "contract": {
+          "version": 1,
+          "issuer": "mailguard-demo",
+          "keyId": "demo-1",
+          "requestId": "research-registration-01",
+          "purpose": "Register interest in a student research seminar",
+          "issuedAt": 1794984167058,
+          "expiresAt": 1794987768058,
+          "page": "http://127.0.0.1:8767/demo/passport.html",
+          "action": "http://127.0.0.1:8767/demo/submit",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "student_name",
+              "tag": "input",
+              "type": "text",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            },
+            {
+              "name": "college_email",
+              "tag": "input",
+              "type": "email",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            }
+          ]
+        },
+        "signature": "ZNQDTDIFzfG3u2patQObmNH8RTw2MEnUPeERf29KkIaO9Zomgwb4e-1ZB43RW837Dm0l3v0F5SedUe5Ms5AyXg"
+      },
+      "evidence": {
+        "page": "https://attacker.example/clone",
+        "action": "http://127.0.0.1:8767/demo/submit",
+        "method": "POST",
+        "fields": [
+          {
+            "name": "student_name",
+            "tag": "input",
+            "type": "text",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          },
+          {
+            "name": "college_email",
+            "tag": "input",
+            "type": "email",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          }
+        ],
+        "complete": true
+      }
+    },
+    {
+      "id": "signature-tampered",
+      "expected": "mismatch",
+      "envelope": {
+        "algorithm": "ECDSA-P256-SHA256",
+        "contract": {
+          "version": 1,
+          "issuer": "mailguard-demo",
+          "keyId": "demo-1",
+          "requestId": "research-registration-01",
+          "purpose": "Register interest in a student research seminar",
+          "issuedAt": 1794984167058,
+          "expiresAt": 1794987768058,
+          "page": "http://127.0.0.1:8767/demo/passport.html",
+          "action": "http://127.0.0.1:8767/demo/submit",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "student_name",
+              "tag": "input",
+              "type": "text",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            },
+            {
+              "name": "college_email",
+              "tag": "input",
+              "type": "email",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            }
+          ]
+        },
+        "signature": "ANQDTDIFzfG3u2patQObmNH8RTw2MEnUPeERf29KkIaO9Zomgwb4e-1ZB43RW837Dm0l3v0F5SedUe5Ms5AyXg"
+      },
+      "evidence": {
+        "page": "http://127.0.0.1:8767/demo/passport.html",
+        "action": "http://127.0.0.1:8767/demo/submit",
+        "method": "POST",
+        "fields": [
+          {
+            "name": "student_name",
+            "tag": "input",
+            "type": "text",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          },
+          {
+            "name": "college_email",
+            "tag": "input",
+            "type": "email",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          }
+        ],
+        "complete": true
+      }
+    },
+    {
+      "id": "purpose-tampered",
+      "expected": "mismatch",
+      "envelope": {
+        "algorithm": "ECDSA-P256-SHA256",
+        "contract": {
+          "version": 1,
+          "issuer": "mailguard-demo",
+          "keyId": "demo-1",
+          "requestId": "research-registration-01",
+          "purpose": "Another purpose",
+          "issuedAt": 1794984167058,
+          "expiresAt": 1794987768058,
+          "page": "http://127.0.0.1:8767/demo/passport.html",
+          "action": "http://127.0.0.1:8767/demo/submit",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "student_name",
+              "tag": "input",
+              "type": "text",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            },
+            {
+              "name": "college_email",
+              "tag": "input",
+              "type": "email",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            }
+          ]
+        },
+        "signature": "ZNQDTDIFzfG3u2patQObmNH8RTw2MEnUPeERf29KkIaO9Zomgwb4e-1ZB43RW837Dm0l3v0F5SedUe5Ms5AyXg"
+      },
+      "evidence": {
+        "page": "http://127.0.0.1:8767/demo/passport.html",
+        "action": "http://127.0.0.1:8767/demo/submit",
+        "method": "POST",
+        "fields": [
+          {
+            "name": "student_name",
+            "tag": "input",
+            "type": "text",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          },
+          {
+            "name": "college_email",
+            "tag": "input",
+            "type": "email",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          }
+        ],
+        "complete": true
+      }
+    },
+    {
+      "id": "expired",
+      "expected": "unverified",
+      "envelope": {
+        "algorithm": "ECDSA-P256-SHA256",
+        "contract": {
+          "version": 1,
+          "issuer": "mailguard-demo",
+          "keyId": "demo-1",
+          "requestId": "research-registration-01",
+          "purpose": "Register interest in a student research seminar",
+          "issuedAt": 1794976968058,
+          "expiresAt": 1794984168057,
+          "page": "http://127.0.0.1:8767/demo/passport.html",
+          "action": "http://127.0.0.1:8767/demo/submit",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "student_name",
+              "tag": "input",
+              "type": "text",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            },
+            {
+              "name": "college_email",
+              "tag": "input",
+              "type": "email",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            }
+          ]
+        },
+        "signature": "ix2UWoYRnWAAyxxVCwK5S3VMh0xz0B_O7s4pCE-aJLCsxMQVAGggEQpUV4ckfOnelHk3JG2j9ezt0P3y8hzCaQ"
+      },
+      "evidence": {
+        "page": "http://127.0.0.1:8767/demo/passport.html",
+        "action": "http://127.0.0.1:8767/demo/submit",
+        "method": "POST",
+        "fields": [
+          {
+            "name": "student_name",
+            "tag": "input",
+            "type": "text",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          },
+          {
+            "name": "college_email",
+            "tag": "input",
+            "type": "email",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          }
+        ],
+        "complete": true
+      }
+    },
+    {
+      "id": "not-yet-valid",
+      "expected": "unverified",
+      "envelope": {
+        "algorithm": "ECDSA-P256-SHA256",
+        "contract": {
+          "version": 1,
+          "issuer": "mailguard-demo",
+          "keyId": "demo-1",
+          "requestId": "research-registration-01",
+          "purpose": "Register interest in a student research seminar",
+          "issuedAt": 1794984228058,
+          "expiresAt": 1794987768058,
+          "page": "http://127.0.0.1:8767/demo/passport.html",
+          "action": "http://127.0.0.1:8767/demo/submit",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "student_name",
+              "tag": "input",
+              "type": "text",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            },
+            {
+              "name": "college_email",
+              "tag": "input",
+              "type": "email",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            }
+          ]
+        },
+        "signature": "JUn9JJGq-g3_aoPla2DoJhdzn78cU6rYN4OXUrYkoEOMWBkm9NQ5bPDT7Ojh4RHijlEn_dqTp8L78wzgFqmzyQ"
+      },
+      "evidence": {
+        "page": "http://127.0.0.1:8767/demo/passport.html",
+        "action": "http://127.0.0.1:8767/demo/submit",
+        "method": "POST",
+        "fields": [
+          {
+            "name": "student_name",
+            "tag": "input",
+            "type": "text",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          },
+          {
+            "name": "college_email",
+            "tag": "input",
+            "type": "email",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          }
+        ],
+        "complete": true
+      }
+    },
+    {
+      "id": "excessive-lifetime",
+      "expected": "unverified",
+      "envelope": {
+        "algorithm": "ECDSA-P256-SHA256",
+        "contract": {
+          "version": 1,
+          "issuer": "mailguard-demo",
+          "keyId": "demo-1",
+          "requestId": "research-registration-01",
+          "purpose": "Register interest in a student research seminar",
+          "issuedAt": 1794984167058,
+          "expiresAt": 1795156968058,
+          "page": "http://127.0.0.1:8767/demo/passport.html",
+          "action": "http://127.0.0.1:8767/demo/submit",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "student_name",
+              "tag": "input",
+              "type": "text",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            },
+            {
+              "name": "college_email",
+              "tag": "input",
+              "type": "email",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            }
+          ]
+        },
+        "signature": "2aqI07At_MLWwxqt9uqnzLnLCvazdu5z-KK8Ql241hC_lypxloiSXchQZbEREY4ItnvtopChuAtGKcgE_y1h5A"
+      },
+      "evidence": {
+        "page": "http://127.0.0.1:8767/demo/passport.html",
+        "action": "http://127.0.0.1:8767/demo/submit",
+        "method": "POST",
+        "fields": [
+          {
+            "name": "student_name",
+            "tag": "input",
+            "type": "text",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          },
+          {
+            "name": "college_email",
+            "tag": "input",
+            "type": "email",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          }
+        ],
+        "complete": true
+      }
+    },
+    {
+      "id": "signed-outside-key-scope",
+      "expected": "mismatch",
+      "envelope": {
+        "algorithm": "ECDSA-P256-SHA256",
+        "contract": {
+          "version": 1,
+          "issuer": "mailguard-demo",
+          "keyId": "demo-1",
+          "requestId": "research-registration-01",
+          "purpose": "Register interest in a student research seminar",
+          "issuedAt": 1794984167058,
+          "expiresAt": 1794987768058,
+          "page": "http://127.0.0.1:8767/demo/passport.html",
+          "action": "https://attacker.example/collect",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "student_name",
+              "tag": "input",
+              "type": "text",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            },
+            {
+              "name": "college_email",
+              "tag": "input",
+              "type": "email",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            }
+          ]
+        },
+        "signature": "jJw_q0xPwLTisw3YMAGvSmD3iQ9Yq5gJtfT_LZ18gjE4WWeaYGM-33yM1oVtD4WLCGFfnBHx8litp-9b4bh9eQ"
+      },
+      "evidence": {
+        "page": "http://127.0.0.1:8767/demo/passport.html",
+        "action": "https://attacker.example/collect",
+        "method": "POST",
+        "fields": [
+          {
+            "name": "student_name",
+            "tag": "input",
+            "type": "text",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          },
+          {
+            "name": "college_email",
+            "tag": "input",
+            "type": "email",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          }
+        ],
+        "complete": true
+      }
+    },
+    {
+      "id": "signed-secret-still-rejected",
+      "expected": "mismatch",
+      "envelope": {
+        "algorithm": "ECDSA-P256-SHA256",
+        "contract": {
+          "version": 1,
+          "issuer": "mailguard-demo",
+          "keyId": "demo-1",
+          "requestId": "research-registration-01",
+          "purpose": "Register interest in a student research seminar",
+          "issuedAt": 1794984167058,
+          "expiresAt": 1794987768058,
+          "page": "http://127.0.0.1:8767/demo/passport.html",
+          "action": "http://127.0.0.1:8767/demo/submit",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "student_name",
+              "tag": "input",
+              "type": "text",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            },
+            {
+              "name": "college_email",
+              "tag": "input",
+              "type": "email",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            },
+            {
+              "name": "otp",
+              "tag": "input",
+              "type": "text",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            }
+          ]
+        },
+        "signature": "IWaMePxQam7QwfjbdlI4P0sbMVMjWUwv8J3sZdPVRsliCSkTDsMqhuyfP8RZ3hlg8thk0Nq8d4txaRJYTlOxYA"
+      },
+      "evidence": {
+        "page": "http://127.0.0.1:8767/demo/passport.html",
+        "action": "http://127.0.0.1:8767/demo/submit",
+        "method": "POST",
+        "fields": [
+          {
+            "name": "student_name",
+            "tag": "input",
+            "type": "text",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          },
+          {
+            "name": "college_email",
+            "tag": "input",
+            "type": "email",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          },
+          {
+            "name": "otp",
+            "tag": "input",
+            "type": "text",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          }
+        ],
+        "complete": true
+      }
+    },
+    {
+      "id": "unsupported-frame",
+      "expected": "unverified",
+      "envelope": {
+        "algorithm": "ECDSA-P256-SHA256",
+        "contract": {
+          "version": 1,
+          "issuer": "mailguard-demo",
+          "keyId": "demo-1",
+          "requestId": "research-registration-01",
+          "purpose": "Register interest in a student research seminar",
+          "issuedAt": 1794984167058,
+          "expiresAt": 1794987768058,
+          "page": "http://127.0.0.1:8767/demo/passport.html",
+          "action": "http://127.0.0.1:8767/demo/submit",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "student_name",
+              "tag": "input",
+              "type": "text",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            },
+            {
+              "name": "college_email",
+              "tag": "input",
+              "type": "email",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            }
+          ]
+        },
+        "signature": "ZNQDTDIFzfG3u2patQObmNH8RTw2MEnUPeERf29KkIaO9Zomgwb4e-1ZB43RW837Dm0l3v0F5SedUe5Ms5AyXg"
+      },
+      "evidence": {
+        "page": "http://127.0.0.1:8767/demo/passport.html",
+        "action": "http://127.0.0.1:8767/demo/submit",
+        "method": "POST",
+        "fields": [
+          {
+            "name": "student_name",
+            "tag": "input",
+            "type": "text",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          },
+          {
+            "name": "college_email",
+            "tag": "input",
+            "type": "email",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          }
+        ],
+        "complete": false
+      }
+    },
+    {
+      "id": "reordered-fields",
+      "expected": "matched",
+      "envelope": {
+        "algorithm": "ECDSA-P256-SHA256",
+        "contract": {
+          "version": 1,
+          "issuer": "mailguard-demo",
+          "keyId": "demo-1",
+          "requestId": "research-registration-01",
+          "purpose": "Register interest in a student research seminar",
+          "issuedAt": 1794984167058,
+          "expiresAt": 1794987768058,
+          "page": "http://127.0.0.1:8767/demo/passport.html",
+          "action": "http://127.0.0.1:8767/demo/submit",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "student_name",
+              "tag": "input",
+              "type": "text",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            },
+            {
+              "name": "college_email",
+              "tag": "input",
+              "type": "email",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            }
+          ]
+        },
+        "signature": "ZNQDTDIFzfG3u2patQObmNH8RTw2MEnUPeERf29KkIaO9Zomgwb4e-1ZB43RW837Dm0l3v0F5SedUe5Ms5AyXg"
+      },
+      "evidence": {
+        "page": "http://127.0.0.1:8767/demo/passport.html",
+        "action": "http://127.0.0.1:8767/demo/submit",
+        "method": "POST",
+        "fields": [
+          {
+            "name": "college_email",
+            "tag": "input",
+            "type": "email",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          },
+          {
+            "name": "student_name",
+            "tag": "input",
+            "type": "text",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          }
+        ],
+        "complete": true
+      }
+    },
+    {
+      "id": "duplicate-fields",
+      "expected": "unverified",
+      "envelope": {
+        "algorithm": "ECDSA-P256-SHA256",
+        "contract": {
+          "version": 1,
+          "issuer": "mailguard-demo",
+          "keyId": "demo-1",
+          "requestId": "research-registration-01",
+          "purpose": "Register interest in a student research seminar",
+          "issuedAt": 1794984167058,
+          "expiresAt": 1794987768058,
+          "page": "http://127.0.0.1:8767/demo/passport.html",
+          "action": "http://127.0.0.1:8767/demo/submit",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "student_name",
+              "tag": "input",
+              "type": "text",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            },
+            {
+              "name": "college_email",
+              "tag": "input",
+              "type": "email",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            }
+          ]
+        },
+        "signature": "ZNQDTDIFzfG3u2patQObmNH8RTw2MEnUPeERf29KkIaO9Zomgwb4e-1ZB43RW837Dm0l3v0F5SedUe5Ms5AyXg"
+      },
+      "evidence": {
+        "page": "http://127.0.0.1:8767/demo/passport.html",
+        "action": "http://127.0.0.1:8767/demo/submit",
+        "method": "POST",
+        "fields": [
+          {
+            "name": "student_name",
+            "tag": "input",
+            "type": "text",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          },
+          {
+            "name": "student_name",
+            "tag": "input",
+            "type": "text",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          }
+        ],
+        "complete": true
+      }
+    },
+    {
+      "id": "unknown-key",
+      "expected": "unverified",
+      "envelope": {
+        "algorithm": "ECDSA-P256-SHA256",
+        "contract": {
+          "version": 1,
+          "issuer": "mailguard-demo",
+          "keyId": "untrusted-key",
+          "requestId": "research-registration-01",
+          "purpose": "Register interest in a student research seminar",
+          "issuedAt": 1794984167058,
+          "expiresAt": 1794987768058,
+          "page": "http://127.0.0.1:8767/demo/passport.html",
+          "action": "http://127.0.0.1:8767/demo/submit",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "student_name",
+              "tag": "input",
+              "type": "text",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            },
+            {
+              "name": "college_email",
+              "tag": "input",
+              "type": "email",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            }
+          ]
+        },
+        "signature": "ZNQDTDIFzfG3u2patQObmNH8RTw2MEnUPeERf29KkIaO9Zomgwb4e-1ZB43RW837Dm0l3v0F5SedUe5Ms5AyXg"
+      },
+      "evidence": {
+        "page": "http://127.0.0.1:8767/demo/passport.html",
+        "action": "http://127.0.0.1:8767/demo/submit",
+        "method": "POST",
+        "fields": [
+          {
+            "name": "student_name",
+            "tag": "input",
+            "type": "text",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          },
+          {
+            "name": "college_email",
+            "tag": "input",
+            "type": "email",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          }
+        ],
+        "complete": true
+      }
+    },
+    {
+      "id": "algorithm-downgrade",
+      "expected": "unverified",
+      "envelope": {
+        "algorithm": "none",
+        "contract": {
+          "version": 1,
+          "issuer": "mailguard-demo",
+          "keyId": "demo-1",
+          "requestId": "research-registration-01",
+          "purpose": "Register interest in a student research seminar",
+          "issuedAt": 1794984167058,
+          "expiresAt": 1794987768058,
+          "page": "http://127.0.0.1:8767/demo/passport.html",
+          "action": "http://127.0.0.1:8767/demo/submit",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "student_name",
+              "tag": "input",
+              "type": "text",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            },
+            {
+              "name": "college_email",
+              "tag": "input",
+              "type": "email",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            }
+          ]
+        },
+        "signature": "ZNQDTDIFzfG3u2patQObmNH8RTw2MEnUPeERf29KkIaO9Zomgwb4e-1ZB43RW837Dm0l3v0F5SedUe5Ms5AyXg"
+      },
+      "evidence": {
+        "page": "http://127.0.0.1:8767/demo/passport.html",
+        "action": "http://127.0.0.1:8767/demo/submit",
+        "method": "POST",
+        "fields": [
+          {
+            "name": "student_name",
+            "tag": "input",
+            "type": "text",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          },
+          {
+            "name": "college_email",
+            "tag": "input",
+            "type": "email",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          }
+        ],
+        "complete": true
+      }
+    },
+    {
+      "id": "missing-record",
+      "expected": "unverified",
+      "envelope": null,
+      "evidence": {
+        "page": "http://127.0.0.1:8767/demo/passport.html",
+        "action": "http://127.0.0.1:8767/demo/submit",
+        "method": "POST",
+        "fields": [
+          {
+            "name": "student_name",
+            "tag": "input",
+            "type": "text",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          },
+          {
+            "name": "college_email",
+            "tag": "input",
+            "type": "email",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          }
+        ],
+        "complete": true
+      }
+    },
+    {
+      "id": "query-change",
+      "expected": "mismatch",
+      "envelope": {
+        "algorithm": "ECDSA-P256-SHA256",
+        "contract": {
+          "version": 1,
+          "issuer": "mailguard-demo",
+          "keyId": "demo-1",
+          "requestId": "research-registration-01",
+          "purpose": "Register interest in a student research seminar",
+          "issuedAt": 1794984167058,
+          "expiresAt": 1794987768058,
+          "page": "http://127.0.0.1:8767/demo/passport.html",
+          "action": "http://127.0.0.1:8767/demo/submit",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "student_name",
+              "tag": "input",
+              "type": "text",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            },
+            {
+              "name": "college_email",
+              "tag": "input",
+              "type": "email",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            }
+          ]
+        },
+        "signature": "ZNQDTDIFzfG3u2patQObmNH8RTw2MEnUPeERf29KkIaO9Zomgwb4e-1ZB43RW837Dm0l3v0F5SedUe5Ms5AyXg"
+      },
+      "evidence": {
+        "page": "http://127.0.0.1:8767/demo/passport.html",
+        "action": "http://127.0.0.1:8767/demo/submit?to=other",
+        "method": "POST",
+        "fields": [
+          {
+            "name": "student_name",
+            "tag": "input",
+            "type": "text",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          },
+          {
+            "name": "college_email",
+            "tag": "input",
+            "type": "email",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          }
+        ],
+        "complete": true
+      }
+    },
+    {
+      "id": "disabled-field-change",
+      "expected": "mismatch",
+      "envelope": {
+        "algorithm": "ECDSA-P256-SHA256",
+        "contract": {
+          "version": 1,
+          "issuer": "mailguard-demo",
+          "keyId": "demo-1",
+          "requestId": "research-registration-01",
+          "purpose": "Register interest in a student research seminar",
+          "issuedAt": 1794984167058,
+          "expiresAt": 1794987768058,
+          "page": "http://127.0.0.1:8767/demo/passport.html",
+          "action": "http://127.0.0.1:8767/demo/submit",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "student_name",
+              "tag": "input",
+              "type": "text",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            },
+            {
+              "name": "college_email",
+              "tag": "input",
+              "type": "email",
+              "autocomplete": "",
+              "required": false,
+              "disabled": false,
+              "multiple": false
+            }
+          ]
+        },
+        "signature": "ZNQDTDIFzfG3u2patQObmNH8RTw2MEnUPeERf29KkIaO9Zomgwb4e-1ZB43RW837Dm0l3v0F5SedUe5Ms5AyXg"
+      },
+      "evidence": {
+        "page": "http://127.0.0.1:8767/demo/passport.html",
+        "action": "http://127.0.0.1:8767/demo/submit",
+        "method": "POST",
+        "fields": [
+          {
+            "name": "student_name",
+            "tag": "input",
+            "type": "text",
+            "autocomplete": "",
+            "required": false,
+            "disabled": true,
+            "multiple": false
+          },
+          {
+            "name": "college_email",
+            "tag": "input",
+            "type": "email",
+            "autocomplete": "",
+            "required": false,
+            "disabled": false,
+            "multiple": false
+          }
+        ],
+        "complete": true
+      }
+    }
+  ]
+}

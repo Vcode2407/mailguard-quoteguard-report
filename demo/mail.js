@@ -1,0 +1,101 @@
+import {createReviewMotion, paintReview, installClickFeedback} from '../extension/review-motion.js';
+import {analyzeOffThread, reviewSteps, mountDemoConversation} from './mail-motion.js';
+import {icon,iconButton} from './mail-icons.js';
+import {campusCases} from './campus-cases.js';
+import {realisticCases} from './realistic-cases.js';
+import {showcaseCases} from './showcase-cases.js';
+import {collectOpenEmail} from '../extension/email-collector.js';
+import {renderQuoteGuard} from '../extension/quote-guard-view.js';
+import {createConversationAgent} from '../extension/core/conversation-agent.js';
+const $=id=>document.getElementById(id),el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
+for(const node of document.querySelectorAll('[data-icon]'))node.replaceChildren(icon(node.dataset.icon));
+installClickFeedback();
+const labels={high:'Suspicious email',review:'Needs review',unverified:'No warning found'};
+const policy={enabled:true,approvedDomains:['srmap.edu.in']};
+const results=new Map(),agent=createConversationAgent();const campusInbox=[...realisticCases,...campusCases].sort((a,b)=>{const stamp=m=>Date.parse(m.date+' '+(/AM|PM/.test(m.time)?m.time:'09:00 AM'));return stamp(b)-stamp(a);});let messages=campusInbox.map(m=>({...m})),selected=messages[0],busy=false,serial=0,query="",folder="inbox";const stars=new Set(),read=new Set(),checked=new Set();let lastMove=null;
+const locationOf=m=>m.folder||'inbox';
+function moveMessages(ids,destination){if(busy)return;lastMove=messages.filter(m=>ids.includes(m.id)).map(m=>({id:m.id,folder:locationOf(m)}));for(const m of messages)if(ids.includes(m.id))m.folder=destination;checked.clear();inbox();$('toast-text').textContent=lastMove.length+' message(s) moved to '+destination;$('toast').hidden=false;}
+function folderMessages(){return messages.filter(m=>(folder==='starred'?stars.has(m.id)&&locationOf(m)!=='trash':locationOf(m)===folder)&&[m.subject,m.sender,m.name,m.body].join(' ').toLowerCase().includes(query));}
+
+const pill=r=>el('span',r?labels[r.status]:'Not analyzed','pill '+(r?.status||''));
+function status(t){$('status').textContent=t;}
+function counts(){$('count').textContent=messages.filter(m=>locationOf(m)==='inbox'&&!read.has(m.id)).length;$('archive-count').textContent=messages.filter(m=>locationOf(m)==='archive').length;$('trash-count').textContent=messages.filter(m=>locationOf(m)==='trash').length;$('star-count').textContent=stars.size;$('result-count').textContent=results.size;$('export').disabled=!results.size||busy;}
+function activate(reportView=false){
+ for(const id of ['inbox','starred','archive','trash','report'])$(id).classList.toggle('active',reportView?id==='report':id===folder);
+ $('view-title').textContent=reportView?'Test results':({inbox:'Inbox',starred:'Starred',archive:'Archive',trash:'Trash'}[folder]);
+}
+function inbox(){activate();const layout=el('div',undefined,'inbox-layout');const list=el('section',undefined,'message-list');list.setAttribute('aria-label','Demo messages');list.id='message-list';const reader=el('section',undefined,'mail-reader');reader.id='reader';reader.setAttribute('role','main');const panel=el('aside',undefined,'analysis');panel.id='analysis-panel';panel.setAttribute('aria-label','MailGuard analysis');layout.append(list,reader,panel);$('content').replaceChildren(layout);reader.hidden=true;panel.hidden=true;listMessages();}
+function listMessages(){
+ const list=$('message-list');if(!list)return;list.replaceChildren();
+ const shown=folderMessages();
+ const toolbar=el('div',undefined,'inbox-toolbar');
+ const select=el('input');select.type='checkbox';select.setAttribute('aria-label','Select all visible messages');select.checked=shown.length>0&&shown.every(m=>checked.has(m.id));select.disabled=busy;
+ select.onchange=()=>{for(const m of shown)select.checked?checked.add(m.id):checked.delete(m.id);listMessages();};toolbar.append(select);
+ for(const [title,dest] of [['Archive selected','archive'],['Move selected to trash','trash'],['Move selected to inbox','inbox']]){const b=iconButton(title,dest==='trash'?'trash':dest==='archive'?'archive':'inbox');b.disabled=busy||!checked.size;b.onclick=()=>moveMessages([...checked],dest);toolbar.append(b);}
+ toolbar.append(el('span',shown.length?`1–${shown.length} of ${shown.length}`:'0 messages','mail-range'));list.append(toolbar);
+ const heading=el('div',undefined,'list-heading');const category=el('span',folder==='inbox'?'Primary':folder[0].toUpperCase()+folder.slice(1));category.prepend(icon('inbox'));heading.append(category,el('small','College mailbox'));list.append(heading);
+ if(!shown.length)list.append(el('p','No messages in this view.','empty-inbox'));
+ for(const m of shown){
+  const row=el('div',undefined,'mail-row'+(read.has(m.id)?' read':''));
+  const check=el('input');check.type='checkbox';check.className='row-check';check.setAttribute('aria-label','Select '+m.subject);check.checked=checked.has(m.id);check.disabled=busy;check.onchange=()=>{check.checked?checked.add(m.id):checked.delete(m.id);listMessages();};
+  const star=el('button',undefined,'star-button');star.append(icon('star'));star.setAttribute('aria-label',(stars.has(m.id)?'Unstar ':'Star ')+m.subject+' — '+m.id);star.setAttribute('aria-pressed',String(stars.has(m.id)));star.disabled=busy;star.onclick=()=>{stars.has(m.id)?stars.delete(m.id):stars.add(m.id);listMessages();};
+  const b=el('button',undefined,'message-open');b.setAttribute('aria-label','Open '+m.subject+' — '+m.id);b.disabled=busy;
+  const copy=el('span',undefined,'row-copy');copy.append(el('strong',m.subject),el('span',' — '+(m.body.split('\n').find(p=>p.trim()&&!/^Dear |^Regards|^Thank you/i.test(p))||m.body),'snippet'));
+  b.append(el('span',m.name.replace(' · Demo',''),'sender'),copy);if(results.has(m.id))b.append(pill(results.get(m.id)));b.append(el('time',m.time||'Now'));b.onclick=()=>openMessage(m);row.append(check,star,b);list.append(row);
+ }
+ counts();
+}
+function openMessage(m){selected=m;read.add(m.id);$('content').firstElementChild.classList.add('reading');$('content').firstElementChild.classList.remove('with-analysis');$('message-list').hidden=true;$('reader').hidden=false;$('analysis-panel').hidden=true;agent.reset(results.get(m.id)||null);const reader=$('reader');reader.replaceChildren();const toolbar=el('div',undefined,'reader-toolbar');const back=iconButton('Back to inbox','back','back-button');back.disabled=busy;back.onclick=inbox;toolbar.append(back);
+ for(const [label,dest] of [['Archive','archive'],['Move to trash','trash'],['Move to inbox','inbox']]){const button=iconButton(label,dest==='trash'?'trash':dest==='archive'?'archive':'inbox');button.disabled=busy;button.onclick=()=>moveMessages([m.id],dest);toolbar.append(button);}
+ const unread=iconButton('Mark unread','mail');unread.disabled=busy;unread.onclick=()=>{read.delete(m.id);inbox();};toolbar.append(unread);
+ const review=el('button','Review with MailGuard','secondary');review.prepend(icon('shield'));review.disabled=busy;review.onclick=()=>{$('analysis-panel').hidden=!$('analysis-panel').hidden;$('content').firstElementChild.classList.toggle('with-analysis',!$('analysis-panel').hidden);review.setAttribute('aria-expanded',String(!$('analysis-panel').hidden));};review.setAttribute('aria-expanded','false');toolbar.append(review);
+ const visible=folderMessages(),position=visible.findIndex(item=>item.id===m.id);
+ toolbar.append(el('span',position>=0?`${position+1} of ${visible.length}`:'','message-position'));
+ for(const [label,step,name]of [['Previous message',-1,'previous'],['Next message',1,'next']]){
+   const next=visible[position+step],button=iconButton(label,name);
+   button.disabled=busy||position<0||!next;button.onclick=()=>openMessage(next);toolbar.append(button);
+ }
+ reader.append(toolbar);const subjectLine=el('div',undefined,'subject-line');
+ subjectLine.append(el('h2',m.subject,'hP'),el('span',locationOf(m)==='inbox'?'Inbox':locationOf(m),'folder-label'));reader.append(subjectLine);const article=el('article',undefined,'adn');const meta=el('div',undefined,'message-meta');meta.append(el('span',m.name.slice(0,1),'avatar'));const identity=el('div');const sender=el('strong',m.name,'gD');sender.setAttribute('email',m.sender);sender.setAttribute('name',m.name);identity.append(sender,el('span','<'+m.sender+'>','email-address'));const details=el('details',undefined,'sender-details');details.append(el('summary','to me ▾'),el('p','From: '+m.name+' <'+m.sender+'>'),el('p','To: '+(m.recipient||'Student demo inbox')),el('p','Date: '+(m.date||'22 November 2026')+' · '+(m.time||'Now')),el('p','Synthetic demonstration email. Sender identity is not authenticated.'));identity.append(details);const sentAt=el('time',(m.date||'22 November 2026')+' · '+(m.time||'Now'),'sent-date');meta.append(identity,sentAt);const body=el('div',undefined,'a3s');for(const paragraph of m.body.split(/\n\s*\n/)){const block=el('p',paragraph);block.className=/^Regards,/i.test(paragraph.trim())?'email-signature':'';body.append(block);}if(m.link){const a=el('a',m.link.text);a.href=m.link.href;a.onclick=e=>e.preventDefault();a.title='Disabled demonstration link';body.append(a);}article.append(meta,body);reader.append(article);
+ const replyActions=el('div',undefined,'reply-actions');const reply=el('button','Reply','secondary');reply.prepend(icon('reply'));reply.disabled=busy;reply.onclick=()=>{$('composer').showModal();$('subject').value='Re: '+m.subject;$('from').value='student@example.test';$('body').value='';status('Local reply demonstration only. No email will be sent.');};replyActions.append(reply,el('span','Draft stays in this demo','limit'));reader.append(replyActions);
+ const teaching=el('details',undefined,'scenario-note');teaching.append(el('summary','Presenter notes · intended scenario'),el('p',m.note||'Custom example; no expected label assigned.'),el('p','The expected scenario label is never passed to the detector. The actual verdict is computed from the rendered message.'));reader.append(teaching);listMessages();renderAnalysis();if(!busy)window.scrollTo({top:0,behavior:'instant'});}
+function renderAnalysis(){const panel=$('analysis-panel'),r=results.get(selected.id);panel.replaceChildren();panel.scrollTop=0;const head=el('div',undefined,'analysis-head');head.append(el('h3','MailGuard'),el('span','ON DEVICE'));panel.append(head,el('p','Review the sender, links and requests. This is the demo preview; the installed extension runs from the Chrome toolbar.','analysis-intro'));const run=el('button',r?'Reviewed locally · saved result':'Analyze email','primary');run.disabled=busy||Boolean(r);run.onclick=()=>checkSelected();panel.append(run);if(!r){const empty=el('div',undefined,'verdict');empty.append(el('small','READY TO REVIEW'),el('h3','No result yet'),el('p','Inspect the sender, links and wording without opening any destination.'));panel.append(empty,el('p','One expanded message is read only after you click Analyze email.','analysis-footer'));return;}
+ const completed=el('div');panel.append(completed);const completion=createReviewMotion(completed);completion.finish();reviewSteps(panel).finish();
+ const box=el('section',undefined,'verdict '+r.status);box.setAttribute('aria-label','Actual verdict');box.dataset.status=r.status;box.append(el('small','ACTUAL RESULT · v'+r.version),el('h3',r.title),el('p',r.summary));panel.append(box);
+ const checks=el('div',undefined,'check-list');for(const [name,value]of [['Sender policy',r.senderCheck.status],['Quoted passages',String(r.quoteGuard.quotedRanges)],['Model',r.modelUsed?'On-device TF-IDF + LR':'No model input']]){const row=el('div');row.append(el('span',name),el('strong',value));checks.append(row);}panel.append(checks);
+ for(const f of r.findings){const item=el('section',undefined,'finding');item.append(el('strong',f.title),el('p',f.detail));panel.append(item);}renderQuoteGuard(panel,r.quoteGuard);
+ const requests=r.requestAudit.evidence.filter(e=>e.role==='request');if(requests.length){const evidence=el('section',undefined,'request-audit');evidence.append(el('h3','Active request evidence'));for(const row of requests.slice(0,3)){const item=el('div',undefined,'request-evidence');item.append(el('blockquote',row.quote));evidence.append(item);}panel.append(evidence);}
+ mountDemoConversation(panel,agent);panel.append(el('p','Domain matches do not authenticate a sender. No warning found is not a safety certificate. Attachments are not scanned.','analysis-footer'));
+}
+function captureCurrent(){const snapshot=collectOpenEmail();if(snapshot.error)throw Error(snapshot.error);return {...snapshot,senderPolicy:policy};}
+async function computeCurrent(){return analyzeOffThread(captureCurrent());}
+async function checkSelected(){
+ if(busy||results.has(selected.id))return;
+ busy=true;document.body.classList.add('reviewing');
+ const controls=[...document.querySelectorAll('button,input,select,textarea')].filter(n=>!n.disabled);
+ controls.forEach(n=>n.disabled=true);
+ const panel=$('analysis-panel'),host=el('div');panel.querySelectorAll('.verdict,.review-motion,.review-error').forEach(n=>n.remove());panel.append(host);
+ const motion=createReviewMotion(host);motion.start();const steps=reviewSteps(panel);steps.phase(0);panel.setAttribute('aria-busy','true');
+ try{
+  await paintReview();const snapshot=captureCurrent();steps.phase(1);motion.analyze();await paintReview();
+  const r=await analyzeOffThread(snapshot);steps.phase(2);await paintReview();results.set(selected.id,r);agent.reset(r);
+  status('Reviewed locally: '+r.title+'. No links opened; no email data uploaded.');
+ }catch(e){steps.stop();motion.stop();status('Review stopped: '+e.message);panel.append(el('p',e.message,'review-error'));}
+ finally{
+  busy=false;document.body.classList.remove('reviewing');panel.setAttribute('aria-busy','false');
+  controls.forEach(n=>n.disabled=false);
+  if(results.has(selected.id))renderAnalysis();listMessages();
+ }
+}
+function report(){activate(true);const wrap=el('section',undefined,'report-view');wrap.append(el('p','LIVE DEMONSTRATION RESULTS','eyebrow'),el('h2','Every verdict has a visible reason'));const labelled=messages.filter(m=>m.expected&&results.has(m.id));const mismatches=labelled.filter(m=>results.get(m.id).status!==m.expected);const stats=el('div',undefined,'stats');for(const [n,label]of [[results.size,'Messages analyzed'],[labelled.length-mismatches.length,'Expected outcomes matched'],[mismatches.length,'Mismatches to investigate'],[0,'Emails sent or uploaded']]){const stat=el('div',undefined,'stat');stat.append(el('b',String(n)),el('span',label));stats.append(stat);}wrap.append(stats,el('p','Hand-authored functional examples. Matching an expected outcome is not a real-world accuracy estimate. Cached results are reused for unchanged messages.','limit'));
+ const table=el('table');const thead=el('thead'),hr=el('tr');for(const t of ['Message','Expected','Actual','Check','Evidence'])hr.append(el('th',t));thead.append(hr);const tbody=el('tbody');for(const m of messages){const r=results.get(m.id),row=el('tr'),cell=el('td');const link=el('button',m.subject,'row-link');link.onclick=()=>{selected=m;inbox();openMessage(m);};cell.append(link,el('small',' · '+m.id));row.append(cell,el('td',m.expected?labels[m.expected]:'Unlabelled'));const actual=el('td');actual.append(pill(r));row.append(actual,el('td',!r?'Pending':!m.expected?'Unscored':r.status===m.expected?'MATCH':'MISMATCH',r&&m.expected?(r.status===m.expected?'match':'mismatch'):''));row.append(el('td',r?(r.findings.map(f=>f.title).join('; ')||(r.quoteGuard.protectedReports?'Rejected scam quotation; no independent warning':'No supported warning found')):'Not analyzed'));tbody.append(row);}table.append(thead,tbody);wrap.append(table);
+ const saved=el('section',undefined,'evidence-note');saved.append(el('h3','Saved detector regression · 22 November 2026'),el('p','Known 80-message probe: 0/20 awareness alerts, 0/12 ordinary alerts, 38/38 active requests flagged.'),el('p','Reused 960-message challenge: 0/240 awareness alerts and 480/480 active requests flagged.'),el('p','Real-source regression: public 139/160 positives flagged with 0/20 benign alerts; historical 721/744 positives flagged with 0/522 benign alerts. Two spam-labelled newsletters lost coverage-only warnings after expanding link inspection; no positive was lost in the stress or public sets.'),el('p','These are reused evaluation cohorts with mixed spam/phishing source labels. They are not independent live-college accuracy, and some positive messages remain missed. Full saved evidence is in evidence/historical-alert-fix-4.1.3/verification.json.','limit'));wrap.append(saved);$('content').replaceChildren(wrap);counts();}
+for(const id of ['archive','trash'])$(id).onclick=()=>{if(!busy){folder=id;checked.clear();inbox();}};
+$('undo').onclick=()=>{if(!lastMove||busy)return;for(const prev of lastMove){const m=messages.find(m=>m.id===prev.id);if(m)m.folder=prev.folder;}lastMove=null;$('toast').hidden=true;inbox();};$('dismiss-toast').onclick=()=>$('toast').hidden=true;
+$('inbox').onclick=()=>{if(!busy){folder='inbox';inbox();}};$('starred').onclick=()=>{if(!busy){folder='starred';inbox();}};$('mail-search').oninput=e=>{query=e.target.value.trim().toLowerCase();if(!busy)inbox();};$('clear-search').onclick=()=>{query='';$('mail-search').value='';if(!busy)inbox();};$('toggle-nav').onclick=()=>{const collapsed=document.body.classList.toggle('nav-collapsed');$('toggle-nav').setAttribute('aria-expanded',String(!collapsed));};$('report').onclick=()=>{if(!busy)report();};
+$('run-all').onclick=async()=>{if(busy)return;busy=true;for(const id of ['run-all','compose','inbox','archive','trash','starred','mail-search','clear-search','mailbox-set','report','export'])$(id).disabled=true;let failed=false;try{inbox();for(const m of messages){if(results.has(m.id))continue;openMessage(m);status('Checking '+m.subject+' locally…');await new Promise(requestAnimationFrame);results.set(m.id,await computeCurrent());}}catch(e){failed=true;status('Check stopped: '+e.message);}finally{busy=false;for(const id of ['run-all','compose','inbox','archive','trash','starred','mail-search','clear-search','mailbox-set','report'])$(id).disabled=false;report();if(!failed)status('Completed '+results.size+' local reviews. Inspect all outcomes below.');}};
+$('show-guide').onclick=()=>$('guide').showModal();$('close-guide').onclick=()=>$('guide').close();$('compose').onclick=()=>{if(!busy)$('composer').showModal();};$('cancel-compose').onclick=()=>$('composer').close();
+$('compose-form').onsubmit=e=>{e.preventDefault();if(busy)return;const m={id:'custom-'+(++serial),subject:$('subject').value,sender:$('from').value,name:'Custom sender',body:$('body').value,group:'Custom local test'};messages.unshift(m);selected=m;$('composer').close();$('subject').value='';$('body').value='';folder='inbox';query='';$('mail-search').value='';inbox();openMessage(m);status('Added to the simulated inbox. No message was sent.');};
+$('export').onclick=()=>{const summary={version:'4.1.3',scope:'Local DOM collector and production detector; not installed toolbar or real-mail accuracy',results:messages.map(m=>{const r=results.get(m.id);return{id:m.id,expected:m.expected||null,actual:r?.status||null,match:r&&m.expected?r.status===m.expected:null,findings:r?.findings.map(f=>f.id)||[]};}),privacy:'No subjects, senders, bodies or destinations included'};const url=URL.createObjectURL(new Blob([JSON.stringify(summary,null,2)],{type:'application/json'}));const a=el('a');a.href=url;a.download='mailguard-4.1-demo-results.json';a.click();URL.revokeObjectURL(url);};
+$('mailbox-set').onchange=e=>{if(busy)return;messages=(e.target.value==='campus'?campusInbox:e.target.value==='full'?realisticCases:showcaseCases).map(m=>({...m}));results.clear();stars.clear();read.clear();checked.clear();lastMove=null;$('toast').hidden=true;selected=messages[0];query='';folder='inbox';$('mail-search').value='';agent.reset(null);inbox();status('Open a message to read the complete email. Results are calculated on demand.');};
+inbox();counts();

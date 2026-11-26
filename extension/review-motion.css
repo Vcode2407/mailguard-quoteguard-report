@@ -1,0 +1,34 @@
+/* Shared, local-only motion. No moving "safe" badge or invented scan percentage. */
+button{position:relative;transition:background-color .16s,box-shadow .16s,transform .14s}
+button:not(:disabled):active{transform:scale(.98)}
+button:focus-visible,summary:focus-visible{outline:2px solid #287c70;outline-offset:3px}
+.click-wave{position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:currentColor;animation:mg-click .48s ease-out both;opacity:0}
+.review-motion{position:relative;display:flex;align-items:center;gap:14px;overflow:hidden;padding:16px;margin:0 20px 14px;border:1px solid #dce8e5;border-radius:12px;background:#f6faf9;color:#215e55;min-height:86px;animation:mg-enter .25s ease-out both}
+.review-copy{display:flex;flex-direction:column;gap:5px;min-width:0}
+.review-copy strong{font-size:13px;line-height:1.4;font-weight:600}
+.review-copy>span{font-size:11px;line-height:1.5;color:#64756f}
+.review-orbit{position:relative;display:grid;place-items:center;width:38px;height:38px;flex:none;border:2px solid #d7e8e2;border-radius:50%}
+.review-orbit::before{content:'';position:absolute;inset:-2px;border:2px solid transparent;border-top-color:#237e6f;border-right-color:#237e6f;border-radius:50%;animation:mg-orbit .85s linear infinite}
+.review-mark{width:12px;height:15px;border:1.5px solid currentColor;border-radius:3px;background:linear-gradient(currentColor,currentColor) 3px 4px/5px 1px no-repeat}
+.review-track{position:absolute;bottom:0;left:0;right:0;height:2px;background:#e1ede8;overflow:hidden}
+.review-track::after{content:'';position:absolute;inset:0;background:#398d7e;animation:mg-scan 1.3s ease-in-out infinite;transform:translateX(-100%)}
+.review-motion[data-phase=complete] .review-orbit::before,.review-motion[data-phase=stopped] .review-orbit::before{animation:none;border-color:transparent}
+.review-motion[data-phase=complete] .review-mark{width:14px;height:8px;border:0;border-bottom:2px solid currentColor;border-left:2px solid currentColor;border-radius:0;background:none;transform:translateY(-2px) rotate(-45deg);animation:mg-check .35s ease-out both}
+.review-motion[data-phase=complete] .review-track::after{animation:none;transform:none;opacity:.45}
+.review-motion[data-phase=stopped]{color:#8b5540;background:#fff9f5;border-color:#e7d8ce}
+.review-motion[data-phase=stopped] .review-track{display:none}
+body.reviewing .brand-icon{animation:mg-breathe 1.2s ease-in-out infinite}
+.result-section:not([hidden]),.analysis .verdict,.chat-message,.chat-answer:not(:empty){animation:mg-enter .3s ease-out both}
+.findings li,.analysis .finding{animation:mg-enter .32s ease-out both}
+.findings li:nth-child(2){animation-delay:.06s}.findings li:nth-child(3){animation-delay:.12s}
+.input-section:not([hidden]),details[open]>:not(summary){animation:mg-enter .2s ease-out both}
+#chat-progress:not(:empty)::before{content:'';display:inline-block;width:9px;height:9px;border:2px solid #d7e8e2;border-top-color:#237e6f;border-radius:50%;margin-right:7px;animation:mg-orbit .85s linear infinite}
+.analysis .review-motion{margin:14px 0}.mail-reader:not([hidden]),.analysis:not([hidden]),dialog[open],.toast:not([hidden]){animation:mg-enter .22s ease-out both}
+.mail-row{transition:background-color .15s,box-shadow .15s}.star-button[aria-pressed=true] svg{animation:mg-check .25s ease-out both}
+@keyframes mg-orbit{to{transform:rotate(360deg)}}
+@keyframes mg-scan{to{transform:translateX(100%)}}
+@keyframes mg-breathe{50%{box-shadow:0 0 0 5px #176b6010}}
+@keyframes mg-enter{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@keyframes mg-click{from{opacity:.14}to{opacity:0}}
+@keyframes mg-check{from{opacity:0;scale:.65}to{opacity:1;scale:1}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}button:not(:disabled):active{transform:none}.review-track::after{transform:none;opacity:.35}}

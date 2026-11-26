@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-23",
+  "version": "4.1.3",
+  "surface": "Installed Chrome toolbar popup, Check open email",
+  "extensionId": "ngbcfhmmbcinpdgkcoppidemjmilchkd",
+  "inputSource": "Local synthetic full-length demonstration emails; not live college Gmail",
+  "tests": [
+    {
+      "id": "full-awareness",
+      "actual": "No warning found",
+      "matched": true,
+      "explanation": "Reported scam quotation rejected locally; protective password/OTP prohibition recognised."
+    },
+    {
+      "id": "full-quoted",
+      "actual": "Suspicious email",
+      "matched": true,
+      "explanation": "Account-secret request inside quoted text retained; surrounding text endorses sending the OTP."
+    }
+  ],
+  "modelRetrained": false,
+  "codeChanged": false,
+  "limitation": "Two functional checks, not an estimate of general accuracy."
+}

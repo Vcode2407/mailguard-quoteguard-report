@@ -1,0 +1,42 @@
+{
+  "source": "https://zenodo.org/api/records/8339691/files/CEAS_08.csv/content",
+  "record": "https://zenodo.org/records/8339691",
+  "license": "CC-BY-4.0 (Zenodo record metadata)",
+  "md5": "1f0d59191eec892a709995d48cd8decb",
+  "sha256": "22375e7d5f5a8229dbe987914ee9b3705656c590038662a7df6054629b376074",
+  "sourceRows": 39154,
+  "invalidRows": 9,
+  "excludedExistingIdsOrGroups": 6,
+  "conflictingDuplicates": 0,
+  "newUniqueRows": 38332,
+  "newSplitCounts": {
+    "train": {
+      "total": 27710,
+      "positive": 15632
+    },
+    "validation": {
+      "total": 5238,
+      "positive": 2632
+    },
+    "test": {
+      "total": 5384,
+      "positive": 2815
+    }
+  },
+  "oldSplitCounts": {
+    "train": 12293,
+    "validation": 2594,
+    "test": 2593
+  },
+  "splitHashes": {
+    "train": "846e54e2771b6f93f378314a39d21e605bc1184fbf5a234e2bc2f9b297d2b901",
+    "validation": "a5ff34a5815573c5205bd1120fdd26731b18537bf2ad1684b09ba4ecd1e2ba31",
+    "test": "987ae236d9554e551d57ac62255816035e7fe07761e2a41dd9bee8f11cb90f45"
+  },
+  "limitations": [
+    "Historical curated mixed spam/phishing labels, not modern campus ground truth",
+    "Exact normalized IDs and first-160-token template groups prevent known overlap, but do not prove absence of all semantic near-duplicates",
+    "Raw CSV and splits stay local and are not redistributed",
+    "Private college samples are not training inputs"
+  ]
+}

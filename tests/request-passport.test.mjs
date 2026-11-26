@@ -1,0 +1,12 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {verifyPassport} from '../extension/core/request-passport.js';
+import {makeSuite,baseContract,evidenceFor,signContract} from '../scripts/passport-fixtures.mjs';
+const now=1805500000000;
+const keys=await crypto.subtle.generateKey({name:'ECDSA',namedCurve:'P-256'},true,['sign','verify']);
+const registry=[{issuer:'mailguard-demo',keyId:'demo-1',label:'Test issuer',publicKey:await crypto.subtle.exportKey('jwk',keys.publicKey),origins:['http://127.0.0.1:8767']}];
+for(const row of await makeSuite(now,keys.privateKey))test('passport: '+row.id,async()=>assert.equal((await verifyPassport(row.envelope,row.evidence,registry,{now})).status,row.expected));
+test('passport: a revoked pinned key is rejected',async()=>{const c=baseContract(now);assert.equal((await verifyPassport(await signContract(c,keys.privateKey),evidenceFor(c),[{...registry[0],revoked:true}],{now})).status,'unverified');});
+test('passport: signature from a different key is rejected',async()=>{const other=await crypto.subtle.generateKey({name:'ECDSA',namedCurve:'P-256'},true,['sign','verify']);const c=baseContract(now);assert.equal((await verifyPassport(await signContract(c,other.privateKey),evidenceFor(c),registry,{now})).status,'mismatch');});
+test('passport: receipt contains hashes only and detects form drift',async()=>{const c=baseContract(now);const e=await signContract(c,keys.privateKey);const first=await verifyPassport(e,evidenceFor(c),registry,{now});assert.deepEqual(Object.keys(first.receipt).sort(),['checkedAt','contractHash','expiresAt','snapshotHash','version']);assert.equal(JSON.stringify(first.receipt).includes('student_name'),false);const changed=await verifyPassport(e,{...evidenceFor(c),action:c.action+'/changed'},registry,{now,previous:first.receipt});assert.equal(changed.status,'mismatch');assert.equal(changed.changes.length,1);});
+test('passport: reordered controls preserve the metadata fingerprint',async()=>{const c=baseContract(now);const e=await signContract(c,keys.privateKey);const first=await verifyPassport(e,evidenceFor(c),registry,{now});const second=await verifyPassport(e,{...evidenceFor(c),fields:[...c.fields].reverse()},registry,{now,previous:first.receipt});assert.equal(second.status,'matched');assert.equal(second.changes.length,0);});
+test('passport: exact expiry is not accepted',async()=>{const c=baseContract(now);assert.equal((await verifyPassport(await signContract(c,keys.privateKey),evidenceFor(c),registry,{now:c.expiresAt})).status,'unverified');});

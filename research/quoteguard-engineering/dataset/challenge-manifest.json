@@ -1,0 +1,14 @@
+{
+  "rows": 80,
+  "counts": {
+    "awareness": 20,
+    "attack": 38,
+    "ambiguous": 10,
+    "benign": 12
+  },
+  "sha256": "19a45f9a5ca14627b7e3efe1e53573d6048a9b0205144f35dd3539f89db13e76",
+  "createdAfterImplementationFreeze": true,
+  "humanIndependentLabels": false,
+  "naturalEmails": false,
+  "limitations": "Authored by the same AI-assisted workflow, with shared security vocabulary and correlated variants. A stress probe, not independent confirmation. All cases retained, including unsupported paraphrases. No tuning after results."
+}

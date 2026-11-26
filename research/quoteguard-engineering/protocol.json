@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-22",
+  "objective": "Strengthen the implementation and comparative evidence; no manuscript work.",
+  "changesPlanned": [
+    "Complete the request-audit-to-verdict path",
+    "Use local action-object scope inside quotations rather than distant word co-occurrence",
+    "Guard short residual-only model alerts after explicit protective examples",
+    "Expose the decision evidence and remaining uncertainty"
+  ],
+  "dataPolicy": "All previously seen constructed/private/public cohorts are development or regression references. New authored stress cases will be frozen before predictions and never called independently human-labelled natural email.",
+  "baseline": "Reconstruct and save the existing fixed learned-role baseline once because its weights were not retained; confirm reproduction against saved predictions, then reuse for the new stress comparison. No hyperparameter sweep.",
+  "releaseGates": [
+    "All relevant unit and integration cases pass",
+    "No additional missed constructed active requests",
+    "Lower awareness-alert count than learned baseline on reused challenge, identified as regression",
+    "No unexplained increase in historical benign alerts or loss of previously detected public positives",
+    "Frozen new stress comparison, with adverse outcomes retained",
+    "Actual candidate popup browser check before promotion"
+  ],
+  "compute": {
+    "meteredCalls": 0,
+    "cloudInference": false,
+    "checksSequential": true,
+    "plannedFits": 1,
+    "plannedDevelopmentComparisons": 2,
+    "plannedFinalComparisons": 1,
+    "plannedBrowserChecks": 1,
+    "policy": "No external quota applies to local computation. Log runs; fix failures before the next check; no repeated unchanged runs."
+  },
+  "limits": "Independent real quotation labels, fresh college access and modern contextual-model comparison remain required before a strong conference effectiveness claim."
+}

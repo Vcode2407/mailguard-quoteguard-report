@@ -1,0 +1,22 @@
+/* Compact popup hierarchy: action, verdict, evidence, optional conversation. */
+:root{font-family:'Segoe UI',Arial,sans-serif;--ink:#202c33;--muted:#687780;--line:#e4eaed;--accent:#176b60}
+body:not(.document){width:420px;background:#fff;font-size:13px}
+.app-header{padding:18px 20px 17px;border-bottom:1px solid #eef1f3}.brand-icon{width:35px;height:35px;border-radius:9px;background:#edf5f2;border-color:#d9e9e2}
+.brand h1{font-size:19px;letter-spacing:-.5px}.brand p{font-size:11px;margin-top:1px}.local-badge{font-size:10px;background:#f0f6f3;border:1px solid #e0ece5;border-radius:20px;padding:5px 8px;color:#4b6b60}
+.tabs{margin:14px 20px 0;padding:3px;background:#f0f3f5;border:0;border-radius:9px;gap:3px}
+.tab{padding:9px 6px;border:0;border-radius:6px;background:transparent;font-size:12px;font-weight:500}.tab.active{background:#fff;color:#1a5d53;box-shadow:0 1px 3px #24343d15}
+.input-section{padding:18px 20px 15px}.input-section h2{font-size:15px;font-weight:600;letter-spacing:0}.intro{font-size:12px;line-height:1.55;margin:6px 0 13px}
+.full-width{min-height:40px;font-size:12px;font-weight:600;border-radius:8px}.hint{font-size:10px;line-height:1.5;margin-top:8px}
+.result-section{margin:0 20px 18px;padding-top:14px}.result-top{margin-bottom:8px}.eyebrow{font-size:9px;letter-spacing:.7px}
+.verdict{padding:15px 13px;border-radius:10px;gap:10px;background:#f6f8fa}.verdict h2{font-size:18px;letter-spacing:-.35px}.verdict p{font-size:11px;line-height:1.6;margin-top:5px}
+.verdict>span{width:26px;height:26px;border-color:#d4dce1;color:#53636c;font-size:14px}
+[data-status=high] .verdict{background:#fff5f3;border-color:#eed2ce}[data-status=high] .verdict>span{background:#fce7e3;border-color:#edc9c4}
+[data-status=review] .verdict{background:#fffbf1;border-color:#eadfc5}.email-context{padding:12px 0;line-height:1.5}.email-context p{font-size:10px}#reviewed-subject{font-size:11px;font-weight:600}
+.findings h4{font-size:12px}.findings p{font-size:11px}.severity{display:inline-block;border-radius:4px;padding:1px 5px;background:#eff2f4;font-size:9px;margin-left:5px}
+.assistant-panel{margin:16px 20px;border-radius:10px;border:1px solid #e0e7e9;padding:13px;background:#fafcfb}.assistant-panel>summary{font-size:12px;color:#344d47}.assistant-panel>summary span{font-size:10px;color:#798780}
+.chat-log{margin:9px 0;max-height:220px}.chat-message{font-size:12px;line-height:1.6;background:#f0f4f3;padding:11px;border-radius:8px}.chat-message.user{background:#eaf1fa}.chat-message strong{font-size:10px}
+.chat-suggestions button{font-size:10px;padding:5px 8px;border-color:#d7e1dd}.chat-actions .primary{border-radius:7px;padding:7px 20px}
+.preferences{padding:0 20px 15px}.preferences summary{font-size:11px}.evidence-details{font-size:11px}.request-audit h3{font-size:12px}.request-evidence blockquote{font-size:12px}
+footer{padding:13px 20px;background:#fafbfc;font-size:9px}footer>p{font-size:9px}footer a{color:#64766f}
+textarea,input[type=text],input[type=url]{font-size:12px;border-color:#cbd5db;border-radius:7px}textarea::placeholder{font-size:11px}
+@media(max-width:370px){.app-header,.input-section{padding-left:16px;padding-right:16px}.tabs{margin-left:16px;margin-right:16px}.assistant-panel,.result-section{margin-left:16px;margin-right:16px}.local-badge{padding:4px 6px;font-size:9px}}

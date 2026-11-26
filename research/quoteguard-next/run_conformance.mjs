@@ -1,0 +1,15 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {spawnSync} from 'node:child_process';
+import crypto from 'node:crypto';
+import {fileURLToPath} from 'node:url';
+const here=path.dirname(fileURLToPath(import.meta.url));
+const bf=path.join(here,'budgets.json'),b=JSON.parse(fs.readFileSync(bf));
+if(b.used.conformanceSuites>=b.limits.conformanceSuites)throw Error('Conformance budget exhausted');
+console.log(JSON.stringify({remaining:b.limits.conformanceSuites-b.used.conformanceSuites,finalEvaluationsReserved:b.limits.finalEvaluations-b.used.finalEvaluations}));
+const n=++b.used.conformanceSuites;fs.writeFileSync(bf,JSON.stringify(b,null,2));
+const r=spawnSync(process.execPath,['--test','--test-reporter=tap',path.join(here,'conformance.test.mjs')],{encoding:'utf8'});
+fs.writeFileSync(path.join(here,'results','conformance-'+n+'.tap'),r.stdout+r.stderr);
+const files=['conformance.test.mjs','extension/core/quote-guard-v3.js','extension/core/request-audit.js','extension/core/email-agent.js','extension/quote-guard-view.js'];
+fs.writeFileSync(path.join(here,'results','conformance-'+n+'.json'),JSON.stringify({date:new Date().toISOString(),exitCode:r.status,hashes:Object.fromEntries(files.map(f=>[f,crypto.createHash('sha256').update(fs.readFileSync(path.join(here,f))).digest('hex')]))},null,2));
+console.log(r.stdout+r.stderr);process.exitCode=r.status??1;

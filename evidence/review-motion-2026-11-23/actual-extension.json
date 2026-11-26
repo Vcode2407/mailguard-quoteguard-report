@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-23",
+  "version": "4.1.3",
+  "surface": "Installed Chrome extension toolbar, Check open email",
+  "scenario": "full-awareness synthetic demo",
+  "actual": "No warning found",
+  "completionPanel": "Review ready",
+  "quoteGuard": "Reported scam example — protective context",
+  "scope": "Installed toolbar awareness check after motion changes. Phishing checked separately in Chrome headless popup paste mode and demo panel."
+}

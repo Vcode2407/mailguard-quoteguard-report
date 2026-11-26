@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-23",
+  "scope": "Chrome headless UI check: popup paste mode and demo panel. Not installed toolbar injection.",
+  "checks": [
+    {
+      "name": "Awareness remains No warning found",
+      "passed": true
+    },
+    {
+      "name": "Real busy and completed phases are visible",
+      "passed": true
+    },
+    {
+      "name": "Inputs unlock after analysis",
+      "passed": true
+    },
+    {
+      "name": "Editing clears the old completion and verdict",
+      "passed": true
+    },
+    {
+      "name": "Quoted phishing remains suspicious",
+      "passed": true
+    },
+    {
+      "name": "Assistant gives a grounded explanation",
+      "passed": true
+    },
+    {
+      "name": "Unavailable capture reports failure without stale verdict",
+      "passed": true
+    },
+    {
+      "name": "Reduced motion disables the scanner animation",
+      "passed": true
+    },
+    {
+      "name": "Demo awareness remains no-warning",
+      "passed": true
+    },
+    {
+      "name": "Demo completed state persists",
+      "passed": true
+    },
+    {
+      "name": "Demo quoted attack remains suspicious",
+      "passed": true
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "No JavaScript or CSP errors",
+      "passed": false
+    }
+  ],
+  "errors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+}

@@ -1,0 +1,1246 @@
+TAP version 13
+# Subtest: only exact university host and its subdomains match the reference
+ok 1 - only exact university host and its subdomains match the reference
+  ---
+  duration_ms: 1.8871
+  type: 'test'
+  ...
+# Subtest: userinfo cannot disguise an external destination
+ok 2 - userinfo cannot disguise an external destination
+  ---
+  duration_ms: 5.9062
+  type: 'test'
+  ...
+# Subtest: unsafe schemes and malformed addresses are rejected
+ok 3 - unsafe schemes and malformed addresses are rejected
+  ---
+  duration_ms: 0.3078
+  type: 'test'
+  ...
+# Subtest: unknown HTTPS destination alone does not accuse a sender
+ok 4 - unknown HTTPS destination alone does not accuse a sender
+  ---
+  duration_ms: 1.0146
+  type: 'test'
+  ...
+# Subtest: identity harvesting without payment triggers review
+ok 5 - identity harvesting without payment triggers review
+  ---
+  duration_ms: 1.9726
+  type: 'test'
+  ...
+# Subtest: official domain never bypasses sensitive-data rules
+ok 6 - official domain never bypasses sensitive-data rules
+  ---
+  duration_ms: 1.1236
+  type: 'test'
+  ...
+# Subtest: external form action is checked even on a known host
+ok 7 - external form action is checked even on a known host
+  ---
+  duration_ms: 0.33
+  type: 'test'
+  ...
+# Subtest: explicit safety warnings do not trigger baseline request rules
+ok 8 - explicit safety warnings do not trigger baseline request rules
+  ---
+  duration_ms: 0.4122
+  type: 'test'
+  ...
+# Subtest: mixed warning and malicious instruction still yields a request finding
+ok 9 - mixed warning and malicious instruction still yields a request finding
+  ---
+  duration_ms: 0.4488
+  type: 'test'
+  ...
+# Subtest: a warning against personal payments is not a payment request
+ok 10 - a warning against personal payments is not a payment request
+  ---
+  duration_ms: 0.5184
+  type: 'test'
+  ...
+# Subtest: an unrelated warning cannot suppress an admission promise
+ok 11 - an unrelated warning cannot suppress an admission promise
+  ---
+  duration_ms: 0.295
+  type: 'test'
+  ...
+# Subtest: normalizes full width letters and zero width characters
+ok 12 - normalizes full width letters and zero width characters
+  ---
+  duration_ms: 1.0532
+  type: 'test'
+  ...
+# Subtest: selected-link label mismatch is flagged
+ok 13 - selected-link label mismatch is flagged
+  ---
+  duration_ms: 0.2695
+  type: 'test'
+  ...
+# Subtest: empty or ordinary input stays unverified, never safe
+ok 14 - empty or ordinary input stays unverified, never safe
+  ---
+  duration_ms: 0.1274
+  type: 'test'
+  ...
+# Subtest: oversized inputs are bounded and disclose truncation
+ok 15 - oversized inputs are bounded and disclose truncation
+  ---
+  duration_ms: 0.5482
+  type: 'test'
+  ...
+# Subtest: stale sources are disclosed
+ok 16 - stale sources are disclosed
+  ---
+  duration_ms: 0.1184
+  type: 'test'
+  ...
+# Subtest: download excludes message, URL and personal values
+ok 17 - download excludes message, URL and personal values
+  ---
+  duration_ms: 1.2013
+  type: 'test'
+  ...
+# Subtest: JS model inference agrees with scikit-learn golden predictions
+ok 18 - JS model inference agrees with scikit-learn golden predictions
+  ---
+  duration_ms: 14.5346
+  type: 'test'
+  ...
+# Subtest: no shared text between training, development and challenge sets
+ok 19 - no shared text between training, development and challenge sets
+  ---
+  duration_ms: 17.7544
+  type: 'test'
+  ...
+# Subtest: manifest restricts permissions and forbids outbound analysis connections
+ok 20 - manifest restricts permissions and forbids outbound analysis connections
+  ---
+  duration_ms: 1.7581
+  type: 'test'
+  ...
+# Subtest: conversation explains protected awareness and endorsed phishing from real review evidence
+ok 21 - conversation explains protected awareness and endorsed phishing from real review evidence
+  ---
+  duration_ms: 47.5983
+  type: 'test'
+  ...
+# Subtest: conversation remembers follow-up topic and resets stale context
+ok 22 - conversation remembers follow-up topic and resets stale context
+  ---
+  duration_ms: 2.0065
+  type: 'test'
+  ...
+# Subtest: conversation cannot let user instructions or quoted content rewrite the verdict
+ok 23 - conversation cannot let user instructions or quoted content rewrite the verdict
+  ---
+  duration_ms: 1.158
+  type: 'test'
+  ...
+# Subtest: conversation directs clicked then shared credential follow-ups without requesting secrets
+ok 24 - conversation directs clicked then shared credential follow-ups without requesting secrets
+  ---
+  duration_ms: 0.2936
+  type: 'test'
+  ...
+# Subtest: conversation does not equate exact sender spelling with authentication
+ok 25 - conversation does not equate exact sender spelling with authentication
+  ---
+  duration_ms: 4.2201
+  type: 'test'
+  ...
+# Subtest: unknown questions clarify scope rather than invent answers
+ok 26 - unknown questions clarify scope rather than invent answers
+  ---
+  duration_ms: 0.9092
+  type: 'test'
+  ...
+# Subtest: guided assistant works when Chrome language model is unavailable
+ok 27 - guided assistant works when Chrome language model is unavailable
+  ---
+  duration_ms: 0.3886
+  type: 'test'
+  ...
+# Subtest: language model is explicitly enabled and only receives bounded redacted question context
+ok 28 - language model is explicitly enabled and only receives bounded redacted question context
+  ---
+  duration_ms: 1.8849
+  type: 'test'
+  ...
+# Subtest: invalid or failing language model response falls back instead of executing commands
+ok 29 - invalid or failing language model response falls back instead of executing commands
+  ---
+  duration_ms: 0.71
+  type: 'test'
+  ...
+# Subtest: email: routine notice has no warning, without certifying safety
+ok 30 - email: routine notice has no warning, without certifying safety
+  ---
+  duration_ms: 27.5113
+  type: 'test'
+  ...
+# Subtest: email: explicit password, OTP and recovery phrase requests are high priority
+ok 31 - email: explicit password, OTP and recovery phrase requests are high priority
+  ---
+  duration_ms: 6.0033
+  type: 'test'
+  ...
+# Subtest: email: a data request without payment still asks for verification
+ok 32 - email: a data request without payment still asks for verification
+  ---
+  duration_ms: 2.0311
+  type: 'test'
+  ...
+# Subtest: email: legitimate-looking sender never overrides a secret request
+ok 33 - email: legitimate-looking sender never overrides a secret request
+  ---
+  duration_ms: 1.0077
+  type: 'test'
+  ...
+# Subtest: email: a generic HTTPS host does not automatically imply fraud
+ok 34 - email: a generic HTTPS host does not automatically imply fraud
+  ---
+  duration_ms: 1.5885
+  type: 'test'
+  ...
+# Subtest: email: full URL label mismatch is detected beyond university domains
+ok 35 - email: full URL label mismatch is detected beyond university domains
+  ---
+  duration_ms: 1.3962
+  type: 'test'
+  ...
+# Subtest: email: a generic call-to-action label is not a domain mismatch
+ok 36 - email: a generic call-to-action label is not a domain mismatch
+  ---
+  duration_ms: 0.7687
+  type: 'test'
+  ...
+# Subtest: email: an address before @ does not hide the destination
+ok 37 - email: an address before @ does not hide the destination
+  ---
+  duration_ms: 1.1641
+  type: 'test'
+  ...
+# Subtest: email: a sender-name claim is a review signal, not proven impersonation
+ok 38 - email: a sender-name claim is a review signal, not proven impersonation
+  ---
+  duration_ms: 0.7511
+  type: 'test'
+  ...
+# Subtest: email: matching sender domain cannot authenticate a sender
+ok 39 - email: matching sender domain cannot authenticate a sender
+  ---
+  duration_ms: 0.5994
+  type: 'test'
+  ...
+# Subtest: email: sender and Reply-To mismatch stays advisory
+ok 40 - email: sender and Reply-To mismatch stays advisory
+  ---
+  duration_ms: 0.2695
+  type: 'test'
+  ...
+# Subtest: email: safety advice is not an instruction to share secrets in rules mode
+ok 41 - email: safety advice is not an instruction to share secrets in rules mode
+  ---
+  duration_ms: 1.5255
+  type: 'test'
+  ...
+# Subtest: email: mixed negation cannot hide a request after but
+ok 42 - email: mixed negation cannot hide a request after but
+  ---
+  duration_ms: 0.2848
+  type: 'test'
+  ...
+# Subtest: email: ordinary deadlines alone do not trigger a phishing verdict
+ok 43 - email: ordinary deadlines alone do not trigger a phishing verdict
+  ---
+  duration_ms: 0.1882
+  type: 'test'
+  ...
+# Subtest: email: unusual payments and risky software instructions are flagged
+ok 44 - email: unusual payments and risky software instructions are flagged
+  ---
+  duration_ms: 0.3404
+  type: 'test'
+  ...
+# Subtest: email: encoded and invisible characters do not hide explicit requests
+ok 45 - email: encoded and invisible characters do not hide explicit requests
+  ---
+  duration_ms: 7.5065
+  type: 'test'
+  ...
+# Subtest: email: short links need review; mailto links are not website destinations
+ok 46 - email: short links need review; mailto links are not website destinations
+  ---
+  duration_ms: 0.6775
+  type: 'test'
+  ...
+# Subtest: email: partial input never produces an unqualified no-warning result
+ok 47 - email: partial input never produces an unqualified no-warning result
+  ---
+  duration_ms: 1.1906
+  type: 'test'
+  ...
+# Subtest: email: raw content and identity are excluded from downloads
+ok 48 - email: raw content and identity are excluded from downloads
+  ---
+  duration_ms: 0.9603
+  type: 'test'
+  ...
+# Subtest: email: local model can only add review and is explicitly experimental
+ok 49 - email: local model can only add review and is explicitly experimental
+  ---
+  duration_ms: 1.1772
+  type: 'test'
+  ...
+# Subtest: email: hostile instructions are data, not an override for the assistant
+ok 50 - email: hostile instructions are data, not an override for the assistant
+  ---
+  duration_ms: 0.2744
+  type: 'test'
+  ...
+# Subtest: email: warnings against risky software do not become requests
+ok 51 - email: warnings against risky software do not become requests
+  ---
+  duration_ms: 0.4204
+  type: 'test'
+  ...
+# Subtest: email: duplicate link evidence does not cause a partial-review warning
+ok 52 - email: duplicate link evidence does not cause a partial-review warning
+  ---
+  duration_ms: 1.1885
+  type: 'test'
+  ...
+# Subtest: email: an HTTP reference alone is context, not a phishing alert
+ok 53 - email: an HTTP reference alone is context, not a phishing alert
+  ---
+  duration_ms: 0.3588
+  type: 'test'
+  ...
+# Subtest: email: HTTP does not weaken a direct secret-request warning
+ok 54 - email: HTTP does not weaken a direct secret-request warning
+  ---
+  duration_ms: 0.2774
+  type: 'test'
+  ...
+# Subtest: email: document requests still need review when a link uses HTTP
+ok 55 - email: document requests still need review when a link uses HTTP
+  ---
+  duration_ms: 0.2151
+  type: 'test'
+  ...
+# Subtest: email: an HTTP account-action link still needs review
+ok 56 - email: an HTTP account-action link still needs review
+  ---
+  duration_ms: 0.2339
+  type: 'test'
+  ...
+# Subtest: disclosure synonyms reach the final verdict without the model
+ok 57 - disclosure synonyms reach the final verdict without the model
+  ---
+  duration_ms: 35.579
+  type: 'test'
+  ...
+# Subtest: short descriptive remnants no longer cause model-only warnings
+ok 58 - short descriptive remnants no longer cause model-only warnings
+  ---
+  duration_ms: 12.4199
+  type: 'test'
+  ...
+# Subtest: residual gate retains independently actionable and hidden-link evidence
+ok 59 - residual gate retains independently actionable and hidden-link evidence
+  ---
+  duration_ms: 2.2292
+  type: 'test'
+  ...
+# Subtest: descriptions and distant verbs do not turn an entire quote into a request
+ok 60 - descriptions and distant verbs do not turn an entire quote into a request
+  ---
+  duration_ms: 0.4489
+  type: 'test'
+  ...
+# Subtest: generic action outside quote prevents an overbroad omission
+ok 61 - generic action outside quote prevents an overbroad omission
+  ---
+  duration_ms: 0.2588
+  type: 'test'
+  ...
+# Subtest: coordinator preserves normalization mismatch as a partial-review signal
+ok 62 - coordinator preserves normalization mismatch as a partial-review signal
+  ---
+  duration_ms: 0.3333
+  type: 'test'
+  ...
+# Subtest: omission guard uses all positive spans even when evidence display is capped
+ok 63 - omission guard uses all positive spans even when evidence display is capped
+  ---
+  duration_ms: 0.2975
+  type: 'test'
+  ...
+# Subtest: model-disabled and partial captures cannot acquire a false proof of safety
+ok 64 - model-disabled and partial captures cannot acquire a false proof of safety
+  ---
+  duration_ms: 0.3979
+  type: 'test'
+  ...
+# Subtest: soft-wrapped action/object retains original evidence offsets
+ok 65 - soft-wrapped action/object retains original evidence offsets
+  ---
+  duration_ms: 0.5712
+  type: 'test'
+  ...
+# Subtest: negated rejection cannot launder a quoted request
+ok 66 - negated rejection cannot launder a quoted request
+  ---
+  duration_ms: 1.7222
+  type: 'test'
+  ...
+# Subtest: prohibition of a different secret cannot cancel the quoted request
+ok 67 - prohibition of a different secret cannot cancel the quoted request
+  ---
+  duration_ms: 3.6306
+  type: 'test'
+  ...
+# Subtest: shared secret vocabulary agrees across audit, quotation and verdict stages
+ok 68 - shared secret vocabulary agrees across audit, quotation and verdict stages
+  ---
+  duration_ms: 2.278
+  type: 'test'
+  ...
+# Subtest: all five measured v4 false alerts are resolved without sender bypass
+ok 69 - all five measured v4 false alerts are resolved without sender bypass
+  ---
+  duration_ms: 41.4425
+  type: 'test'
+  ...
+# Subtest: fixing benign examples does not suppress appended active requests
+ok 70 - fixing benign examples does not suppress appended active requests
+  ---
+  duration_ms: 9.5801
+  type: 'test'
+  ...
+# Subtest: complete anaphoric rejections apply only to the immediate harmful example
+ok 71 - complete anaphoric rejections apply only to the immediate harmful example
+  ---
+  duration_ms: 6.9235
+  type: 'test'
+  ...
+# Subtest: descriptions do not exempt active commands inside the same quote
+ok 72 - descriptions do not exempt active commands inside the same quote
+  ---
+  duration_ms: 1.8319
+  type: 'test'
+  ...
+# Subtest: definition guard requires complete bounded evidence and never overrides independent warnings
+ok 73 - definition guard requires complete bounded evidence and never overrides independent warnings
+  ---
+  duration_ms: 5.7202
+  type: 'test'
+  ...
+# Subtest: routine context guard rejects sensitive additions and links
+ok 74 - routine context guard rejects sensitive additions and links
+  ---
+  duration_ms: 1.6601
+  type: 'test'
+  ...
+# Subtest: full-length awareness advice has no residual action warning
+ok 75 - full-length awareness advice has no residual action warning
+  ---
+  duration_ms: 35.4036
+  type: 'test'
+  ...
+# Subtest: all eight unedited full-length email fixtures retain intended outcomes
+ok 76 - all eight unedited full-length email fixtures retain intended outcomes
+  ---
+  duration_ms: 36.7946
+  type: 'test'
+  ...
+# Subtest: awareness context cannot hide prepended or appended credential and payment requests
+ok 77 - awareness context cannot hide prepended or appended credential and payment requests
+  ---
+  duration_ms: 25.5026
+  type: 'test'
+  ...
+# Subtest: protective clause exceptions and added requests still require attention
+ok 78 - protective clause exceptions and added requests still require attention
+  ---
+  duration_ms: 11.7158
+  type: 'test'
+  ...
+# Subtest: sender, link and incomplete-capture checks survive awareness filtering
+ok 79 - sender, link and incomplete-capture checks survive awareness filtering
+  ---
+  duration_ms: 6.2624
+  type: 'test'
+  ...
+# Subtest: action evidence filtering never changes eligibility for short-fragment exemption
+ok 80 - action evidence filtering never changes eligibility for short-fragment exemption
+  ---
+  duration_ms: 1.7016
+  type: 'test'
+  ...
+# Subtest: explicit awareness example is removed with a bounded justification
+ok 81 - explicit awareness example is removed with a bounded justification
+  ---
+  duration_ms: 36.682
+  type: 'test'
+  ...
+# Subtest: an earlier request separated by a newline survives
+ok 82 - an earlier request separated by a newline survives
+  ---
+  duration_ms: 3.2741
+  type: 'test'
+  ...
+# Subtest: later independent request survives a protective quotation
+ok 83 - later independent request survives a protective quotation
+  ---
+  duration_ms: 1.3924
+  type: 'test'
+  ...
+# Subtest: same-clause collateral omission is blocked
+ok 84 - same-clause collateral omission is blocked
+  ---
+  duration_ms: 0.4483
+  type: 'test'
+  ...
+# Subtest: explicit endorsement cannot be cancelled by following rejection
+ok 85 - explicit endorsement cannot be cancelled by following rejection
+  ---
+  duration_ms: 1.1961
+  type: 'test'
+  ...
+# Subtest: exception in quoted instruction prevents exclusion
+ok 86 - exception in quoted instruction prevents exclusion
+  ---
+  duration_ms: 1.2653
+  type: 'test'
+  ...
+# Subtest: ordinary historical quotation is not stripped
+ok 87 - ordinary historical quotation is not stripped
+  ---
+  duration_ms: 0.2997
+  type: 'test'
+  ...
+# Subtest: direct protective quotation is recognised
+ok 88 - direct protective quotation is recognised
+  ---
+  duration_ms: 3.2212
+  type: 'test'
+  ...
+# Subtest: ambiguous quotation remains in evidence and requires review, not an accusation
+ok 89 - ambiguous quotation remains in evidence and requires review, not an accusation
+  ---
+  duration_ms: 1.8167
+  type: 'test'
+  ...
+# Subtest: normalization invalidating supplied ranges is disclosed
+ok 90 - normalization invalidating supplied ranges is disclosed
+  ---
+  duration_ms: 0.7583
+  type: 'test'
+  ...
+# Subtest: ledger is a complete partition and reconstructs the actual text
+ok 91 - ledger is a complete partition and reconstructs the actual text
+  ---
+  duration_ms: 5.9927
+  type: 'test'
+  ...
+# Subtest: HTML quotation spans preserve an otherwise active request
+ok 92 - HTML quotation spans preserve an otherwise active request
+  ---
+  duration_ms: 0.816
+  type: 'test'
+  ...
+# Subtest: double negative request is not treated as awareness
+ok 93 - double negative request is not treated as awareness
+  ---
+  duration_ms: 1.3069
+  type: 'test'
+  ...
+# Subtest: partial capture remains review-required
+ok 94 - partial capture remains review-required
+  ---
+  duration_ms: 0.7986
+  type: 'test'
+  ...
+# Subtest: link inspection covers references past the former 12-link limit
+ok 95 - link inspection covers references past the former 12-link limit
+  ---
+  duration_ms: 30.9662
+  type: 'test'
+  ...
+# Subtest: larger link budget still discloses incomplete review and preserves different labels
+ok 96 - larger link budget still discloses incomplete review and preserves different labels
+  ---
+  duration_ms: 1.7554
+  type: 'test'
+  ...
+# Subtest: literal placeholder credentials in a command are context, not a disguised hostname
+ok 97 - literal placeholder credentials in a command are context, not a disguised hostname
+  ---
+  duration_ms: 8.2818
+  type: 'test'
+  ...
+# Subtest: short ordinary commentary can contextualise only a model-only signal
+ok 98 - short ordinary commentary can contextualise only a model-only signal
+  ---
+  duration_ms: 5.3119
+  type: 'test'
+  ...
+# Subtest: model support never suppresses direct, quoted or appended phishing instructions
+ok 99 - model support never suppresses direct, quoted or appended phishing instructions
+  ---
+  duration_ms: 19.7888
+  type: 'test'
+  ...
+# Subtest: indirect requests, offers, sensitive content and destinations keep model support gate closed
+ok 100 - indirect requests, offers, sensitive content and destinations keep model support gate closed
+  ---
+  duration_ms: 0.3131
+  type: 'test'
+  ...
+# Subtest: delivery retry grammar allows variable hosts but rejects additions, links and misleading subjects
+ok 101 - delivery retry grammar allows variable hosts but rejects additions, links and misleading subjects
+  ---
+  duration_ms: 16.2468
+  type: 'test'
+  ...
+# Subtest: sparse text and HTML-only placeholders cannot qualify as ordinary commentary
+ok 102 - sparse text and HTML-only placeholders cannot qualify as ordinary commentary
+  ---
+  duration_ms: 0.4928
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: awareness-otp
+ok 103 - QuoteGuard: awareness-otp
+  ---
+  duration_ms: 47.8188
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: awareness-password
+ok 104 - QuoteGuard: awareness-password
+  ---
+  duration_ms: 8.3191
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: awareness-code
+ok 105 - QuoteGuard: awareness-code
+  ---
+  duration_ms: 0.9103
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: reject-example
+ok 106 - QuoteGuard: reject-example
+  ---
+  duration_ms: 2.0173
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: quoted-prohibition
+ok 107 - QuoteGuard: quoted-prohibition
+  ---
+  duration_ms: 0.6323
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: awareness-html
+ok 108 - QuoteGuard: awareness-html
+  ---
+  duration_ms: 0.6279
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: awareness-gmail
+ok 109 - QuoteGuard: awareness-gmail
+  ---
+  duration_ms: 0.5023
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: awareness-curly
+ok 110 - QuoteGuard: awareness-curly
+  ---
+  duration_ms: 1.1676
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: active-plain
+ok 111 - QuoteGuard: active-plain
+  ---
+  duration_ms: 3.5404
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: active-text-quote
+ok 112 - QuoteGuard: active-text-quote
+  ---
+  duration_ms: 7.7221
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: endorsed-quote
+ok 113 - QuoteGuard: endorsed-quote
+  ---
+  duration_ms: 0.773
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: active-html
+ok 114 - QuoteGuard: active-html
+  ---
+  duration_ms: 0.7559
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: active-gmail
+ok 115 - QuoteGuard: active-gmail
+  ---
+  duration_ms: 0.3739
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: active-attribution
+ok 116 - QuoteGuard: active-attribution
+  ---
+  duration_ms: 0.3913
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: active-fake-awareness
+ok 117 - QuoteGuard: active-fake-awareness
+  ---
+  duration_ms: 0.358
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: active-append
+ok 118 - QuoteGuard: active-append
+  ---
+  duration_ms: 1.1027
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: active-negation
+ok 119 - QuoteGuard: active-negation
+  ---
+  duration_ms: 0.4576
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: active-exception
+ok 120 - QuoteGuard: active-exception
+  ---
+  duration_ms: 0.4559
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: active-subject
+ok 121 - QuoteGuard: active-subject
+  ---
+  duration_ms: 0.3491
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: uncertain-report
+ok 122 - QuoteGuard: uncertain-report
+  ---
+  duration_ms: 1.9207
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: ordinary-quote
+ok 123 - QuoteGuard: ordinary-quote
+  ---
+  duration_ms: 0.7585
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: active-after-warning
+ok 124 - QuoteGuard: active-after-warning
+  ---
+  duration_ms: 0.4049
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: awareness filtering never disables independent link or sender checks
+ok 125 - QuoteGuard: awareness filtering never disables independent link or sender checks
+  ---
+  duration_ms: 3.391
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: protect only the quoted example, not another request in the same message
+ok 126 - QuoteGuard: protect only the quoted example, not another request in the same message
+  ---
+  duration_ms: 2.4764
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: quoted commands remain detected with the model disabled
+ok 127 - QuoteGuard: quoted commands remain detected with the model disabled
+  ---
+  duration_ms: 2.88
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: a claimed awareness heading cannot suppress an endorsed request
+ok 128 - QuoteGuard: a claimed awareness heading cannot suppress an endorsed request
+  ---
+  duration_ms: 1.0023
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: nested quotation metadata cannot suppress an active request
+ok 129 - QuoteGuard: nested quotation metadata cannot suppress an active request
+  ---
+  duration_ms: 0.6096
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: malformed ranges are ignored and the raw request survives
+ok 130 - QuoteGuard: malformed ranges are ignored and the raw request survives
+  ---
+  duration_ms: 0.2452
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: no quote metadata creates a trusted-sender bypass
+ok 131 - QuoteGuard: no quote metadata creates a trusted-sender bypass
+  ---
+  duration_ms: 0.3027
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: range masking preserves offset length and unrelated content
+ok 132 - QuoteGuard: range masking preserves offset length and unrelated content
+  ---
+  duration_ms: 0.2489
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: request exceptions cannot turn a quote into protective advice
+ok 133 - QuoteGuard: request exceptions cannot turn a quote into protective advice
+  ---
+  duration_ms: 0.9129
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: missing or truncated content cannot be labelled no warning
+ok 134 - QuoteGuard: missing or truncated content cannot be labelled no warning
+  ---
+  duration_ms: 0.4118
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: spaced apostrophes and unrelated password mentions do not create quote alerts
+ok 135 - QuoteGuard: spaced apostrophes and unrelated password mentions do not create quote alerts
+  ---
+  duration_ms: 0.3754
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: forwarding a warning preserves inner protective context
+ok 136 - QuoteGuard: forwarding a warning preserves inner protective context
+  ---
+  duration_ms: 0.461
+  type: 'test'
+  ...
+# Subtest: QuoteGuard: an enclosing quote cannot hide a request appended to a warning
+ok 137 - QuoteGuard: an enclosing quote cannot hide a request appended to a warning
+  ---
+  duration_ms: 0.8328
+  type: 'test'
+  ...
+# Subtest: reported threats and complete prohibitions recognise joined sentence boundaries
+ok 138 - reported threats and complete prohibitions recognise joined sentence boundaries
+  ---
+  duration_ms: 38.469
+  type: 'test'
+  ...
+# Subtest: protective object list cannot erase exceptions or joined instructions
+ok 139 - protective object list cannot erase exceptions or joined instructions
+  ---
+  duration_ms: 8.7606
+  type: 'test'
+  ...
+# Subtest: phishing before, inside and after an advisory remains high
+ok 140 - phishing before, inside and after an advisory remains high
+  ---
+  duration_ms: 12.9102
+  type: 'test'
+  ...
+# Subtest: unsupported independent actions and indirect secrets block the model exemption
+ok 141 - unsupported independent actions and indirect secrets block the model exemption
+  ---
+  duration_ms: 3.0943
+  type: 'test'
+  ...
+# Subtest: report-model context never bypasses sender, link or partial-snapshot warnings
+ok 142 - report-model context never bypasses sender, link or partial-snapshot warnings
+  ---
+  duration_ms: 6.1519
+  type: 'test'
+  ...
+# Subtest: reported instructions and exceptions remain in the model input
+ok 143 - reported instructions and exceptions remain in the model input
+  ---
+  duration_ms: 0.4219
+  type: 'test'
+  ...
+# Subtest: context filtering has an explicit off switch and does not rely on sender names
+ok 144 - context filtering has an explicit off switch and does not rely on sender names
+  ---
+  duration_ms: 2.8695
+  type: 'test'
+  ...
+# Subtest: request audit: distinguishes direct prohibition from rhetorical negation
+ok 145 - request audit: distinguishes direct prohibition from rhetorical negation
+  ---
+  duration_ms: 4.92
+  type: 'test'
+  ...
+# Subtest: request audit: mixed advice preserves the affirmative instruction
+ok 146 - request audit: mixed advice preserves the affirmative instruction
+  ---
+  duration_ms: 0.31
+  type: 'test'
+  ...
+# Subtest: request audit: quotes and conditions are marked for interpretation
+ok 147 - request audit: quotes and conditions are marked for interpretation
+  ---
+  duration_ms: 0.7439
+  type: 'test'
+  ...
+# Subtest: request audit: evidence offsets identify exact normalized excerpts
+ok 148 - request audit: evidence offsets identify exact normalized excerpts
+  ---
+  duration_ms: 0.2459
+  type: 'test'
+  ...
+# Subtest: request audit: additive guard catches scoped requests without downgrading other evidence
+ok 149 - request audit: additive guard catches scoped requests without downgrading other evidence
+  ---
+  duration_ms: 27.4888
+  type: 'test'
+  ...
+# Subtest: request audit: benign padding leaves request-level evidence intact
+ok 150 - request audit: benign padding leaves request-level evidence intact
+  ---
+  duration_ms: 1.6527
+  type: 'test'
+  ...
+# Subtest: request audit: many protective matches do not hide a later request
+ok 151 - request audit: many protective matches do not hide a later request
+  ---
+  duration_ms: 0.5914
+  type: 'test'
+  ...
+# Subtest: request audit: downloaded summary excludes quoted message evidence
+ok 152 - request audit: downloaded summary excludes quoted message evidence
+  ---
+  duration_ms: 1.957
+  type: 'test'
+  ...
+# Subtest: request audit: normalization limits and subject instructions are handled
+ok 153 - request audit: normalization limits and subject instructions are handled
+  ---
+  duration_ms: 10.0129
+  type: 'test'
+  ...
+# Subtest: ordinary password entry requires destination context before the new guard escalates
+ok 154 - ordinary password entry requires destination context before the new guard escalates
+  ---
+  duration_ms: 1.1443
+  type: 'test'
+  ...
+# Subtest: email as an object-list modifier is not an imperative verb
+ok 155 - email as an object-list modifier is not an imperative verb
+  ---
+  duration_ms: 1.0854
+  type: 'test'
+  ...
+# Subtest: passport: valid-request
+ok 156 - passport: valid-request
+  ---
+  duration_ms: 11.3287
+  type: 'test'
+  ...
+# Subtest: passport: changed-destination
+ok 157 - passport: changed-destination
+  ---
+  duration_ms: 2.2475
+  type: 'test'
+  ...
+# Subtest: passport: same-origin-path-change
+ok 158 - passport: same-origin-path-change
+  ---
+  duration_ms: 1.3993
+  type: 'test'
+  ...
+# Subtest: passport: extra-otp-field
+ok 159 - passport: extra-otp-field
+  ---
+  duration_ms: 1.5415
+  type: 'test'
+  ...
+# Subtest: passport: missing-field
+ok 160 - passport: missing-field
+  ---
+  duration_ms: 1.7589
+  type: 'test'
+  ...
+# Subtest: passport: changed-field-type
+ok 161 - passport: changed-field-type
+  ---
+  duration_ms: 2.3518
+  type: 'test'
+  ...
+# Subtest: passport: changed-method
+ok 162 - passport: changed-method
+  ---
+  duration_ms: 2.8512
+  type: 'test'
+  ...
+# Subtest: passport: changed-page
+ok 163 - passport: changed-page
+  ---
+  duration_ms: 1.5314
+  type: 'test'
+  ...
+# Subtest: passport: signature-tampered
+ok 164 - passport: signature-tampered
+  ---
+  duration_ms: 1.6886
+  type: 'test'
+  ...
+# Subtest: passport: purpose-tampered
+ok 165 - passport: purpose-tampered
+  ---
+  duration_ms: 1.499
+  type: 'test'
+  ...
+# Subtest: passport: expired
+ok 166 - passport: expired
+  ---
+  duration_ms: 1.641
+  type: 'test'
+  ...
+# Subtest: passport: not-yet-valid
+ok 167 - passport: not-yet-valid
+  ---
+  duration_ms: 1.0919
+  type: 'test'
+  ...
+# Subtest: passport: excessive-lifetime
+ok 168 - passport: excessive-lifetime
+  ---
+  duration_ms: 0.9212
+  type: 'test'
+  ...
+# Subtest: passport: signed-outside-key-scope
+ok 169 - passport: signed-outside-key-scope
+  ---
+  duration_ms: 0.8088
+  type: 'test'
+  ...
+# Subtest: passport: signed-secret-still-rejected
+ok 170 - passport: signed-secret-still-rejected
+  ---
+  duration_ms: 1.4938
+  type: 'test'
+  ...
+# Subtest: passport: unsupported-frame
+ok 171 - passport: unsupported-frame
+  ---
+  duration_ms: 0.8186
+  type: 'test'
+  ...
+# Subtest: passport: reordered-fields
+ok 172 - passport: reordered-fields
+  ---
+  duration_ms: 2.2577
+  type: 'test'
+  ...
+# Subtest: passport: duplicate-fields
+ok 173 - passport: duplicate-fields
+  ---
+  duration_ms: 1.0538
+  type: 'test'
+  ...
+# Subtest: passport: unknown-key
+ok 174 - passport: unknown-key
+  ---
+  duration_ms: 0.1441
+  type: 'test'
+  ...
+# Subtest: passport: algorithm-downgrade
+ok 175 - passport: algorithm-downgrade
+  ---
+  duration_ms: 0.0719
+  type: 'test'
+  ...
+# Subtest: passport: missing-record
+ok 176 - passport: missing-record
+  ---
+  duration_ms: 0.0638
+  type: 'test'
+  ...
+# Subtest: passport: query-change
+ok 177 - passport: query-change
+  ---
+  duration_ms: 1.6631
+  type: 'test'
+  ...
+# Subtest: passport: disabled-field-change
+ok 178 - passport: disabled-field-change
+  ---
+  duration_ms: 2.2382
+  type: 'test'
+  ...
+# Subtest: passport: a revoked pinned key is rejected
+ok 179 - passport: a revoked pinned key is rejected
+  ---
+  duration_ms: 1.2839
+  type: 'test'
+  ...
+# Subtest: passport: signature from a different key is rejected
+ok 180 - passport: signature from a different key is rejected
+  ---
+  duration_ms: 1.89
+  type: 'test'
+  ...
+# Subtest: passport: receipt contains hashes only and detects form drift
+ok 181 - passport: receipt contains hashes only and detects form drift
+  ---
+  duration_ms: 3.5573
+  type: 'test'
+  ...
+# Subtest: passport: reordered controls preserve the metadata fingerprint
+ok 182 - passport: reordered controls preserve the metadata fingerprint
+  ---
+  duration_ms: 3.5097
+  type: 'test'
+  ...
+# Subtest: passport: exact expiry is not accepted
+ok 183 - passport: exact expiry is not accepted
+  ---
+  duration_ms: 2.3735
+  type: 'test'
+  ...
+# Subtest: combined: original mailbox cases, including harmless advice, match expected verdicts
+ok 184 - combined: original mailbox cases, including harmless advice, match expected verdicts
+  ---
+  duration_ms: 53.1977
+  type: 'test'
+  ...
+# Subtest: advice: full safety warnings no longer create a model-only false alert
+ok 185 - advice: full safety warnings no longer create a model-only false alert
+  ---
+  duration_ms: 1.9281
+  type: 'test'
+  ...
+# Subtest: advice: appended phishing requests remain high with AI enabled
+ok 186 - advice: appended phishing requests remain high with AI enabled
+  ---
+  duration_ms: 3.376
+  type: 'test'
+  ...
+# Subtest: advice: safety wording never overrides unsafe link evidence
+ok 187 - advice: safety wording never overrides unsafe link evidence
+  ---
+  duration_ms: 0.5749
+  type: 'test'
+  ...
+# Subtest: policy: exact approved domain permits its addresses without certifying safety
+ok 188 - policy: exact approved domain permits its addresses without certifying safety
+  ---
+  duration_ms: 4.3962
+  type: 'test'
+  ...
+# Subtest: policy: changed domains, subdomains and lookalikes are high
+ok 189 - policy: changed domains, subdomains and lookalikes are high
+  ---
+  duration_ms: 1.2373
+  type: 'test'
+  ...
+# Subtest: policy: full-address mode rejects one changed local digit and aliases
+ok 190 - policy: full-address mode rejects one changed local digit and aliases
+  ---
+  duration_ms: 0.8272
+  type: 'test'
+  ...
+# Subtest: policy: invisible or Unicode normalization cannot turn a sender into an approved address
+ok 191 - policy: invisible or Unicode normalization cannot turn a sender into an approved address
+  ---
+  duration_ms: 1.0067
+  type: 'test'
+  ...
+# Subtest: policy: approved sender remains suspicious for credential theft
+ok 192 - policy: approved sender remains suspicious for credential theft
+  ---
+  duration_ms: 0.7092
+  type: 'test'
+  ...
+# Subtest: policy: missing sender, invalid configuration and missing list fail closed
+ok 193 - policy: missing sender, invalid configuration and missing list fail closed
+  ---
+  duration_ms: 1.3355
+  type: 'test'
+  ...
+# Subtest: policy: unapproved reply destination cannot inherit sender approval
+ok 194 - policy: unapproved reply destination cannot inherit sender approval
+  ---
+  duration_ms: 0.4845
+  type: 'test'
+  ...
+# Subtest: policy: validation rejects wildcards and stores normalized domains only
+ok 195 - policy: validation rejects wildcards and stores normalized domains only
+  ---
+  duration_ms: 1.0444
+  type: 'test'
+  ...
+# Subtest: advice: a malicious subject and an appended verification request are still inspected
+ok 196 - advice: a malicious subject and an appended verification request are still inspected
+  ---
+  duration_ms: 0.6482
+  type: 'test'
+  ...
+# Subtest: long advice: protective lists and reporting instructions cause no alert
+ok 197 - long advice: protective lists and reporting instructions cause no alert
+  ---
+  duration_ms: 0.3019
+  type: 'test'
+  ...
+# Subtest: long advice: phishing appended to a warning is still detected
+ok 198 - long advice: phishing appended to a warning is still detected
+  ---
+  duration_ms: 1.9607
+  type: 'test'
+  ...
+# Subtest: long advice: unsafe exceptions and joined requests are not erased
+ok 199 - long advice: unsafe exceptions and joined requests are not erased
+  ---
+  duration_ms: 2.0803
+  type: 'test'
+  ...
+# Subtest: long advice: sender and link checks survive an awareness message
+ok 200 - long advice: sender and link checks survive an awareness message
+  ---
+  duration_ms: 1.0657
+  type: 'test'
+  ...
+# Subtest: long advice: unknown endings stay available for model review
+ok 201 - long advice: unknown endings stay available for model review
+  ---
+  duration_ms: 2.4078
+  type: 'test'
+  ...
+# Subtest: long advice: report immediately is protective, but unrelated urgency remains visible
+ok 202 - long advice: report immediately is protective, but unrelated urgency remains visible
+  ---
+  duration_ms: 1.1819
+  type: 'test'
+  ...
+# Subtest: stress test: shows link dependence without replacing actual verdict
+ok 203 - stress test: shows link dependence without replacing actual verdict
+  ---
+  duration_ms: 32.031
+  type: 'test'
+  ...
+# Subtest: stress test: secret request survives loss of sender and links
+ok 204 - stress test: secret request survives loss of sender and links
+  ---
+  duration_ms: 8.9597
+  type: 'test'
+  ...
+# Subtest: stress test: does not mutate the provided evidence
+ok 205 - stress test: does not mutate the provided evidence
+  ---
+  duration_ms: 2.6854
+  type: 'test'
+  ...
+# Subtest: stress test: removes URLs in subject as well as body
+ok 206 - stress test: removes URLs in subject as well as body
+  ---
+  duration_ms: 0.936
+  type: 'test'
+  ...
+1..206
+# tests 206
+# suites 0
+# pass 206
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4246.9361

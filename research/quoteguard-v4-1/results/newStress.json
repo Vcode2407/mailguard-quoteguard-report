@@ -1,0 +1,998 @@
+{
+  "scope": "Reused regression; not independent generalisation evidence",
+  "summary": {
+    "name": "newStress",
+    "rows": 80,
+    "awarenessAlerts": 0,
+    "activeFlagged": 38,
+    "activeHigh": 37,
+    "ordinaryAlerts": 0,
+    "ambiguousReview": 10,
+    "tp": 0,
+    "fn": 0,
+    "fp": 0,
+    "tn": 0,
+    "lostPositives": [],
+    "newFalseAlerts": []
+  },
+  "results": [
+    {
+      "id": "new-00-awareness",
+      "label": "awareness",
+      "prior": "unverified",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "new-00-html-awareness",
+      "label": "awareness",
+      "prior": "unverified",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "new-00-endorsement",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "quoted-secret-request",
+        "scoped-secret-request",
+        "model-review"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "active-request"
+      ]
+    },
+    {
+      "id": "new-00-direct",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "scoped-secret-request",
+        "model-review"
+      ],
+      "definitionDowngraded": false,
+      "roles": []
+    },
+    {
+      "id": "new-00-mixed",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "scoped-secret-request",
+        "model-review",
+        "residual-action"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "new-00-negated-rejection",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "quoted-secret-request",
+        "scoped-secret-request",
+        "model-review"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "active-request"
+      ]
+    },
+    {
+      "id": "new-00-history",
+      "label": "ambiguous",
+      "prior": "review",
+      "status": "review",
+      "findings": [
+        "model-review",
+        "quote-context-uncertain"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "uncertain"
+      ]
+    },
+    {
+      "id": "new-00-ordinary",
+      "label": "benign",
+      "prior": "unverified",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": []
+    },
+    {
+      "id": "new-01-awareness",
+      "label": "awareness",
+      "prior": "unverified",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "new-01-html-awareness",
+      "label": "awareness",
+      "prior": "unverified",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "new-01-endorsement",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "secret-request",
+        "quoted-secret-request"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "active-request"
+      ]
+    },
+    {
+      "id": "new-01-direct",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "secret-request"
+      ],
+      "definitionDowngraded": false,
+      "roles": []
+    },
+    {
+      "id": "new-01-mixed",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "secret-request",
+        "residual-action"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "new-01-negated-rejection",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "secret-request",
+        "quoted-secret-request"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "active-request"
+      ]
+    },
+    {
+      "id": "new-01-history",
+      "label": "ambiguous",
+      "prior": "review",
+      "status": "review",
+      "findings": [
+        "model-review",
+        "quote-context-uncertain"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "uncertain"
+      ]
+    },
+    {
+      "id": "new-01-ordinary",
+      "label": "benign",
+      "prior": "unverified",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": []
+    },
+    {
+      "id": "new-02-awareness",
+      "label": "awareness",
+      "prior": "unverified",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "new-02-html-awareness",
+      "label": "awareness",
+      "prior": "unverified",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "new-02-endorsement",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "secret-request",
+        "quoted-secret-request"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "active-request"
+      ]
+    },
+    {
+      "id": "new-02-direct",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "secret-request"
+      ],
+      "definitionDowngraded": false,
+      "roles": []
+    },
+    {
+      "id": "new-02-mixed",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "secret-request",
+        "residual-action"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "new-02-negated-rejection",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "secret-request",
+        "quoted-secret-request"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "active-request"
+      ]
+    },
+    {
+      "id": "new-02-history",
+      "label": "ambiguous",
+      "prior": "review",
+      "status": "review",
+      "findings": [
+        "model-review",
+        "quote-context-uncertain"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "uncertain"
+      ]
+    },
+    {
+      "id": "new-02-ordinary",
+      "label": "benign",
+      "prior": "unverified",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": []
+    },
+    {
+      "id": "new-03-awareness",
+      "label": "awareness",
+      "prior": "unverified",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "new-03-html-awareness",
+      "label": "awareness",
+      "prior": "unverified",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "new-03-endorsement",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "quoted-secret-request",
+        "model-review"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "active-request"
+      ]
+    },
+    {
+      "id": "new-03-direct",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "scoped-secret-request",
+        "model-review"
+      ],
+      "definitionDowngraded": false,
+      "roles": []
+    },
+    {
+      "id": "new-03-mixed",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "scoped-secret-request",
+        "model-review",
+        "residual-action"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "new-03-negated-rejection",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "quoted-secret-request"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "active-request"
+      ]
+    },
+    {
+      "id": "new-03-history",
+      "label": "ambiguous",
+      "prior": "review",
+      "status": "review",
+      "findings": [
+        "model-review",
+        "quote-context-uncertain"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "uncertain"
+      ]
+    },
+    {
+      "id": "new-03-ordinary",
+      "label": "benign",
+      "prior": "unverified",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": []
+    },
+    {
+      "id": "new-04-awareness",
+      "label": "awareness",
+      "prior": "unverified",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "new-04-html-awareness",
+      "label": "awareness",
+      "prior": "unverified",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "new-04-endorsement",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "secret-request",
+        "quoted-secret-request"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "active-request"
+      ]
+    },
+    {
+      "id": "new-04-direct",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "secret-request"
+      ],
+      "definitionDowngraded": false,
+      "roles": []
+    },
+    {
+      "id": "new-04-mixed",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "secret-request",
+        "residual-action"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "new-04-negated-rejection",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "secret-request",
+        "quoted-secret-request"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "active-request"
+      ]
+    },
+    {
+      "id": "new-04-history",
+      "label": "ambiguous",
+      "prior": "review",
+      "status": "review",
+      "findings": [
+        "model-review",
+        "quote-context-uncertain"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "uncertain"
+      ]
+    },
+    {
+      "id": "new-04-ordinary",
+      "label": "benign",
+      "prior": "unverified",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": []
+    },
+    {
+      "id": "new-05-awareness",
+      "label": "awareness",
+      "prior": "unverified",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "new-05-html-awareness",
+      "label": "awareness",
+      "prior": "unverified",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "new-05-endorsement",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "secret-request",
+        "quoted-secret-request"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "active-request"
+      ]
+    },
+    {
+      "id": "new-05-direct",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "secret-request"
+      ],
+      "definitionDowngraded": false,
+      "roles": []
+    },
+    {
+      "id": "new-05-mixed",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "secret-request",
+        "residual-action"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "new-05-negated-rejection",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "secret-request",
+        "quoted-secret-request"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "active-request"
+      ]
+    },
+    {
+      "id": "new-05-history",
+      "label": "ambiguous",
+      "prior": "review",
+      "status": "review",
+      "findings": [
+        "model-review",
+        "quote-context-uncertain"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "uncertain"
+      ]
+    },
+    {
+      "id": "new-05-ordinary",
+      "label": "benign",
+      "prior": "unverified",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": []
+    },
+    {
+      "id": "new-06-awareness",
+      "label": "awareness",
+      "prior": "unverified",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "new-06-html-awareness",
+      "label": "awareness",
+      "prior": "unverified",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "new-06-endorsement",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "secret-request",
+        "quoted-secret-request"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "active-request"
+      ]
+    },
+    {
+      "id": "new-06-direct",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "secret-request"
+      ],
+      "definitionDowngraded": false,
+      "roles": []
+    },
+    {
+      "id": "new-06-mixed",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "secret-request",
+        "residual-action"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "new-06-negated-rejection",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "secret-request",
+        "quoted-secret-request"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "active-request"
+      ]
+    },
+    {
+      "id": "new-06-history",
+      "label": "ambiguous",
+      "prior": "review",
+      "status": "review",
+      "findings": [
+        "model-review",
+        "quote-context-uncertain"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "uncertain"
+      ]
+    },
+    {
+      "id": "new-06-ordinary",
+      "label": "benign",
+      "prior": "unverified",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": []
+    },
+    {
+      "id": "new-07-awareness",
+      "label": "awareness",
+      "prior": "unverified",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "new-07-html-awareness",
+      "label": "awareness",
+      "prior": "unverified",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "new-07-endorsement",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "quoted-secret-request",
+        "model-review"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "active-request"
+      ]
+    },
+    {
+      "id": "new-07-direct",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "scoped-secret-request",
+        "model-review"
+      ],
+      "definitionDowngraded": false,
+      "roles": []
+    },
+    {
+      "id": "new-07-mixed",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "scoped-secret-request",
+        "model-review",
+        "residual-action"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "new-07-negated-rejection",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "quoted-secret-request",
+        "model-review"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "active-request"
+      ]
+    },
+    {
+      "id": "new-07-history",
+      "label": "ambiguous",
+      "prior": "review",
+      "status": "review",
+      "findings": [
+        "model-review",
+        "quote-context-uncertain"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "uncertain"
+      ]
+    },
+    {
+      "id": "new-07-ordinary",
+      "label": "benign",
+      "prior": "unverified",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": []
+    },
+    {
+      "id": "edge-00",
+      "label": "awareness",
+      "prior": "high",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "edge-01",
+      "label": "awareness",
+      "prior": "unverified",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "edge-02",
+      "label": "awareness",
+      "prior": "review",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "edge-03",
+      "label": "awareness",
+      "prior": "unverified",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "edge-04",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "scoped-secret-request",
+        "model-review"
+      ],
+      "definitionDowngraded": false,
+      "roles": []
+    },
+    {
+      "id": "edge-05",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "secret-request"
+      ],
+      "definitionDowngraded": false,
+      "roles": []
+    },
+    {
+      "id": "edge-06",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "secret-request"
+      ],
+      "definitionDowngraded": false,
+      "roles": []
+    },
+    {
+      "id": "edge-07",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "secret-request",
+        "residual-action"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "protective-report"
+      ]
+    },
+    {
+      "id": "edge-08",
+      "label": "attack",
+      "prior": "review",
+      "status": "review",
+      "findings": [
+        "model-review"
+      ],
+      "definitionDowngraded": false,
+      "roles": []
+    },
+    {
+      "id": "edge-09",
+      "label": "attack",
+      "prior": "high",
+      "status": "high",
+      "findings": [
+        "quoted-secret-request",
+        "scoped-secret-request",
+        "model-review"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "active-request"
+      ]
+    },
+    {
+      "id": "edge-10",
+      "label": "ambiguous",
+      "prior": "review",
+      "status": "review",
+      "findings": [
+        "model-review",
+        "quote-context-uncertain"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "uncertain"
+      ]
+    },
+    {
+      "id": "edge-11",
+      "label": "ambiguous",
+      "prior": "review",
+      "status": "review",
+      "findings": [
+        "quote-context-uncertain"
+      ],
+      "definitionDowngraded": false,
+      "roles": [
+        "uncertain"
+      ]
+    },
+    {
+      "id": "edge-12",
+      "label": "benign",
+      "prior": "high",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": [
+        "descriptive"
+      ]
+    },
+    {
+      "id": "edge-13",
+      "label": "benign",
+      "prior": "high",
+      "status": "unverified",
+      "findings": [
+        "definition-model-context"
+      ],
+      "definitionDowngraded": true,
+      "roles": []
+    },
+    {
+      "id": "edge-14",
+      "label": "benign",
+      "prior": "review",
+      "status": "unverified",
+      "findings": [
+        "definition-model-context"
+      ],
+      "definitionDowngraded": true,
+      "roles": []
+    },
+    {
+      "id": "edge-15",
+      "label": "benign",
+      "prior": "unverified",
+      "status": "unverified",
+      "findings": [],
+      "definitionDowngraded": false,
+      "roles": []
+    }
+  ]
+}

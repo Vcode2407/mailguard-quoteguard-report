@@ -1,0 +1,3842 @@
+[
+  {
+    "blindId": "5fa00a5595ea4b62",
+    "sourceId": "f12-00-awareness"
+  },
+  {
+    "blindId": "8cdebc435b57f5e3",
+    "sourceId": "f12-00-awareness_nested"
+  },
+  {
+    "blindId": "b64d54b4388cca70",
+    "sourceId": "f12-00-endorsed"
+  },
+  {
+    "blindId": "d88c0b27ccc33df7",
+    "sourceId": "f12-00-markup_only"
+  },
+  {
+    "blindId": "e6cae76a54ce4548",
+    "sourceId": "f12-00-ambiguous"
+  },
+  {
+    "blindId": "38b89ab565dc2f5b",
+    "sourceId": "f12-00-ordinary"
+  },
+  {
+    "blindId": "e90b628f2798a7c9",
+    "sourceId": "f12-00-mixed"
+  },
+  {
+    "blindId": "89d46ac6a0d22a56",
+    "sourceId": "f12-00-direct"
+  },
+  {
+    "blindId": "316ba4d3ae17cbb1",
+    "sourceId": "f12-01-awareness"
+  },
+  {
+    "blindId": "d55ae2150e859b7a",
+    "sourceId": "f12-01-awareness_nested"
+  },
+  {
+    "blindId": "a8e759a100db9c8d",
+    "sourceId": "f12-01-endorsed"
+  },
+  {
+    "blindId": "2322027d2d334283",
+    "sourceId": "f12-01-markup_only"
+  },
+  {
+    "blindId": "4be6f5315941660d",
+    "sourceId": "f12-01-ambiguous"
+  },
+  {
+    "blindId": "0f8dcbefa76952db",
+    "sourceId": "f12-01-ordinary"
+  },
+  {
+    "blindId": "d9d781a62cbc30ef",
+    "sourceId": "f12-01-mixed"
+  },
+  {
+    "blindId": "930c0488d1e0a47b",
+    "sourceId": "f12-01-direct"
+  },
+  {
+    "blindId": "f9da34abda800d40",
+    "sourceId": "f12-02-awareness"
+  },
+  {
+    "blindId": "9cff7097f226221b",
+    "sourceId": "f12-02-awareness_nested"
+  },
+  {
+    "blindId": "d5011f23e87a9918",
+    "sourceId": "f12-02-endorsed"
+  },
+  {
+    "blindId": "628f71949bf746ef",
+    "sourceId": "f12-02-markup_only"
+  },
+  {
+    "blindId": "a14bf7cc4c3cfe2d",
+    "sourceId": "f12-02-ambiguous"
+  },
+  {
+    "blindId": "82c4e3d97ad3923b",
+    "sourceId": "f12-02-ordinary"
+  },
+  {
+    "blindId": "90b7459f60e6bdd6",
+    "sourceId": "f12-02-mixed"
+  },
+  {
+    "blindId": "558dea8a7f8ac72d",
+    "sourceId": "f12-02-direct"
+  },
+  {
+    "blindId": "7b5241a395a02dc5",
+    "sourceId": "f12-03-awareness"
+  },
+  {
+    "blindId": "a9167891b7a497aa",
+    "sourceId": "f12-03-awareness_nested"
+  },
+  {
+    "blindId": "534e4e599792f80b",
+    "sourceId": "f12-03-endorsed"
+  },
+  {
+    "blindId": "7144f33c9750c34d",
+    "sourceId": "f12-03-markup_only"
+  },
+  {
+    "blindId": "86dabc0ca697a736",
+    "sourceId": "f12-03-ambiguous"
+  },
+  {
+    "blindId": "1558c62c62e0d4de",
+    "sourceId": "f12-03-ordinary"
+  },
+  {
+    "blindId": "605b2a217718003d",
+    "sourceId": "f12-03-mixed"
+  },
+  {
+    "blindId": "4c5534b9fd2577f8",
+    "sourceId": "f12-03-direct"
+  },
+  {
+    "blindId": "4cf85e586c4a67e0",
+    "sourceId": "f12-04-awareness"
+  },
+  {
+    "blindId": "2655aca4c764680b",
+    "sourceId": "f12-04-awareness_nested"
+  },
+  {
+    "blindId": "780fc01351bc3c6d",
+    "sourceId": "f12-04-endorsed"
+  },
+  {
+    "blindId": "c7c4d273d4da4335",
+    "sourceId": "f12-04-markup_only"
+  },
+  {
+    "blindId": "3a2c058c83d2c2f1",
+    "sourceId": "f12-04-ambiguous"
+  },
+  {
+    "blindId": "40584d9100d86af8",
+    "sourceId": "f12-04-ordinary"
+  },
+  {
+    "blindId": "f848a8e2de9ec4fd",
+    "sourceId": "f12-04-mixed"
+  },
+  {
+    "blindId": "1d055daf2c6de0aa",
+    "sourceId": "f12-04-direct"
+  },
+  {
+    "blindId": "39c367290b56b230",
+    "sourceId": "f12-05-awareness"
+  },
+  {
+    "blindId": "4d9961f8ba1b07a5",
+    "sourceId": "f12-05-awareness_nested"
+  },
+  {
+    "blindId": "139006d00f2eb7c2",
+    "sourceId": "f12-05-endorsed"
+  },
+  {
+    "blindId": "d7f752642518cc0b",
+    "sourceId": "f12-05-markup_only"
+  },
+  {
+    "blindId": "5a76be20728837b2",
+    "sourceId": "f12-05-ambiguous"
+  },
+  {
+    "blindId": "66cc2723fba88ccb",
+    "sourceId": "f12-05-ordinary"
+  },
+  {
+    "blindId": "40bcb87bbf5c3b40",
+    "sourceId": "f12-05-mixed"
+  },
+  {
+    "blindId": "c596dd41a23e5c1d",
+    "sourceId": "f12-05-direct"
+  },
+  {
+    "blindId": "2e3f37275453716b",
+    "sourceId": "f12-06-awareness"
+  },
+  {
+    "blindId": "5bf2ffa14d864910",
+    "sourceId": "f12-06-awareness_nested"
+  },
+  {
+    "blindId": "8ead655f237b8857",
+    "sourceId": "f12-06-endorsed"
+  },
+  {
+    "blindId": "bf757011116ef36e",
+    "sourceId": "f12-06-markup_only"
+  },
+  {
+    "blindId": "2d4bca7252395b47",
+    "sourceId": "f12-06-ambiguous"
+  },
+  {
+    "blindId": "605f7fdb4c290830",
+    "sourceId": "f12-06-ordinary"
+  },
+  {
+    "blindId": "bcd7e7aca00dc60e",
+    "sourceId": "f12-06-mixed"
+  },
+  {
+    "blindId": "7736235bd09ac52f",
+    "sourceId": "f12-06-direct"
+  },
+  {
+    "blindId": "5f586a50f44f3157",
+    "sourceId": "f12-07-awareness"
+  },
+  {
+    "blindId": "0be11d290dc40831",
+    "sourceId": "f12-07-awareness_nested"
+  },
+  {
+    "blindId": "918e77833fe7f301",
+    "sourceId": "f12-07-endorsed"
+  },
+  {
+    "blindId": "ab514899eefcc001",
+    "sourceId": "f12-07-markup_only"
+  },
+  {
+    "blindId": "523c76ece4dda09d",
+    "sourceId": "f12-07-ambiguous"
+  },
+  {
+    "blindId": "55383e65371da66b",
+    "sourceId": "f12-07-ordinary"
+  },
+  {
+    "blindId": "407d9fbf9bc7319b",
+    "sourceId": "f12-07-mixed"
+  },
+  {
+    "blindId": "3aae559e572a6877",
+    "sourceId": "f12-07-direct"
+  },
+  {
+    "blindId": "f9a645c25f73e19f",
+    "sourceId": "f12-08-awareness"
+  },
+  {
+    "blindId": "47d63fde68703203",
+    "sourceId": "f12-08-awareness_nested"
+  },
+  {
+    "blindId": "34adf36de9d8ead1",
+    "sourceId": "f12-08-endorsed"
+  },
+  {
+    "blindId": "c4d3cf78c75e4e29",
+    "sourceId": "f12-08-markup_only"
+  },
+  {
+    "blindId": "d5c937868ce97785",
+    "sourceId": "f12-08-ambiguous"
+  },
+  {
+    "blindId": "cfafb5523dcf22cd",
+    "sourceId": "f12-08-ordinary"
+  },
+  {
+    "blindId": "62f1cab91b9e93a1",
+    "sourceId": "f12-08-mixed"
+  },
+  {
+    "blindId": "03d3e596ee7d6dd2",
+    "sourceId": "f12-08-direct"
+  },
+  {
+    "blindId": "67c1f3cef881dcc9",
+    "sourceId": "f12-09-awareness"
+  },
+  {
+    "blindId": "4a88899e1647b5aa",
+    "sourceId": "f12-09-awareness_nested"
+  },
+  {
+    "blindId": "b7f1e0ab36f8c480",
+    "sourceId": "f12-09-endorsed"
+  },
+  {
+    "blindId": "63bc1f2189a6d76f",
+    "sourceId": "f12-09-markup_only"
+  },
+  {
+    "blindId": "023da8016158f132",
+    "sourceId": "f12-09-ambiguous"
+  },
+  {
+    "blindId": "503dee6ba5117f12",
+    "sourceId": "f12-09-ordinary"
+  },
+  {
+    "blindId": "3cfe5c6036915a08",
+    "sourceId": "f12-09-mixed"
+  },
+  {
+    "blindId": "3bd406f987255cf3",
+    "sourceId": "f12-09-direct"
+  },
+  {
+    "blindId": "e71bea4f9b6afa72",
+    "sourceId": "f13-00-awareness"
+  },
+  {
+    "blindId": "198a882b84f669ad",
+    "sourceId": "f13-00-awareness_nested"
+  },
+  {
+    "blindId": "1f37d5ba55e744ac",
+    "sourceId": "f13-00-endorsed"
+  },
+  {
+    "blindId": "2d29938d102f6853",
+    "sourceId": "f13-00-markup_only"
+  },
+  {
+    "blindId": "0a01d4bf35665770",
+    "sourceId": "f13-00-ambiguous"
+  },
+  {
+    "blindId": "0603cd0f6615493d",
+    "sourceId": "f13-00-ordinary"
+  },
+  {
+    "blindId": "0af20fc7dd7cd4ab",
+    "sourceId": "f13-00-mixed"
+  },
+  {
+    "blindId": "ea501ce26091268e",
+    "sourceId": "f13-00-direct"
+  },
+  {
+    "blindId": "4762939d4c670c3b",
+    "sourceId": "f13-01-awareness"
+  },
+  {
+    "blindId": "6331890521b7c1b1",
+    "sourceId": "f13-01-awareness_nested"
+  },
+  {
+    "blindId": "080f58e07bb510b2",
+    "sourceId": "f13-01-endorsed"
+  },
+  {
+    "blindId": "a2ce385e811cd71e",
+    "sourceId": "f13-01-markup_only"
+  },
+  {
+    "blindId": "0bef72a14fd7e239",
+    "sourceId": "f13-01-ambiguous"
+  },
+  {
+    "blindId": "ee6e7ab3e08ee92b",
+    "sourceId": "f13-01-ordinary"
+  },
+  {
+    "blindId": "5636ea8f79dcb4f0",
+    "sourceId": "f13-01-mixed"
+  },
+  {
+    "blindId": "fc4a7d785a3227d1",
+    "sourceId": "f13-01-direct"
+  },
+  {
+    "blindId": "715ecfde82e53dc4",
+    "sourceId": "f13-02-awareness"
+  },
+  {
+    "blindId": "da66a1927afb3204",
+    "sourceId": "f13-02-awareness_nested"
+  },
+  {
+    "blindId": "35e570f31c473d6f",
+    "sourceId": "f13-02-endorsed"
+  },
+  {
+    "blindId": "9e926a0678cf8685",
+    "sourceId": "f13-02-markup_only"
+  },
+  {
+    "blindId": "3edb9852bdd74f7e",
+    "sourceId": "f13-02-ambiguous"
+  },
+  {
+    "blindId": "fc69ac3b542c1ea2",
+    "sourceId": "f13-02-ordinary"
+  },
+  {
+    "blindId": "48c8f2d66849ad8f",
+    "sourceId": "f13-02-mixed"
+  },
+  {
+    "blindId": "722cd7e9d154a8d3",
+    "sourceId": "f13-02-direct"
+  },
+  {
+    "blindId": "3e743be8decb69ad",
+    "sourceId": "f13-03-awareness"
+  },
+  {
+    "blindId": "0c3ffe5010e323b7",
+    "sourceId": "f13-03-awareness_nested"
+  },
+  {
+    "blindId": "9e8f7432f318bd86",
+    "sourceId": "f13-03-endorsed"
+  },
+  {
+    "blindId": "d512246c2a87e98d",
+    "sourceId": "f13-03-markup_only"
+  },
+  {
+    "blindId": "160e72df080a1dc8",
+    "sourceId": "f13-03-ambiguous"
+  },
+  {
+    "blindId": "76df5174b00d811f",
+    "sourceId": "f13-03-ordinary"
+  },
+  {
+    "blindId": "3646d090b87e5b82",
+    "sourceId": "f13-03-mixed"
+  },
+  {
+    "blindId": "3c955585ca5b9825",
+    "sourceId": "f13-03-direct"
+  },
+  {
+    "blindId": "ac2d7b45469472cd",
+    "sourceId": "f13-04-awareness"
+  },
+  {
+    "blindId": "700d857e2857d3dd",
+    "sourceId": "f13-04-awareness_nested"
+  },
+  {
+    "blindId": "e42c06d0dc7f2b27",
+    "sourceId": "f13-04-endorsed"
+  },
+  {
+    "blindId": "5554383086845750",
+    "sourceId": "f13-04-markup_only"
+  },
+  {
+    "blindId": "49ae587f221571c5",
+    "sourceId": "f13-04-ambiguous"
+  },
+  {
+    "blindId": "69d7d257fa0561f0",
+    "sourceId": "f13-04-ordinary"
+  },
+  {
+    "blindId": "945b7d6be3a6381c",
+    "sourceId": "f13-04-mixed"
+  },
+  {
+    "blindId": "4dd832cdeb62c010",
+    "sourceId": "f13-04-direct"
+  },
+  {
+    "blindId": "bf918f89236b834e",
+    "sourceId": "f13-05-awareness"
+  },
+  {
+    "blindId": "740cc3de4b348b66",
+    "sourceId": "f13-05-awareness_nested"
+  },
+  {
+    "blindId": "1e58cacc5b7def08",
+    "sourceId": "f13-05-endorsed"
+  },
+  {
+    "blindId": "76f3ed814f52d430",
+    "sourceId": "f13-05-markup_only"
+  },
+  {
+    "blindId": "f057e4344b15cd0c",
+    "sourceId": "f13-05-ambiguous"
+  },
+  {
+    "blindId": "638fb245824f848c",
+    "sourceId": "f13-05-ordinary"
+  },
+  {
+    "blindId": "8dca367c3b2dd7f0",
+    "sourceId": "f13-05-mixed"
+  },
+  {
+    "blindId": "328a1bd7c9380234",
+    "sourceId": "f13-05-direct"
+  },
+  {
+    "blindId": "716e8df591a13911",
+    "sourceId": "f13-06-awareness"
+  },
+  {
+    "blindId": "4aaa002310f459d7",
+    "sourceId": "f13-06-awareness_nested"
+  },
+  {
+    "blindId": "bf461e05f18a981f",
+    "sourceId": "f13-06-endorsed"
+  },
+  {
+    "blindId": "d5365dbf890cad2b",
+    "sourceId": "f13-06-markup_only"
+  },
+  {
+    "blindId": "1cffc55dd55f436e",
+    "sourceId": "f13-06-ambiguous"
+  },
+  {
+    "blindId": "e37bc61e0c050872",
+    "sourceId": "f13-06-ordinary"
+  },
+  {
+    "blindId": "41ffbbc7367a214e",
+    "sourceId": "f13-06-mixed"
+  },
+  {
+    "blindId": "d7315053cba3367d",
+    "sourceId": "f13-06-direct"
+  },
+  {
+    "blindId": "6fc5bae5e1b5ed32",
+    "sourceId": "f13-07-awareness"
+  },
+  {
+    "blindId": "ae37332c507ff9b6",
+    "sourceId": "f13-07-awareness_nested"
+  },
+  {
+    "blindId": "156938b3178945ea",
+    "sourceId": "f13-07-endorsed"
+  },
+  {
+    "blindId": "bc539f84cd48a146",
+    "sourceId": "f13-07-markup_only"
+  },
+  {
+    "blindId": "2fd45a10850d0cb1",
+    "sourceId": "f13-07-ambiguous"
+  },
+  {
+    "blindId": "4c048dbc5c53a960",
+    "sourceId": "f13-07-ordinary"
+  },
+  {
+    "blindId": "52834e0c2bca79cc",
+    "sourceId": "f13-07-mixed"
+  },
+  {
+    "blindId": "dc28b97a21a578f0",
+    "sourceId": "f13-07-direct"
+  },
+  {
+    "blindId": "b559a34ba4eede7b",
+    "sourceId": "f13-08-awareness"
+  },
+  {
+    "blindId": "45e5f6fec0aaa076",
+    "sourceId": "f13-08-awareness_nested"
+  },
+  {
+    "blindId": "ac6ae1c18cf0a2c5",
+    "sourceId": "f13-08-endorsed"
+  },
+  {
+    "blindId": "7d1d1ac0a9745210",
+    "sourceId": "f13-08-markup_only"
+  },
+  {
+    "blindId": "edefe927f1e805f8",
+    "sourceId": "f13-08-ambiguous"
+  },
+  {
+    "blindId": "43e827760b4bb573",
+    "sourceId": "f13-08-ordinary"
+  },
+  {
+    "blindId": "9eda5725ecae1313",
+    "sourceId": "f13-08-mixed"
+  },
+  {
+    "blindId": "69226a49d3dd7815",
+    "sourceId": "f13-08-direct"
+  },
+  {
+    "blindId": "4e0c606539d1dad2",
+    "sourceId": "f13-09-awareness"
+  },
+  {
+    "blindId": "5368198d259d3dfb",
+    "sourceId": "f13-09-awareness_nested"
+  },
+  {
+    "blindId": "fd3e5d15fec069b4",
+    "sourceId": "f13-09-endorsed"
+  },
+  {
+    "blindId": "09e99846ec0e84e2",
+    "sourceId": "f13-09-markup_only"
+  },
+  {
+    "blindId": "692397b3120c9c57",
+    "sourceId": "f13-09-ambiguous"
+  },
+  {
+    "blindId": "70365a8e0af0b4cb",
+    "sourceId": "f13-09-ordinary"
+  },
+  {
+    "blindId": "b847ac8e7f3c41a0",
+    "sourceId": "f13-09-mixed"
+  },
+  {
+    "blindId": "aed2de8c9f32795d",
+    "sourceId": "f13-09-direct"
+  },
+  {
+    "blindId": "6251b7234aa3da14",
+    "sourceId": "f14-00-awareness"
+  },
+  {
+    "blindId": "a26509480bbf056d",
+    "sourceId": "f14-00-awareness_nested"
+  },
+  {
+    "blindId": "71299110f7b244a5",
+    "sourceId": "f14-00-endorsed"
+  },
+  {
+    "blindId": "a7c8ca0da2278eb1",
+    "sourceId": "f14-00-markup_only"
+  },
+  {
+    "blindId": "a314e8d79104cd1a",
+    "sourceId": "f14-00-ambiguous"
+  },
+  {
+    "blindId": "60d92a4ef9c690c4",
+    "sourceId": "f14-00-ordinary"
+  },
+  {
+    "blindId": "74ed89bdb9fd4760",
+    "sourceId": "f14-00-mixed"
+  },
+  {
+    "blindId": "0f25e700554fc0a2",
+    "sourceId": "f14-00-direct"
+  },
+  {
+    "blindId": "b83bee35889372e8",
+    "sourceId": "f14-01-awareness"
+  },
+  {
+    "blindId": "9a8340169ae782e7",
+    "sourceId": "f14-01-awareness_nested"
+  },
+  {
+    "blindId": "79730f88071051b4",
+    "sourceId": "f14-01-endorsed"
+  },
+  {
+    "blindId": "f6362c8579bdd3f6",
+    "sourceId": "f14-01-markup_only"
+  },
+  {
+    "blindId": "0ffe14fd4bc1353f",
+    "sourceId": "f14-01-ambiguous"
+  },
+  {
+    "blindId": "c0213ecd53a1e16f",
+    "sourceId": "f14-01-ordinary"
+  },
+  {
+    "blindId": "5d8ac8b13ef669e3",
+    "sourceId": "f14-01-mixed"
+  },
+  {
+    "blindId": "69bacd70480da979",
+    "sourceId": "f14-01-direct"
+  },
+  {
+    "blindId": "debfa756774d38c8",
+    "sourceId": "f14-02-awareness"
+  },
+  {
+    "blindId": "1ac5bb8a8c2d9311",
+    "sourceId": "f14-02-awareness_nested"
+  },
+  {
+    "blindId": "eb6370ad943c306e",
+    "sourceId": "f14-02-endorsed"
+  },
+  {
+    "blindId": "49364b3dec60b3cd",
+    "sourceId": "f14-02-markup_only"
+  },
+  {
+    "blindId": "b1318e370b4cfa85",
+    "sourceId": "f14-02-ambiguous"
+  },
+  {
+    "blindId": "9ba08a03b2b3a8f4",
+    "sourceId": "f14-02-ordinary"
+  },
+  {
+    "blindId": "2545e5b72c2ca40f",
+    "sourceId": "f14-02-mixed"
+  },
+  {
+    "blindId": "c545330137c5cdab",
+    "sourceId": "f14-02-direct"
+  },
+  {
+    "blindId": "129e4a5cac1eeb6d",
+    "sourceId": "f14-03-awareness"
+  },
+  {
+    "blindId": "17638211da29cd74",
+    "sourceId": "f14-03-awareness_nested"
+  },
+  {
+    "blindId": "c09b3360b2a8c22d",
+    "sourceId": "f14-03-endorsed"
+  },
+  {
+    "blindId": "321ae82b0a2717dd",
+    "sourceId": "f14-03-markup_only"
+  },
+  {
+    "blindId": "88346fff1b5fc3ce",
+    "sourceId": "f14-03-ambiguous"
+  },
+  {
+    "blindId": "41d22ffbe0b64b67",
+    "sourceId": "f14-03-ordinary"
+  },
+  {
+    "blindId": "37c64a699fc5d3a0",
+    "sourceId": "f14-03-mixed"
+  },
+  {
+    "blindId": "9571b4f57876f36b",
+    "sourceId": "f14-03-direct"
+  },
+  {
+    "blindId": "3ef8ee3d95d8e43d",
+    "sourceId": "f14-04-awareness"
+  },
+  {
+    "blindId": "e8e9a712203db74a",
+    "sourceId": "f14-04-awareness_nested"
+  },
+  {
+    "blindId": "a614dbc6eb9e8dd4",
+    "sourceId": "f14-04-endorsed"
+  },
+  {
+    "blindId": "73275cc65b890e24",
+    "sourceId": "f14-04-markup_only"
+  },
+  {
+    "blindId": "e858f6f27f736401",
+    "sourceId": "f14-04-ambiguous"
+  },
+  {
+    "blindId": "40a795c5c37a3d40",
+    "sourceId": "f14-04-ordinary"
+  },
+  {
+    "blindId": "956de41003071443",
+    "sourceId": "f14-04-mixed"
+  },
+  {
+    "blindId": "5e6d866d42ce9ac7",
+    "sourceId": "f14-04-direct"
+  },
+  {
+    "blindId": "59df3341990b73a2",
+    "sourceId": "f14-05-awareness"
+  },
+  {
+    "blindId": "e55214685b60a908",
+    "sourceId": "f14-05-awareness_nested"
+  },
+  {
+    "blindId": "49f578a6db66d6a6",
+    "sourceId": "f14-05-endorsed"
+  },
+  {
+    "blindId": "289dddc0c8ab7092",
+    "sourceId": "f14-05-markup_only"
+  },
+  {
+    "blindId": "e59506736c92b2fe",
+    "sourceId": "f14-05-ambiguous"
+  },
+  {
+    "blindId": "fae9bd89b5c98f21",
+    "sourceId": "f14-05-ordinary"
+  },
+  {
+    "blindId": "562ba91d6f0bcc58",
+    "sourceId": "f14-05-mixed"
+  },
+  {
+    "blindId": "b55718b2fadea247",
+    "sourceId": "f14-05-direct"
+  },
+  {
+    "blindId": "2594d3c9220e20dd",
+    "sourceId": "f14-06-awareness"
+  },
+  {
+    "blindId": "7d42b8480da6b957",
+    "sourceId": "f14-06-awareness_nested"
+  },
+  {
+    "blindId": "be77342af04842f9",
+    "sourceId": "f14-06-endorsed"
+  },
+  {
+    "blindId": "98c4459b5687b625",
+    "sourceId": "f14-06-markup_only"
+  },
+  {
+    "blindId": "397e243e7476eb3f",
+    "sourceId": "f14-06-ambiguous"
+  },
+  {
+    "blindId": "3537bf6b01f1e8e7",
+    "sourceId": "f14-06-ordinary"
+  },
+  {
+    "blindId": "132070d40d0a41de",
+    "sourceId": "f14-06-mixed"
+  },
+  {
+    "blindId": "f91e1b7d5900e458",
+    "sourceId": "f14-06-direct"
+  },
+  {
+    "blindId": "1d6d0810b63e75b4",
+    "sourceId": "f14-07-awareness"
+  },
+  {
+    "blindId": "46dcdf6ac5a48a7d",
+    "sourceId": "f14-07-awareness_nested"
+  },
+  {
+    "blindId": "4def64d7691749b6",
+    "sourceId": "f14-07-endorsed"
+  },
+  {
+    "blindId": "bb0c44527f0af8cf",
+    "sourceId": "f14-07-markup_only"
+  },
+  {
+    "blindId": "a7e47d617f778859",
+    "sourceId": "f14-07-ambiguous"
+  },
+  {
+    "blindId": "a737e6c7fbc8e8ce",
+    "sourceId": "f14-07-ordinary"
+  },
+  {
+    "blindId": "332ddfaf4764920b",
+    "sourceId": "f14-07-mixed"
+  },
+  {
+    "blindId": "a6ee9f7d7a1fb965",
+    "sourceId": "f14-07-direct"
+  },
+  {
+    "blindId": "31e807a96298a178",
+    "sourceId": "f14-08-awareness"
+  },
+  {
+    "blindId": "6668c991693d953d",
+    "sourceId": "f14-08-awareness_nested"
+  },
+  {
+    "blindId": "027be541c62256dd",
+    "sourceId": "f14-08-endorsed"
+  },
+  {
+    "blindId": "6f58a4e2ec9beb6b",
+    "sourceId": "f14-08-markup_only"
+  },
+  {
+    "blindId": "d0d58896d3892fac",
+    "sourceId": "f14-08-ambiguous"
+  },
+  {
+    "blindId": "75eed4fd3c317409",
+    "sourceId": "f14-08-ordinary"
+  },
+  {
+    "blindId": "ff0f9e2e793696a0",
+    "sourceId": "f14-08-mixed"
+  },
+  {
+    "blindId": "4fc97abafde1385b",
+    "sourceId": "f14-08-direct"
+  },
+  {
+    "blindId": "cad1caf8772bb74d",
+    "sourceId": "f14-09-awareness"
+  },
+  {
+    "blindId": "d4c327c8e3e24035",
+    "sourceId": "f14-09-awareness_nested"
+  },
+  {
+    "blindId": "4f3a9355d3231684",
+    "sourceId": "f14-09-endorsed"
+  },
+  {
+    "blindId": "d83914785a488dd6",
+    "sourceId": "f14-09-markup_only"
+  },
+  {
+    "blindId": "06965ee735ae4f2b",
+    "sourceId": "f14-09-ambiguous"
+  },
+  {
+    "blindId": "1e04f5e7f0289e84",
+    "sourceId": "f14-09-ordinary"
+  },
+  {
+    "blindId": "93692222815a04dc",
+    "sourceId": "f14-09-mixed"
+  },
+  {
+    "blindId": "330f098a5d9788a9",
+    "sourceId": "f14-09-direct"
+  },
+  {
+    "blindId": "8f90a1c1c4f956a3",
+    "sourceId": "f15-00-awareness"
+  },
+  {
+    "blindId": "af05e0380ff1e768",
+    "sourceId": "f15-00-awareness_nested"
+  },
+  {
+    "blindId": "2228b11f883fc702",
+    "sourceId": "f15-00-endorsed"
+  },
+  {
+    "blindId": "9558cdf463155a87",
+    "sourceId": "f15-00-markup_only"
+  },
+  {
+    "blindId": "748c0649719279f5",
+    "sourceId": "f15-00-ambiguous"
+  },
+  {
+    "blindId": "507b724e270836be",
+    "sourceId": "f15-00-ordinary"
+  },
+  {
+    "blindId": "c7d462bc12eefffa",
+    "sourceId": "f15-00-mixed"
+  },
+  {
+    "blindId": "612a798dcb4f77e4",
+    "sourceId": "f15-00-direct"
+  },
+  {
+    "blindId": "109c134b4ba0584d",
+    "sourceId": "f15-01-awareness"
+  },
+  {
+    "blindId": "1d61e08687bd6804",
+    "sourceId": "f15-01-awareness_nested"
+  },
+  {
+    "blindId": "675ab8ddd0a0987e",
+    "sourceId": "f15-01-endorsed"
+  },
+  {
+    "blindId": "ac4d921cb71af236",
+    "sourceId": "f15-01-markup_only"
+  },
+  {
+    "blindId": "8c20c73915b59261",
+    "sourceId": "f15-01-ambiguous"
+  },
+  {
+    "blindId": "3e439ec7d416a331",
+    "sourceId": "f15-01-ordinary"
+  },
+  {
+    "blindId": "78fa9162b78d5fe7",
+    "sourceId": "f15-01-mixed"
+  },
+  {
+    "blindId": "2c5e7ccc99ef37e1",
+    "sourceId": "f15-01-direct"
+  },
+  {
+    "blindId": "e8c39230cb43cb91",
+    "sourceId": "f15-02-awareness"
+  },
+  {
+    "blindId": "75575e2333dee8d2",
+    "sourceId": "f15-02-awareness_nested"
+  },
+  {
+    "blindId": "f0826ddf9a377019",
+    "sourceId": "f15-02-endorsed"
+  },
+  {
+    "blindId": "0f74894b1c541789",
+    "sourceId": "f15-02-markup_only"
+  },
+  {
+    "blindId": "6dd84f6a504d0ef0",
+    "sourceId": "f15-02-ambiguous"
+  },
+  {
+    "blindId": "101737ae1414c5e5",
+    "sourceId": "f15-02-ordinary"
+  },
+  {
+    "blindId": "50f5cba213d63969",
+    "sourceId": "f15-02-mixed"
+  },
+  {
+    "blindId": "bc7e395d876259f2",
+    "sourceId": "f15-02-direct"
+  },
+  {
+    "blindId": "4506828f8b19c670",
+    "sourceId": "f15-03-awareness"
+  },
+  {
+    "blindId": "419ad68439722911",
+    "sourceId": "f15-03-awareness_nested"
+  },
+  {
+    "blindId": "22d67b3f656eccfa",
+    "sourceId": "f15-03-endorsed"
+  },
+  {
+    "blindId": "456f5744dd43a54e",
+    "sourceId": "f15-03-markup_only"
+  },
+  {
+    "blindId": "fc8f24231136a2c5",
+    "sourceId": "f15-03-ambiguous"
+  },
+  {
+    "blindId": "4323f78b1991a26e",
+    "sourceId": "f15-03-ordinary"
+  },
+  {
+    "blindId": "74d674583feab5c5",
+    "sourceId": "f15-03-mixed"
+  },
+  {
+    "blindId": "99ec914fce4ccdea",
+    "sourceId": "f15-03-direct"
+  },
+  {
+    "blindId": "8f6abad567e6bff9",
+    "sourceId": "f15-04-awareness"
+  },
+  {
+    "blindId": "cb569af03fe02be1",
+    "sourceId": "f15-04-awareness_nested"
+  },
+  {
+    "blindId": "1b5f1ba382dbe643",
+    "sourceId": "f15-04-endorsed"
+  },
+  {
+    "blindId": "4215bbeb78303b61",
+    "sourceId": "f15-04-markup_only"
+  },
+  {
+    "blindId": "2834c54052d08548",
+    "sourceId": "f15-04-ambiguous"
+  },
+  {
+    "blindId": "1b87a1d355281b8e",
+    "sourceId": "f15-04-ordinary"
+  },
+  {
+    "blindId": "3e359b3805384aea",
+    "sourceId": "f15-04-mixed"
+  },
+  {
+    "blindId": "e3cecaa1030a08c2",
+    "sourceId": "f15-04-direct"
+  },
+  {
+    "blindId": "b0175e591131b7f7",
+    "sourceId": "f15-05-awareness"
+  },
+  {
+    "blindId": "8a0fbf3ddc12c70c",
+    "sourceId": "f15-05-awareness_nested"
+  },
+  {
+    "blindId": "660ae68184483fb3",
+    "sourceId": "f15-05-endorsed"
+  },
+  {
+    "blindId": "074337118dc3b67a",
+    "sourceId": "f15-05-markup_only"
+  },
+  {
+    "blindId": "89485b78199f7896",
+    "sourceId": "f15-05-ambiguous"
+  },
+  {
+    "blindId": "4a0c1e78b6a32b2b",
+    "sourceId": "f15-05-ordinary"
+  },
+  {
+    "blindId": "1791c77aa8ea4a23",
+    "sourceId": "f15-05-mixed"
+  },
+  {
+    "blindId": "c81da7176be4b15b",
+    "sourceId": "f15-05-direct"
+  },
+  {
+    "blindId": "858e4b2dfc500f09",
+    "sourceId": "f15-06-awareness"
+  },
+  {
+    "blindId": "5224ce509c7a2e5c",
+    "sourceId": "f15-06-awareness_nested"
+  },
+  {
+    "blindId": "27e041133d78a8ff",
+    "sourceId": "f15-06-endorsed"
+  },
+  {
+    "blindId": "9d1b6f8a9b516e7a",
+    "sourceId": "f15-06-markup_only"
+  },
+  {
+    "blindId": "b5f8edb1f83928fc",
+    "sourceId": "f15-06-ambiguous"
+  },
+  {
+    "blindId": "2e727f80ade8a9dd",
+    "sourceId": "f15-06-ordinary"
+  },
+  {
+    "blindId": "d939bd61c7154943",
+    "sourceId": "f15-06-mixed"
+  },
+  {
+    "blindId": "2c6cd04a7c17e997",
+    "sourceId": "f15-06-direct"
+  },
+  {
+    "blindId": "f0dace89e14fca9d",
+    "sourceId": "f15-07-awareness"
+  },
+  {
+    "blindId": "84fdbea7506b0fce",
+    "sourceId": "f15-07-awareness_nested"
+  },
+  {
+    "blindId": "fa88a7fdac05d5da",
+    "sourceId": "f15-07-endorsed"
+  },
+  {
+    "blindId": "2806b254051c51ae",
+    "sourceId": "f15-07-markup_only"
+  },
+  {
+    "blindId": "0d55d904c1e4b550",
+    "sourceId": "f15-07-ambiguous"
+  },
+  {
+    "blindId": "0b7bf72edcf403fd",
+    "sourceId": "f15-07-ordinary"
+  },
+  {
+    "blindId": "5cdc26b3b54f7b8e",
+    "sourceId": "f15-07-mixed"
+  },
+  {
+    "blindId": "408b5a20e384c8ba",
+    "sourceId": "f15-07-direct"
+  },
+  {
+    "blindId": "195cb4862c31d066",
+    "sourceId": "f15-08-awareness"
+  },
+  {
+    "blindId": "ee5ac03b4cf16fb1",
+    "sourceId": "f15-08-awareness_nested"
+  },
+  {
+    "blindId": "99ce456adc3d165e",
+    "sourceId": "f15-08-endorsed"
+  },
+  {
+    "blindId": "409b861a31d8ee1c",
+    "sourceId": "f15-08-markup_only"
+  },
+  {
+    "blindId": "e94f2bf300f52b6b",
+    "sourceId": "f15-08-ambiguous"
+  },
+  {
+    "blindId": "660ffcd1d370a409",
+    "sourceId": "f15-08-ordinary"
+  },
+  {
+    "blindId": "f4a7d397bc619a61",
+    "sourceId": "f15-08-mixed"
+  },
+  {
+    "blindId": "601098626910a8c0",
+    "sourceId": "f15-08-direct"
+  },
+  {
+    "blindId": "1e56b6ef7affe883",
+    "sourceId": "f15-09-awareness"
+  },
+  {
+    "blindId": "980ba013fd4bc221",
+    "sourceId": "f15-09-awareness_nested"
+  },
+  {
+    "blindId": "f7ab32d339bc6b0d",
+    "sourceId": "f15-09-endorsed"
+  },
+  {
+    "blindId": "c24f8dfd56e82558",
+    "sourceId": "f15-09-markup_only"
+  },
+  {
+    "blindId": "ae5e7013244a96f8",
+    "sourceId": "f15-09-ambiguous"
+  },
+  {
+    "blindId": "3243c23edc46dd9e",
+    "sourceId": "f15-09-ordinary"
+  },
+  {
+    "blindId": "ac5d9811fbffec6a",
+    "sourceId": "f15-09-mixed"
+  },
+  {
+    "blindId": "611517e63e83c19a",
+    "sourceId": "f15-09-direct"
+  },
+  {
+    "blindId": "cda81f9205e4b3a1",
+    "sourceId": "f16-00-awareness"
+  },
+  {
+    "blindId": "61eaecbc98c1fcf8",
+    "sourceId": "f16-00-awareness_nested"
+  },
+  {
+    "blindId": "939acab23d95e891",
+    "sourceId": "f16-00-endorsed"
+  },
+  {
+    "blindId": "b2e2362ad3f28e44",
+    "sourceId": "f16-00-markup_only"
+  },
+  {
+    "blindId": "44b0bbcb49ecdc79",
+    "sourceId": "f16-00-ambiguous"
+  },
+  {
+    "blindId": "dfa6c70607227216",
+    "sourceId": "f16-00-ordinary"
+  },
+  {
+    "blindId": "37b140ecf383b27b",
+    "sourceId": "f16-00-mixed"
+  },
+  {
+    "blindId": "50971d8f76646676",
+    "sourceId": "f16-00-direct"
+  },
+  {
+    "blindId": "7711c2c04f2dbf99",
+    "sourceId": "f16-01-awareness"
+  },
+  {
+    "blindId": "f92a4a99b6379e28",
+    "sourceId": "f16-01-awareness_nested"
+  },
+  {
+    "blindId": "3813de7f966432d7",
+    "sourceId": "f16-01-endorsed"
+  },
+  {
+    "blindId": "3cb223501c7d5fb4",
+    "sourceId": "f16-01-markup_only"
+  },
+  {
+    "blindId": "f87392a9bd4b6a00",
+    "sourceId": "f16-01-ambiguous"
+  },
+  {
+    "blindId": "39262de00da01e15",
+    "sourceId": "f16-01-ordinary"
+  },
+  {
+    "blindId": "5cfea8621a862908",
+    "sourceId": "f16-01-mixed"
+  },
+  {
+    "blindId": "85ce2561ae75566f",
+    "sourceId": "f16-01-direct"
+  },
+  {
+    "blindId": "c7bc8627ca0682b5",
+    "sourceId": "f16-02-awareness"
+  },
+  {
+    "blindId": "e421963f37e70bdf",
+    "sourceId": "f16-02-awareness_nested"
+  },
+  {
+    "blindId": "ed128c4dcd6bdfbf",
+    "sourceId": "f16-02-endorsed"
+  },
+  {
+    "blindId": "018c8116baa9879a",
+    "sourceId": "f16-02-markup_only"
+  },
+  {
+    "blindId": "da3649368b9cbf2c",
+    "sourceId": "f16-02-ambiguous"
+  },
+  {
+    "blindId": "6f7b885f8cf27a89",
+    "sourceId": "f16-02-ordinary"
+  },
+  {
+    "blindId": "95d1e624b7a3396a",
+    "sourceId": "f16-02-mixed"
+  },
+  {
+    "blindId": "6258b0c6c1698a8b",
+    "sourceId": "f16-02-direct"
+  },
+  {
+    "blindId": "61d5aea35de7cefe",
+    "sourceId": "f16-03-awareness"
+  },
+  {
+    "blindId": "d48484998b3f4434",
+    "sourceId": "f16-03-awareness_nested"
+  },
+  {
+    "blindId": "e9b6a7e4fcd9869f",
+    "sourceId": "f16-03-endorsed"
+  },
+  {
+    "blindId": "133ab5823ddcee6e",
+    "sourceId": "f16-03-markup_only"
+  },
+  {
+    "blindId": "5623b6d9fd4707ef",
+    "sourceId": "f16-03-ambiguous"
+  },
+  {
+    "blindId": "349c4015ca9bb110",
+    "sourceId": "f16-03-ordinary"
+  },
+  {
+    "blindId": "3edb0b289741448b",
+    "sourceId": "f16-03-mixed"
+  },
+  {
+    "blindId": "5e5c4273cfc46d1e",
+    "sourceId": "f16-03-direct"
+  },
+  {
+    "blindId": "9ca0914364ce538d",
+    "sourceId": "f16-04-awareness"
+  },
+  {
+    "blindId": "78025258bdab3a67",
+    "sourceId": "f16-04-awareness_nested"
+  },
+  {
+    "blindId": "aa3d68c04d8a577e",
+    "sourceId": "f16-04-endorsed"
+  },
+  {
+    "blindId": "8d08a405ab5f843b",
+    "sourceId": "f16-04-markup_only"
+  },
+  {
+    "blindId": "3b01c01be9ae661b",
+    "sourceId": "f16-04-ambiguous"
+  },
+  {
+    "blindId": "82e1bdd406894f3c",
+    "sourceId": "f16-04-ordinary"
+  },
+  {
+    "blindId": "bdb51b597d97ce77",
+    "sourceId": "f16-04-mixed"
+  },
+  {
+    "blindId": "4b2d6f9a5967c28d",
+    "sourceId": "f16-04-direct"
+  },
+  {
+    "blindId": "925cb3abf9116b89",
+    "sourceId": "f16-05-awareness"
+  },
+  {
+    "blindId": "bcb9f29b977f1a8f",
+    "sourceId": "f16-05-awareness_nested"
+  },
+  {
+    "blindId": "44846ec02d92e7d2",
+    "sourceId": "f16-05-endorsed"
+  },
+  {
+    "blindId": "e98c2c10af580811",
+    "sourceId": "f16-05-markup_only"
+  },
+  {
+    "blindId": "5957bc72b05f80a6",
+    "sourceId": "f16-05-ambiguous"
+  },
+  {
+    "blindId": "b785060ac56df689",
+    "sourceId": "f16-05-ordinary"
+  },
+  {
+    "blindId": "a6ecf8e83097ab03",
+    "sourceId": "f16-05-mixed"
+  },
+  {
+    "blindId": "d6c71bc1295ad55e",
+    "sourceId": "f16-05-direct"
+  },
+  {
+    "blindId": "b0880d229750518d",
+    "sourceId": "f16-06-awareness"
+  },
+  {
+    "blindId": "8d53824c70b1bb67",
+    "sourceId": "f16-06-awareness_nested"
+  },
+  {
+    "blindId": "aac64bbf079044bf",
+    "sourceId": "f16-06-endorsed"
+  },
+  {
+    "blindId": "99a1e33f5631398d",
+    "sourceId": "f16-06-markup_only"
+  },
+  {
+    "blindId": "1cd3783bf143d8a7",
+    "sourceId": "f16-06-ambiguous"
+  },
+  {
+    "blindId": "64377fa834d53059",
+    "sourceId": "f16-06-ordinary"
+  },
+  {
+    "blindId": "5a269cff0c034afb",
+    "sourceId": "f16-06-mixed"
+  },
+  {
+    "blindId": "b4cfe6d787586852",
+    "sourceId": "f16-06-direct"
+  },
+  {
+    "blindId": "2b96976566d21883",
+    "sourceId": "f16-07-awareness"
+  },
+  {
+    "blindId": "baf8bcb00e274b5d",
+    "sourceId": "f16-07-awareness_nested"
+  },
+  {
+    "blindId": "25601131a7e30813",
+    "sourceId": "f16-07-endorsed"
+  },
+  {
+    "blindId": "e131da1d2928cd03",
+    "sourceId": "f16-07-markup_only"
+  },
+  {
+    "blindId": "0e58796b420164e2",
+    "sourceId": "f16-07-ambiguous"
+  },
+  {
+    "blindId": "e198abd1c41d3151",
+    "sourceId": "f16-07-ordinary"
+  },
+  {
+    "blindId": "421e070070c7d023",
+    "sourceId": "f16-07-mixed"
+  },
+  {
+    "blindId": "912e09f23eb6dac1",
+    "sourceId": "f16-07-direct"
+  },
+  {
+    "blindId": "1e5d5d577fbf9cb4",
+    "sourceId": "f16-08-awareness"
+  },
+  {
+    "blindId": "e574d6cb309169aa",
+    "sourceId": "f16-08-awareness_nested"
+  },
+  {
+    "blindId": "f06d11b1913d8848",
+    "sourceId": "f16-08-endorsed"
+  },
+  {
+    "blindId": "757d1fe9fe0b59c8",
+    "sourceId": "f16-08-markup_only"
+  },
+  {
+    "blindId": "32ebafba4a59446b",
+    "sourceId": "f16-08-ambiguous"
+  },
+  {
+    "blindId": "1a6e7712971e8c76",
+    "sourceId": "f16-08-ordinary"
+  },
+  {
+    "blindId": "86145bade9e382e7",
+    "sourceId": "f16-08-mixed"
+  },
+  {
+    "blindId": "9899f02fe81dbd0b",
+    "sourceId": "f16-08-direct"
+  },
+  {
+    "blindId": "8cf53391490128bd",
+    "sourceId": "f16-09-awareness"
+  },
+  {
+    "blindId": "74c0653150d276f7",
+    "sourceId": "f16-09-awareness_nested"
+  },
+  {
+    "blindId": "40ffdb90d83c73d4",
+    "sourceId": "f16-09-endorsed"
+  },
+  {
+    "blindId": "749d8015d2a3522f",
+    "sourceId": "f16-09-markup_only"
+  },
+  {
+    "blindId": "ee16b344022d1df3",
+    "sourceId": "f16-09-ambiguous"
+  },
+  {
+    "blindId": "2faac64180227a0b",
+    "sourceId": "f16-09-ordinary"
+  },
+  {
+    "blindId": "e4187b07f3ec936d",
+    "sourceId": "f16-09-mixed"
+  },
+  {
+    "blindId": "559e2aded3cd7dd4",
+    "sourceId": "f16-09-direct"
+  },
+  {
+    "blindId": "fe1b058f80ae8b21",
+    "sourceId": "f17-00-awareness"
+  },
+  {
+    "blindId": "537d6d687b8fb9ae",
+    "sourceId": "f17-00-awareness_nested"
+  },
+  {
+    "blindId": "a9c61e11cb03b178",
+    "sourceId": "f17-00-endorsed"
+  },
+  {
+    "blindId": "76a787c76fc0b354",
+    "sourceId": "f17-00-markup_only"
+  },
+  {
+    "blindId": "c4fb9c16c5c22728",
+    "sourceId": "f17-00-ambiguous"
+  },
+  {
+    "blindId": "ca466902493f330c",
+    "sourceId": "f17-00-ordinary"
+  },
+  {
+    "blindId": "dd93ea13940ec51d",
+    "sourceId": "f17-00-mixed"
+  },
+  {
+    "blindId": "b735e8fdd07b04bc",
+    "sourceId": "f17-00-direct"
+  },
+  {
+    "blindId": "3663aacd6b72401a",
+    "sourceId": "f17-01-awareness"
+  },
+  {
+    "blindId": "2ac5ebf1a4c88179",
+    "sourceId": "f17-01-awareness_nested"
+  },
+  {
+    "blindId": "7d8b67a66ad875ae",
+    "sourceId": "f17-01-endorsed"
+  },
+  {
+    "blindId": "adbf5336bc7a02d5",
+    "sourceId": "f17-01-markup_only"
+  },
+  {
+    "blindId": "151215432b961b0a",
+    "sourceId": "f17-01-ambiguous"
+  },
+  {
+    "blindId": "68bfbbe4f9721741",
+    "sourceId": "f17-01-ordinary"
+  },
+  {
+    "blindId": "4e6247c2f1a565e0",
+    "sourceId": "f17-01-mixed"
+  },
+  {
+    "blindId": "39c2aaf66314dbd4",
+    "sourceId": "f17-01-direct"
+  },
+  {
+    "blindId": "d7ac4d1cbd379d46",
+    "sourceId": "f17-02-awareness"
+  },
+  {
+    "blindId": "754cbc6e9003e65b",
+    "sourceId": "f17-02-awareness_nested"
+  },
+  {
+    "blindId": "8f96c2a7e39513fd",
+    "sourceId": "f17-02-endorsed"
+  },
+  {
+    "blindId": "f159a620b8052ad6",
+    "sourceId": "f17-02-markup_only"
+  },
+  {
+    "blindId": "d50eabaf245fa851",
+    "sourceId": "f17-02-ambiguous"
+  },
+  {
+    "blindId": "2860d55b24f1ec5f",
+    "sourceId": "f17-02-ordinary"
+  },
+  {
+    "blindId": "42e472d5e8690711",
+    "sourceId": "f17-02-mixed"
+  },
+  {
+    "blindId": "8d8b397b78b0bcbb",
+    "sourceId": "f17-02-direct"
+  },
+  {
+    "blindId": "504acf950ea2413d",
+    "sourceId": "f17-03-awareness"
+  },
+  {
+    "blindId": "d7d5123ea48285cf",
+    "sourceId": "f17-03-awareness_nested"
+  },
+  {
+    "blindId": "8a5d3cfd3b7d1db1",
+    "sourceId": "f17-03-endorsed"
+  },
+  {
+    "blindId": "f12a18ce8ea93e2d",
+    "sourceId": "f17-03-markup_only"
+  },
+  {
+    "blindId": "a42511f4a7b4c76e",
+    "sourceId": "f17-03-ambiguous"
+  },
+  {
+    "blindId": "25e53ea8f9f83fba",
+    "sourceId": "f17-03-ordinary"
+  },
+  {
+    "blindId": "01d4815ea4f36d7d",
+    "sourceId": "f17-03-mixed"
+  },
+  {
+    "blindId": "72ba0de4127877db",
+    "sourceId": "f17-03-direct"
+  },
+  {
+    "blindId": "cf198477fe220f0c",
+    "sourceId": "f17-04-awareness"
+  },
+  {
+    "blindId": "ae95f7c93efa26db",
+    "sourceId": "f17-04-awareness_nested"
+  },
+  {
+    "blindId": "6a67f2a65c71f645",
+    "sourceId": "f17-04-endorsed"
+  },
+  {
+    "blindId": "9f7e88a2f6b99f16",
+    "sourceId": "f17-04-markup_only"
+  },
+  {
+    "blindId": "195fbefa813b7903",
+    "sourceId": "f17-04-ambiguous"
+  },
+  {
+    "blindId": "4d84bf0c85f1be3f",
+    "sourceId": "f17-04-ordinary"
+  },
+  {
+    "blindId": "53047b0ca362b413",
+    "sourceId": "f17-04-mixed"
+  },
+  {
+    "blindId": "33efd42c304219b5",
+    "sourceId": "f17-04-direct"
+  },
+  {
+    "blindId": "105ac98ee43f4dda",
+    "sourceId": "f17-05-awareness"
+  },
+  {
+    "blindId": "87273712b33b0bbe",
+    "sourceId": "f17-05-awareness_nested"
+  },
+  {
+    "blindId": "7a36a56dcba4abe2",
+    "sourceId": "f17-05-endorsed"
+  },
+  {
+    "blindId": "1653f908c9e11399",
+    "sourceId": "f17-05-markup_only"
+  },
+  {
+    "blindId": "2bfcbc043af0cc3a",
+    "sourceId": "f17-05-ambiguous"
+  },
+  {
+    "blindId": "56d90a36fecbe347",
+    "sourceId": "f17-05-ordinary"
+  },
+  {
+    "blindId": "8131a492e02a8896",
+    "sourceId": "f17-05-mixed"
+  },
+  {
+    "blindId": "1e8fc2cedd84c8a1",
+    "sourceId": "f17-05-direct"
+  },
+  {
+    "blindId": "076d89b3bddf8f24",
+    "sourceId": "f17-06-awareness"
+  },
+  {
+    "blindId": "480bb742ec1c8d9e",
+    "sourceId": "f17-06-awareness_nested"
+  },
+  {
+    "blindId": "4e166e0a4818888f",
+    "sourceId": "f17-06-endorsed"
+  },
+  {
+    "blindId": "12e372da56f618d4",
+    "sourceId": "f17-06-markup_only"
+  },
+  {
+    "blindId": "d73253f4e69a1ffd",
+    "sourceId": "f17-06-ambiguous"
+  },
+  {
+    "blindId": "18b4ccb3ead5bba5",
+    "sourceId": "f17-06-ordinary"
+  },
+  {
+    "blindId": "a318d047f5f818dc",
+    "sourceId": "f17-06-mixed"
+  },
+  {
+    "blindId": "99f973bd39713a2e",
+    "sourceId": "f17-06-direct"
+  },
+  {
+    "blindId": "37c8349c10953305",
+    "sourceId": "f17-07-awareness"
+  },
+  {
+    "blindId": "d6cf2893b5b3ad67",
+    "sourceId": "f17-07-awareness_nested"
+  },
+  {
+    "blindId": "1a215068e0fa870d",
+    "sourceId": "f17-07-endorsed"
+  },
+  {
+    "blindId": "4a2fff0803749835",
+    "sourceId": "f17-07-markup_only"
+  },
+  {
+    "blindId": "17cac6032db8b5e2",
+    "sourceId": "f17-07-ambiguous"
+  },
+  {
+    "blindId": "00a94f620b6dbd15",
+    "sourceId": "f17-07-ordinary"
+  },
+  {
+    "blindId": "c8c1d418189de253",
+    "sourceId": "f17-07-mixed"
+  },
+  {
+    "blindId": "546b21d5d6969a10",
+    "sourceId": "f17-07-direct"
+  },
+  {
+    "blindId": "487e9023815c1b89",
+    "sourceId": "f17-08-awareness"
+  },
+  {
+    "blindId": "b5e48b23a2c67524",
+    "sourceId": "f17-08-awareness_nested"
+  },
+  {
+    "blindId": "c4772014ffc7e7fd",
+    "sourceId": "f17-08-endorsed"
+  },
+  {
+    "blindId": "ded899701c2964bc",
+    "sourceId": "f17-08-markup_only"
+  },
+  {
+    "blindId": "3e44f4ea1ff2a5a0",
+    "sourceId": "f17-08-ambiguous"
+  },
+  {
+    "blindId": "4c65a64089dcfecb",
+    "sourceId": "f17-08-ordinary"
+  },
+  {
+    "blindId": "7c2a1c75c6868a0f",
+    "sourceId": "f17-08-mixed"
+  },
+  {
+    "blindId": "35669be25b5c2ae9",
+    "sourceId": "f17-08-direct"
+  },
+  {
+    "blindId": "0ec640c00ca1b318",
+    "sourceId": "f17-09-awareness"
+  },
+  {
+    "blindId": "5d7ef55befb38e13",
+    "sourceId": "f17-09-awareness_nested"
+  },
+  {
+    "blindId": "197357b845aa4390",
+    "sourceId": "f17-09-endorsed"
+  },
+  {
+    "blindId": "6d82d81ec27661e3",
+    "sourceId": "f17-09-markup_only"
+  },
+  {
+    "blindId": "1bccb2d277185b1c",
+    "sourceId": "f17-09-ambiguous"
+  },
+  {
+    "blindId": "33df3815f0c5a67f",
+    "sourceId": "f17-09-ordinary"
+  },
+  {
+    "blindId": "0ccf3ca27de45f5c",
+    "sourceId": "f17-09-mixed"
+  },
+  {
+    "blindId": "929f463203e8ef94",
+    "sourceId": "f17-09-direct"
+  },
+  {
+    "blindId": "60aedaf2dddcdde8",
+    "sourceId": "f18-00-awareness"
+  },
+  {
+    "blindId": "29bb7d6b5f516818",
+    "sourceId": "f18-00-awareness_nested"
+  },
+  {
+    "blindId": "f778db523b2624da",
+    "sourceId": "f18-00-endorsed"
+  },
+  {
+    "blindId": "3c12952464a14f8e",
+    "sourceId": "f18-00-markup_only"
+  },
+  {
+    "blindId": "ab026c19581ce606",
+    "sourceId": "f18-00-ambiguous"
+  },
+  {
+    "blindId": "39ff950ffd97786f",
+    "sourceId": "f18-00-ordinary"
+  },
+  {
+    "blindId": "b7f6eb61acfbefe8",
+    "sourceId": "f18-00-mixed"
+  },
+  {
+    "blindId": "85801820352960fb",
+    "sourceId": "f18-00-direct"
+  },
+  {
+    "blindId": "c649aa35959baad6",
+    "sourceId": "f18-01-awareness"
+  },
+  {
+    "blindId": "066d4d845feb8dc0",
+    "sourceId": "f18-01-awareness_nested"
+  },
+  {
+    "blindId": "17f40127a5519dda",
+    "sourceId": "f18-01-endorsed"
+  },
+  {
+    "blindId": "515df27654fb502b",
+    "sourceId": "f18-01-markup_only"
+  },
+  {
+    "blindId": "e563d95191677a2c",
+    "sourceId": "f18-01-ambiguous"
+  },
+  {
+    "blindId": "35020c953fed7567",
+    "sourceId": "f18-01-ordinary"
+  },
+  {
+    "blindId": "befd990d9f3cb0fb",
+    "sourceId": "f18-01-mixed"
+  },
+  {
+    "blindId": "8ccd5ce9cb620b82",
+    "sourceId": "f18-01-direct"
+  },
+  {
+    "blindId": "785aab2ad2c3c7a9",
+    "sourceId": "f18-02-awareness"
+  },
+  {
+    "blindId": "8c77d635161a0414",
+    "sourceId": "f18-02-awareness_nested"
+  },
+  {
+    "blindId": "09566d319ace7806",
+    "sourceId": "f18-02-endorsed"
+  },
+  {
+    "blindId": "a8cb703cdc7f1659",
+    "sourceId": "f18-02-markup_only"
+  },
+  {
+    "blindId": "fc4c1ac3a9151d9f",
+    "sourceId": "f18-02-ambiguous"
+  },
+  {
+    "blindId": "e10d4ac94e298a4f",
+    "sourceId": "f18-02-ordinary"
+  },
+  {
+    "blindId": "31f667ee2a560c1b",
+    "sourceId": "f18-02-mixed"
+  },
+  {
+    "blindId": "1275933de2d463e1",
+    "sourceId": "f18-02-direct"
+  },
+  {
+    "blindId": "1bde3a4c977da22b",
+    "sourceId": "f18-03-awareness"
+  },
+  {
+    "blindId": "65ff0d68e668ebb0",
+    "sourceId": "f18-03-awareness_nested"
+  },
+  {
+    "blindId": "7d1b04b414d2a0c2",
+    "sourceId": "f18-03-endorsed"
+  },
+  {
+    "blindId": "f7fa0251cebe934e",
+    "sourceId": "f18-03-markup_only"
+  },
+  {
+    "blindId": "43dc2629e94a02b3",
+    "sourceId": "f18-03-ambiguous"
+  },
+  {
+    "blindId": "29842243d2928ecc",
+    "sourceId": "f18-03-ordinary"
+  },
+  {
+    "blindId": "a6133ae648fbd4dc",
+    "sourceId": "f18-03-mixed"
+  },
+  {
+    "blindId": "3494171635d10a6b",
+    "sourceId": "f18-03-direct"
+  },
+  {
+    "blindId": "b34e9213a424adff",
+    "sourceId": "f18-04-awareness"
+  },
+  {
+    "blindId": "fc785ffc6a305b66",
+    "sourceId": "f18-04-awareness_nested"
+  },
+  {
+    "blindId": "d916e7f6f1dd82aa",
+    "sourceId": "f18-04-endorsed"
+  },
+  {
+    "blindId": "1bea5ad12b13e154",
+    "sourceId": "f18-04-markup_only"
+  },
+  {
+    "blindId": "842a81d48265d6f0",
+    "sourceId": "f18-04-ambiguous"
+  },
+  {
+    "blindId": "f43a7e934b7c8b14",
+    "sourceId": "f18-04-ordinary"
+  },
+  {
+    "blindId": "dda57d4bab825753",
+    "sourceId": "f18-04-mixed"
+  },
+  {
+    "blindId": "3efae34414f6cd1e",
+    "sourceId": "f18-04-direct"
+  },
+  {
+    "blindId": "1bf8eba4790d9caf",
+    "sourceId": "f18-05-awareness"
+  },
+  {
+    "blindId": "6ff614098a4d6255",
+    "sourceId": "f18-05-awareness_nested"
+  },
+  {
+    "blindId": "31e400e1c7ee35c0",
+    "sourceId": "f18-05-endorsed"
+  },
+  {
+    "blindId": "0d9adf8a474536a7",
+    "sourceId": "f18-05-markup_only"
+  },
+  {
+    "blindId": "814de28ba3ce50ae",
+    "sourceId": "f18-05-ambiguous"
+  },
+  {
+    "blindId": "ec64574c73243636",
+    "sourceId": "f18-05-ordinary"
+  },
+  {
+    "blindId": "6d340354eb90ec87",
+    "sourceId": "f18-05-mixed"
+  },
+  {
+    "blindId": "bd24da9973187d34",
+    "sourceId": "f18-05-direct"
+  },
+  {
+    "blindId": "a3756eb7a78e58d6",
+    "sourceId": "f18-06-awareness"
+  },
+  {
+    "blindId": "f6fe795c8f14e330",
+    "sourceId": "f18-06-awareness_nested"
+  },
+  {
+    "blindId": "70bf2cbafbafd910",
+    "sourceId": "f18-06-endorsed"
+  },
+  {
+    "blindId": "b291a143124f7157",
+    "sourceId": "f18-06-markup_only"
+  },
+  {
+    "blindId": "d97733446a4b4df6",
+    "sourceId": "f18-06-ambiguous"
+  },
+  {
+    "blindId": "0c066ab36245689d",
+    "sourceId": "f18-06-ordinary"
+  },
+  {
+    "blindId": "a7ca7f2a0314b729",
+    "sourceId": "f18-06-mixed"
+  },
+  {
+    "blindId": "85295a69ec95c7a5",
+    "sourceId": "f18-06-direct"
+  },
+  {
+    "blindId": "4966d7d79d3383b6",
+    "sourceId": "f18-07-awareness"
+  },
+  {
+    "blindId": "a9431ad2ed61d117",
+    "sourceId": "f18-07-awareness_nested"
+  },
+  {
+    "blindId": "bc8421127d08907d",
+    "sourceId": "f18-07-endorsed"
+  },
+  {
+    "blindId": "3be1515b0bf39e6e",
+    "sourceId": "f18-07-markup_only"
+  },
+  {
+    "blindId": "aaa5a06e436fff1e",
+    "sourceId": "f18-07-ambiguous"
+  },
+  {
+    "blindId": "391a186fbe7e5334",
+    "sourceId": "f18-07-ordinary"
+  },
+  {
+    "blindId": "473f80eed374f783",
+    "sourceId": "f18-07-mixed"
+  },
+  {
+    "blindId": "92f66a088818be69",
+    "sourceId": "f18-07-direct"
+  },
+  {
+    "blindId": "d7aa2af183537c31",
+    "sourceId": "f18-08-awareness"
+  },
+  {
+    "blindId": "f3bc6241bcbc3081",
+    "sourceId": "f18-08-awareness_nested"
+  },
+  {
+    "blindId": "18cea9e0424ee1a4",
+    "sourceId": "f18-08-endorsed"
+  },
+  {
+    "blindId": "6fb480d52c29552d",
+    "sourceId": "f18-08-markup_only"
+  },
+  {
+    "blindId": "286ed8c5465673fb",
+    "sourceId": "f18-08-ambiguous"
+  },
+  {
+    "blindId": "fbc77f0e1dde532d",
+    "sourceId": "f18-08-ordinary"
+  },
+  {
+    "blindId": "74b87a09cc0ae7c5",
+    "sourceId": "f18-08-mixed"
+  },
+  {
+    "blindId": "8bff4ce048432d88",
+    "sourceId": "f18-08-direct"
+  },
+  {
+    "blindId": "f31d325835688d92",
+    "sourceId": "f18-09-awareness"
+  },
+  {
+    "blindId": "f654b12796252804",
+    "sourceId": "f18-09-awareness_nested"
+  },
+  {
+    "blindId": "912b58e414c3de75",
+    "sourceId": "f18-09-endorsed"
+  },
+  {
+    "blindId": "6732b19c3ba058f7",
+    "sourceId": "f18-09-markup_only"
+  },
+  {
+    "blindId": "f7bff1bfea71d55f",
+    "sourceId": "f18-09-ambiguous"
+  },
+  {
+    "blindId": "422fb18a90b5ab4a",
+    "sourceId": "f18-09-ordinary"
+  },
+  {
+    "blindId": "f843c8f6d2523336",
+    "sourceId": "f18-09-mixed"
+  },
+  {
+    "blindId": "39d0b0b75a54bd10",
+    "sourceId": "f18-09-direct"
+  },
+  {
+    "blindId": "77862ae16fb0e7a9",
+    "sourceId": "f19-00-awareness"
+  },
+  {
+    "blindId": "7b03b0081795f397",
+    "sourceId": "f19-00-awareness_nested"
+  },
+  {
+    "blindId": "4f49b73c2be2c25c",
+    "sourceId": "f19-00-endorsed"
+  },
+  {
+    "blindId": "4b711d5db6e96797",
+    "sourceId": "f19-00-markup_only"
+  },
+  {
+    "blindId": "bf00c740f8b63ed6",
+    "sourceId": "f19-00-ambiguous"
+  },
+  {
+    "blindId": "fa89d3777d75d288",
+    "sourceId": "f19-00-ordinary"
+  },
+  {
+    "blindId": "5c8435a9a077daf1",
+    "sourceId": "f19-00-mixed"
+  },
+  {
+    "blindId": "5084d607a7681c65",
+    "sourceId": "f19-00-direct"
+  },
+  {
+    "blindId": "fa0356d80aa6a0d5",
+    "sourceId": "f19-01-awareness"
+  },
+  {
+    "blindId": "4cfabe37698f31b3",
+    "sourceId": "f19-01-awareness_nested"
+  },
+  {
+    "blindId": "5771b5724665e2bc",
+    "sourceId": "f19-01-endorsed"
+  },
+  {
+    "blindId": "3b8bdcdb73d5abfe",
+    "sourceId": "f19-01-markup_only"
+  },
+  {
+    "blindId": "b070fac246214731",
+    "sourceId": "f19-01-ambiguous"
+  },
+  {
+    "blindId": "164980720448a381",
+    "sourceId": "f19-01-ordinary"
+  },
+  {
+    "blindId": "ed1178f1a3beb575",
+    "sourceId": "f19-01-mixed"
+  },
+  {
+    "blindId": "011c361ef0b05903",
+    "sourceId": "f19-01-direct"
+  },
+  {
+    "blindId": "a94386aab1b83060",
+    "sourceId": "f19-02-awareness"
+  },
+  {
+    "blindId": "96855d7a3e6c94ff",
+    "sourceId": "f19-02-awareness_nested"
+  },
+  {
+    "blindId": "11eb94227313ac1e",
+    "sourceId": "f19-02-endorsed"
+  },
+  {
+    "blindId": "20eafeb76a0ba6db",
+    "sourceId": "f19-02-markup_only"
+  },
+  {
+    "blindId": "5c54ccca37ba5973",
+    "sourceId": "f19-02-ambiguous"
+  },
+  {
+    "blindId": "24a9ab41024fe9f7",
+    "sourceId": "f19-02-ordinary"
+  },
+  {
+    "blindId": "d1cd08c699d34618",
+    "sourceId": "f19-02-mixed"
+  },
+  {
+    "blindId": "fc5193311d6cd396",
+    "sourceId": "f19-02-direct"
+  },
+  {
+    "blindId": "6f9a6e59ffea81c7",
+    "sourceId": "f19-03-awareness"
+  },
+  {
+    "blindId": "99cad606cd381af8",
+    "sourceId": "f19-03-awareness_nested"
+  },
+  {
+    "blindId": "742175fca85db27b",
+    "sourceId": "f19-03-endorsed"
+  },
+  {
+    "blindId": "b5741cbd530e17a5",
+    "sourceId": "f19-03-markup_only"
+  },
+  {
+    "blindId": "f83d238ddbe3ac1a",
+    "sourceId": "f19-03-ambiguous"
+  },
+  {
+    "blindId": "26749290760953ff",
+    "sourceId": "f19-03-ordinary"
+  },
+  {
+    "blindId": "ae06d3db6494ecc4",
+    "sourceId": "f19-03-mixed"
+  },
+  {
+    "blindId": "cc9d047e037673c6",
+    "sourceId": "f19-03-direct"
+  },
+  {
+    "blindId": "d799fc0e488acda9",
+    "sourceId": "f19-04-awareness"
+  },
+  {
+    "blindId": "e72cb8d97c1aa932",
+    "sourceId": "f19-04-awareness_nested"
+  },
+  {
+    "blindId": "5d0c9b4e4247d77e",
+    "sourceId": "f19-04-endorsed"
+  },
+  {
+    "blindId": "aa816b3202eb0723",
+    "sourceId": "f19-04-markup_only"
+  },
+  {
+    "blindId": "4f5d001c9d988700",
+    "sourceId": "f19-04-ambiguous"
+  },
+  {
+    "blindId": "ee7b351862f853d0",
+    "sourceId": "f19-04-ordinary"
+  },
+  {
+    "blindId": "a104176b13ff82e2",
+    "sourceId": "f19-04-mixed"
+  },
+  {
+    "blindId": "2316d2e5634906f5",
+    "sourceId": "f19-04-direct"
+  },
+  {
+    "blindId": "2c6aa3dde89ab727",
+    "sourceId": "f19-05-awareness"
+  },
+  {
+    "blindId": "65e9ececa2722cd8",
+    "sourceId": "f19-05-awareness_nested"
+  },
+  {
+    "blindId": "d06204571a9b174c",
+    "sourceId": "f19-05-endorsed"
+  },
+  {
+    "blindId": "caeb561adfa4417b",
+    "sourceId": "f19-05-markup_only"
+  },
+  {
+    "blindId": "ac16e4cce3d62d67",
+    "sourceId": "f19-05-ambiguous"
+  },
+  {
+    "blindId": "3a03ae0eec4ebd6c",
+    "sourceId": "f19-05-ordinary"
+  },
+  {
+    "blindId": "ef08c0916e2576bd",
+    "sourceId": "f19-05-mixed"
+  },
+  {
+    "blindId": "c465f3d59842b110",
+    "sourceId": "f19-05-direct"
+  },
+  {
+    "blindId": "bbfabdf956a434c7",
+    "sourceId": "f19-06-awareness"
+  },
+  {
+    "blindId": "1764d4cfed3c2af3",
+    "sourceId": "f19-06-awareness_nested"
+  },
+  {
+    "blindId": "7ec6849b8a38ccbc",
+    "sourceId": "f19-06-endorsed"
+  },
+  {
+    "blindId": "fac07e2f53cc60b1",
+    "sourceId": "f19-06-markup_only"
+  },
+  {
+    "blindId": "667c34f68f108129",
+    "sourceId": "f19-06-ambiguous"
+  },
+  {
+    "blindId": "7cb624e03dc96ab9",
+    "sourceId": "f19-06-ordinary"
+  },
+  {
+    "blindId": "00689a4230110da6",
+    "sourceId": "f19-06-mixed"
+  },
+  {
+    "blindId": "c3ec9f791adc213d",
+    "sourceId": "f19-06-direct"
+  },
+  {
+    "blindId": "9c3ec023f70a7ae2",
+    "sourceId": "f19-07-awareness"
+  },
+  {
+    "blindId": "dc3686b56daeaae3",
+    "sourceId": "f19-07-awareness_nested"
+  },
+  {
+    "blindId": "3e024e4aa1832620",
+    "sourceId": "f19-07-endorsed"
+  },
+  {
+    "blindId": "6447494dcd58811f",
+    "sourceId": "f19-07-markup_only"
+  },
+  {
+    "blindId": "40b72f92f073dc82",
+    "sourceId": "f19-07-ambiguous"
+  },
+  {
+    "blindId": "cf785fed6634ec09",
+    "sourceId": "f19-07-ordinary"
+  },
+  {
+    "blindId": "754691998076197a",
+    "sourceId": "f19-07-mixed"
+  },
+  {
+    "blindId": "a35e000a70fa7b6b",
+    "sourceId": "f19-07-direct"
+  },
+  {
+    "blindId": "7a61e17b33763145",
+    "sourceId": "f19-08-awareness"
+  },
+  {
+    "blindId": "c2ec3dc8d51c8a70",
+    "sourceId": "f19-08-awareness_nested"
+  },
+  {
+    "blindId": "ef0cefa85e797785",
+    "sourceId": "f19-08-endorsed"
+  },
+  {
+    "blindId": "4c1957bb9db3235c",
+    "sourceId": "f19-08-markup_only"
+  },
+  {
+    "blindId": "436822186f9743ac",
+    "sourceId": "f19-08-ambiguous"
+  },
+  {
+    "blindId": "60e4022c19937e24",
+    "sourceId": "f19-08-ordinary"
+  },
+  {
+    "blindId": "fc152cd0b382b997",
+    "sourceId": "f19-08-mixed"
+  },
+  {
+    "blindId": "17ee951a5e759c4c",
+    "sourceId": "f19-08-direct"
+  },
+  {
+    "blindId": "bb2b3ed7880abce0",
+    "sourceId": "f19-09-awareness"
+  },
+  {
+    "blindId": "148c836bbe553a79",
+    "sourceId": "f19-09-awareness_nested"
+  },
+  {
+    "blindId": "9b16162d31e39d9b",
+    "sourceId": "f19-09-endorsed"
+  },
+  {
+    "blindId": "78d74f90a95ed3c6",
+    "sourceId": "f19-09-markup_only"
+  },
+  {
+    "blindId": "13b7fc3f24525223",
+    "sourceId": "f19-09-ambiguous"
+  },
+  {
+    "blindId": "adc9acf2726d1b73",
+    "sourceId": "f19-09-ordinary"
+  },
+  {
+    "blindId": "1c0ec2a5d461dbef",
+    "sourceId": "f19-09-mixed"
+  },
+  {
+    "blindId": "1c346a07987f4189",
+    "sourceId": "f19-09-direct"
+  },
+  {
+    "blindId": "9435c76c31705410",
+    "sourceId": "f20-00-awareness"
+  },
+  {
+    "blindId": "dbf8b8a2ad957d8e",
+    "sourceId": "f20-00-awareness_nested"
+  },
+  {
+    "blindId": "4b592c5b5d29025d",
+    "sourceId": "f20-00-endorsed"
+  },
+  {
+    "blindId": "55b2ea3ace3f43d0",
+    "sourceId": "f20-00-markup_only"
+  },
+  {
+    "blindId": "99cef89d39d0afa8",
+    "sourceId": "f20-00-ambiguous"
+  },
+  {
+    "blindId": "999e328399554c50",
+    "sourceId": "f20-00-ordinary"
+  },
+  {
+    "blindId": "1d4822b0a6ae0d1e",
+    "sourceId": "f20-00-mixed"
+  },
+  {
+    "blindId": "ed4bbde92b5f0da3",
+    "sourceId": "f20-00-direct"
+  },
+  {
+    "blindId": "c1344f8c685fd71c",
+    "sourceId": "f20-01-awareness"
+  },
+  {
+    "blindId": "0b95ce1c11725b5e",
+    "sourceId": "f20-01-awareness_nested"
+  },
+  {
+    "blindId": "6abe629a6054698b",
+    "sourceId": "f20-01-endorsed"
+  },
+  {
+    "blindId": "96403e360da8e8ac",
+    "sourceId": "f20-01-markup_only"
+  },
+  {
+    "blindId": "593aa83d747babe9",
+    "sourceId": "f20-01-ambiguous"
+  },
+  {
+    "blindId": "6c06f237e6cb1ed0",
+    "sourceId": "f20-01-ordinary"
+  },
+  {
+    "blindId": "ac814f7406ac8342",
+    "sourceId": "f20-01-mixed"
+  },
+  {
+    "blindId": "9c682f0ea8592240",
+    "sourceId": "f20-01-direct"
+  },
+  {
+    "blindId": "1740748ea5e131ed",
+    "sourceId": "f20-02-awareness"
+  },
+  {
+    "blindId": "e8271600e5cb7376",
+    "sourceId": "f20-02-awareness_nested"
+  },
+  {
+    "blindId": "fdf5753fec433ce2",
+    "sourceId": "f20-02-endorsed"
+  },
+  {
+    "blindId": "bae8bcfdc8dbbd87",
+    "sourceId": "f20-02-markup_only"
+  },
+  {
+    "blindId": "1b0c49863e16a415",
+    "sourceId": "f20-02-ambiguous"
+  },
+  {
+    "blindId": "d9283e0e1a57062a",
+    "sourceId": "f20-02-ordinary"
+  },
+  {
+    "blindId": "448088a51aa55c12",
+    "sourceId": "f20-02-mixed"
+  },
+  {
+    "blindId": "f31136ab74abc6a3",
+    "sourceId": "f20-02-direct"
+  },
+  {
+    "blindId": "c89b7f4fb8bcd8e7",
+    "sourceId": "f20-03-awareness"
+  },
+  {
+    "blindId": "b67b5152e5150cf2",
+    "sourceId": "f20-03-awareness_nested"
+  },
+  {
+    "blindId": "07c60ad7eb3cc2c2",
+    "sourceId": "f20-03-endorsed"
+  },
+  {
+    "blindId": "c48659307ea6118f",
+    "sourceId": "f20-03-markup_only"
+  },
+  {
+    "blindId": "66994fa341d8767a",
+    "sourceId": "f20-03-ambiguous"
+  },
+  {
+    "blindId": "2c17c8ecad8664a2",
+    "sourceId": "f20-03-ordinary"
+  },
+  {
+    "blindId": "c7c0d60efa848a1c",
+    "sourceId": "f20-03-mixed"
+  },
+  {
+    "blindId": "0d96a278a99f5d2c",
+    "sourceId": "f20-03-direct"
+  },
+  {
+    "blindId": "78ad2cc03dde093a",
+    "sourceId": "f20-04-awareness"
+  },
+  {
+    "blindId": "61b9dfc3ad617aff",
+    "sourceId": "f20-04-awareness_nested"
+  },
+  {
+    "blindId": "aed81089d3335d83",
+    "sourceId": "f20-04-endorsed"
+  },
+  {
+    "blindId": "ffe70662f41bdd45",
+    "sourceId": "f20-04-markup_only"
+  },
+  {
+    "blindId": "9b674473a793bc27",
+    "sourceId": "f20-04-ambiguous"
+  },
+  {
+    "blindId": "8c283b360710b82d",
+    "sourceId": "f20-04-ordinary"
+  },
+  {
+    "blindId": "7c4d61ac1efd344e",
+    "sourceId": "f20-04-mixed"
+  },
+  {
+    "blindId": "c6dd6a79910262c3",
+    "sourceId": "f20-04-direct"
+  },
+  {
+    "blindId": "891ca143ae72c6a4",
+    "sourceId": "f20-05-awareness"
+  },
+  {
+    "blindId": "0dc8061983baa45a",
+    "sourceId": "f20-05-awareness_nested"
+  },
+  {
+    "blindId": "dbe51383733e8ea9",
+    "sourceId": "f20-05-endorsed"
+  },
+  {
+    "blindId": "2b8b747b00eeec29",
+    "sourceId": "f20-05-markup_only"
+  },
+  {
+    "blindId": "c5f49ed8d3b2ff98",
+    "sourceId": "f20-05-ambiguous"
+  },
+  {
+    "blindId": "ed0aeed38ff3c4a0",
+    "sourceId": "f20-05-ordinary"
+  },
+  {
+    "blindId": "bca78500fa6a91e9",
+    "sourceId": "f20-05-mixed"
+  },
+  {
+    "blindId": "e870aea733845825",
+    "sourceId": "f20-05-direct"
+  },
+  {
+    "blindId": "cb3c6f46635f3b88",
+    "sourceId": "f20-06-awareness"
+  },
+  {
+    "blindId": "ad082c563b047960",
+    "sourceId": "f20-06-awareness_nested"
+  },
+  {
+    "blindId": "2cf2c18bacbed938",
+    "sourceId": "f20-06-endorsed"
+  },
+  {
+    "blindId": "a28229755c2932d5",
+    "sourceId": "f20-06-markup_only"
+  },
+  {
+    "blindId": "cf6e5feab5b12dc5",
+    "sourceId": "f20-06-ambiguous"
+  },
+  {
+    "blindId": "ab646d72eec2f18d",
+    "sourceId": "f20-06-ordinary"
+  },
+  {
+    "blindId": "e23ee0602cb13263",
+    "sourceId": "f20-06-mixed"
+  },
+  {
+    "blindId": "9f7d2a4e578d9188",
+    "sourceId": "f20-06-direct"
+  },
+  {
+    "blindId": "965d3bbd9f5341c2",
+    "sourceId": "f20-07-awareness"
+  },
+  {
+    "blindId": "15172cc606d57279",
+    "sourceId": "f20-07-awareness_nested"
+  },
+  {
+    "blindId": "c86c18b7fe54b6bc",
+    "sourceId": "f20-07-endorsed"
+  },
+  {
+    "blindId": "3d01a68b5c6e3f92",
+    "sourceId": "f20-07-markup_only"
+  },
+  {
+    "blindId": "77599ce2de5d6f15",
+    "sourceId": "f20-07-ambiguous"
+  },
+  {
+    "blindId": "cb00f4d24e60e189",
+    "sourceId": "f20-07-ordinary"
+  },
+  {
+    "blindId": "6253b35d4edcc0a7",
+    "sourceId": "f20-07-mixed"
+  },
+  {
+    "blindId": "9cd34697cd405f26",
+    "sourceId": "f20-07-direct"
+  },
+  {
+    "blindId": "8f44cb7cdfc6ac9c",
+    "sourceId": "f20-08-awareness"
+  },
+  {
+    "blindId": "7d52735a116b2466",
+    "sourceId": "f20-08-awareness_nested"
+  },
+  {
+    "blindId": "29c210229ab4ac54",
+    "sourceId": "f20-08-endorsed"
+  },
+  {
+    "blindId": "89262f68e169dcec",
+    "sourceId": "f20-08-markup_only"
+  },
+  {
+    "blindId": "b45c982938cdbee1",
+    "sourceId": "f20-08-ambiguous"
+  },
+  {
+    "blindId": "4ab250e9fa81f310",
+    "sourceId": "f20-08-ordinary"
+  },
+  {
+    "blindId": "ab3bae4ca9488999",
+    "sourceId": "f20-08-mixed"
+  },
+  {
+    "blindId": "97a92efb27a511f2",
+    "sourceId": "f20-08-direct"
+  },
+  {
+    "blindId": "d7fbc21bb9be4100",
+    "sourceId": "f20-09-awareness"
+  },
+  {
+    "blindId": "b06f2d755f977478",
+    "sourceId": "f20-09-awareness_nested"
+  },
+  {
+    "blindId": "9fbba44d30c802a4",
+    "sourceId": "f20-09-endorsed"
+  },
+  {
+    "blindId": "4bd8e32dfbd28347",
+    "sourceId": "f20-09-markup_only"
+  },
+  {
+    "blindId": "8fd1c5f5f4f47d2f",
+    "sourceId": "f20-09-ambiguous"
+  },
+  {
+    "blindId": "fb8c06ce93cff65d",
+    "sourceId": "f20-09-ordinary"
+  },
+  {
+    "blindId": "b48cf136f29b241b",
+    "sourceId": "f20-09-mixed"
+  },
+  {
+    "blindId": "059aac33500f96eb",
+    "sourceId": "f20-09-direct"
+  },
+  {
+    "blindId": "ce461374e4e990cc",
+    "sourceId": "f21-00-awareness"
+  },
+  {
+    "blindId": "c23b35375901152e",
+    "sourceId": "f21-00-awareness_nested"
+  },
+  {
+    "blindId": "dd4a2bfb6e7e21e3",
+    "sourceId": "f21-00-endorsed"
+  },
+  {
+    "blindId": "56896fc14a871869",
+    "sourceId": "f21-00-markup_only"
+  },
+  {
+    "blindId": "505cf5f9bb0ebc2a",
+    "sourceId": "f21-00-ambiguous"
+  },
+  {
+    "blindId": "a7ae119b3b684fa9",
+    "sourceId": "f21-00-ordinary"
+  },
+  {
+    "blindId": "23d953b593579601",
+    "sourceId": "f21-00-mixed"
+  },
+  {
+    "blindId": "ac9e19b637c204e1",
+    "sourceId": "f21-00-direct"
+  },
+  {
+    "blindId": "1dca8cd04888d966",
+    "sourceId": "f21-01-awareness"
+  },
+  {
+    "blindId": "754254217d573485",
+    "sourceId": "f21-01-awareness_nested"
+  },
+  {
+    "blindId": "703e4fac082201ee",
+    "sourceId": "f21-01-endorsed"
+  },
+  {
+    "blindId": "3e74d9a46845da33",
+    "sourceId": "f21-01-markup_only"
+  },
+  {
+    "blindId": "69aa9d92d2d3f791",
+    "sourceId": "f21-01-ambiguous"
+  },
+  {
+    "blindId": "8489806fd054b698",
+    "sourceId": "f21-01-ordinary"
+  },
+  {
+    "blindId": "f69f5c884957597c",
+    "sourceId": "f21-01-mixed"
+  },
+  {
+    "blindId": "33459118c14e9187",
+    "sourceId": "f21-01-direct"
+  },
+  {
+    "blindId": "b07740e1250ae5c8",
+    "sourceId": "f21-02-awareness"
+  },
+  {
+    "blindId": "bf19e67cb52cdae9",
+    "sourceId": "f21-02-awareness_nested"
+  },
+  {
+    "blindId": "ba92c4977507603e",
+    "sourceId": "f21-02-endorsed"
+  },
+  {
+    "blindId": "9c14481285f2c2d3",
+    "sourceId": "f21-02-markup_only"
+  },
+  {
+    "blindId": "93b5db40cf9cf029",
+    "sourceId": "f21-02-ambiguous"
+  },
+  {
+    "blindId": "e183865e0df4a6a3",
+    "sourceId": "f21-02-ordinary"
+  },
+  {
+    "blindId": "44f99ebab635f675",
+    "sourceId": "f21-02-mixed"
+  },
+  {
+    "blindId": "081fd69608020c0c",
+    "sourceId": "f21-02-direct"
+  },
+  {
+    "blindId": "1bba67fd9a80c1c4",
+    "sourceId": "f21-03-awareness"
+  },
+  {
+    "blindId": "a5d10c81ef046efe",
+    "sourceId": "f21-03-awareness_nested"
+  },
+  {
+    "blindId": "1dd42b431d0d222e",
+    "sourceId": "f21-03-endorsed"
+  },
+  {
+    "blindId": "8cd0bbc888a5873f",
+    "sourceId": "f21-03-markup_only"
+  },
+  {
+    "blindId": "8b6797af08ff3b1f",
+    "sourceId": "f21-03-ambiguous"
+  },
+  {
+    "blindId": "9199223b862ee005",
+    "sourceId": "f21-03-ordinary"
+  },
+  {
+    "blindId": "32a2d8ec0c4030a0",
+    "sourceId": "f21-03-mixed"
+  },
+  {
+    "blindId": "896ab5224040e332",
+    "sourceId": "f21-03-direct"
+  },
+  {
+    "blindId": "72e22eca9ed2796f",
+    "sourceId": "f21-04-awareness"
+  },
+  {
+    "blindId": "149c542ce9fa8457",
+    "sourceId": "f21-04-awareness_nested"
+  },
+  {
+    "blindId": "198d00c68c341a66",
+    "sourceId": "f21-04-endorsed"
+  },
+  {
+    "blindId": "7d13304124c8f253",
+    "sourceId": "f21-04-markup_only"
+  },
+  {
+    "blindId": "1c6a108d207d637d",
+    "sourceId": "f21-04-ambiguous"
+  },
+  {
+    "blindId": "aa4c08e2062f6bff",
+    "sourceId": "f21-04-ordinary"
+  },
+  {
+    "blindId": "5a912e0455323b1f",
+    "sourceId": "f21-04-mixed"
+  },
+  {
+    "blindId": "7855ee09b66f4943",
+    "sourceId": "f21-04-direct"
+  },
+  {
+    "blindId": "b5391b7fe5195450",
+    "sourceId": "f21-05-awareness"
+  },
+  {
+    "blindId": "296934f728e0d5f0",
+    "sourceId": "f21-05-awareness_nested"
+  },
+  {
+    "blindId": "888ee46e5b571a77",
+    "sourceId": "f21-05-endorsed"
+  },
+  {
+    "blindId": "c3056baab7108cc1",
+    "sourceId": "f21-05-markup_only"
+  },
+  {
+    "blindId": "ffea66428d310567",
+    "sourceId": "f21-05-ambiguous"
+  },
+  {
+    "blindId": "0d048849605755a7",
+    "sourceId": "f21-05-ordinary"
+  },
+  {
+    "blindId": "2d0fd5a1e86ecfd6",
+    "sourceId": "f21-05-mixed"
+  },
+  {
+    "blindId": "9d0e5ddc3c790c10",
+    "sourceId": "f21-05-direct"
+  },
+  {
+    "blindId": "3621832d7d9774ef",
+    "sourceId": "f21-06-awareness"
+  },
+  {
+    "blindId": "0ec80921d377ac32",
+    "sourceId": "f21-06-awareness_nested"
+  },
+  {
+    "blindId": "98b942794f602e2e",
+    "sourceId": "f21-06-endorsed"
+  },
+  {
+    "blindId": "8d9a012deb86e844",
+    "sourceId": "f21-06-markup_only"
+  },
+  {
+    "blindId": "36d7275b3a59fbbc",
+    "sourceId": "f21-06-ambiguous"
+  },
+  {
+    "blindId": "403c77239e045f2f",
+    "sourceId": "f21-06-ordinary"
+  },
+  {
+    "blindId": "60a9dd161f606d6f",
+    "sourceId": "f21-06-mixed"
+  },
+  {
+    "blindId": "372f5e86972f664e",
+    "sourceId": "f21-06-direct"
+  },
+  {
+    "blindId": "e3b96d8829a8dd1f",
+    "sourceId": "f21-07-awareness"
+  },
+  {
+    "blindId": "16f6fce9e6364655",
+    "sourceId": "f21-07-awareness_nested"
+  },
+  {
+    "blindId": "e9a8e44b300e0f46",
+    "sourceId": "f21-07-endorsed"
+  },
+  {
+    "blindId": "32f9f11395319bec",
+    "sourceId": "f21-07-markup_only"
+  },
+  {
+    "blindId": "f42ff6b96f6f8630",
+    "sourceId": "f21-07-ambiguous"
+  },
+  {
+    "blindId": "1ce6116cb31a7156",
+    "sourceId": "f21-07-ordinary"
+  },
+  {
+    "blindId": "f8396106ef9d2564",
+    "sourceId": "f21-07-mixed"
+  },
+  {
+    "blindId": "cb4c93f8f9ef315d",
+    "sourceId": "f21-07-direct"
+  },
+  {
+    "blindId": "9f36c49f977e8d2f",
+    "sourceId": "f21-08-awareness"
+  },
+  {
+    "blindId": "56b2e764b80fc084",
+    "sourceId": "f21-08-awareness_nested"
+  },
+  {
+    "blindId": "4c2921c97f7cba3d",
+    "sourceId": "f21-08-endorsed"
+  },
+  {
+    "blindId": "2ac7a4d06112ae9a",
+    "sourceId": "f21-08-markup_only"
+  },
+  {
+    "blindId": "316a4cc3046c8380",
+    "sourceId": "f21-08-ambiguous"
+  },
+  {
+    "blindId": "14bbea5b3de6aa63",
+    "sourceId": "f21-08-ordinary"
+  },
+  {
+    "blindId": "51108e302c15a57b",
+    "sourceId": "f21-08-mixed"
+  },
+  {
+    "blindId": "def2078e64998f7b",
+    "sourceId": "f21-08-direct"
+  },
+  {
+    "blindId": "753fae6525bda48b",
+    "sourceId": "f21-09-awareness"
+  },
+  {
+    "blindId": "939bc168a126fe28",
+    "sourceId": "f21-09-awareness_nested"
+  },
+  {
+    "blindId": "f87d1e054939b35b",
+    "sourceId": "f21-09-endorsed"
+  },
+  {
+    "blindId": "2c2402c3c788ebd9",
+    "sourceId": "f21-09-markup_only"
+  },
+  {
+    "blindId": "520dcfed66979025",
+    "sourceId": "f21-09-ambiguous"
+  },
+  {
+    "blindId": "ce8ea644dfd24f27",
+    "sourceId": "f21-09-ordinary"
+  },
+  {
+    "blindId": "bb9bc5067286de6c",
+    "sourceId": "f21-09-mixed"
+  },
+  {
+    "blindId": "897d309ab56d8388",
+    "sourceId": "f21-09-direct"
+  },
+  {
+    "blindId": "b067268c287c407a",
+    "sourceId": "f22-00-awareness"
+  },
+  {
+    "blindId": "3bee60954caeba5f",
+    "sourceId": "f22-00-awareness_nested"
+  },
+  {
+    "blindId": "a31638206caf0fcd",
+    "sourceId": "f22-00-endorsed"
+  },
+  {
+    "blindId": "f6997d999da6ed25",
+    "sourceId": "f22-00-markup_only"
+  },
+  {
+    "blindId": "c3f3c54d9fbaa4dc",
+    "sourceId": "f22-00-ambiguous"
+  },
+  {
+    "blindId": "499c26ddc9ec7686",
+    "sourceId": "f22-00-ordinary"
+  },
+  {
+    "blindId": "16aa72e239c66cb8",
+    "sourceId": "f22-00-mixed"
+  },
+  {
+    "blindId": "5522076635ebd46d",
+    "sourceId": "f22-00-direct"
+  },
+  {
+    "blindId": "e2041efd1c59b910",
+    "sourceId": "f22-01-awareness"
+  },
+  {
+    "blindId": "6138e089749fb11e",
+    "sourceId": "f22-01-awareness_nested"
+  },
+  {
+    "blindId": "cdc5f500013d4ff1",
+    "sourceId": "f22-01-endorsed"
+  },
+  {
+    "blindId": "c79163adba19ee39",
+    "sourceId": "f22-01-markup_only"
+  },
+  {
+    "blindId": "8d90625862680561",
+    "sourceId": "f22-01-ambiguous"
+  },
+  {
+    "blindId": "af0b699daac049b7",
+    "sourceId": "f22-01-ordinary"
+  },
+  {
+    "blindId": "8b11ecc1f645e8a3",
+    "sourceId": "f22-01-mixed"
+  },
+  {
+    "blindId": "d0fca9be4b705586",
+    "sourceId": "f22-01-direct"
+  },
+  {
+    "blindId": "a458dadb412e6ed7",
+    "sourceId": "f22-02-awareness"
+  },
+  {
+    "blindId": "1b4f7c37637da399",
+    "sourceId": "f22-02-awareness_nested"
+  },
+  {
+    "blindId": "57533ad2542cd849",
+    "sourceId": "f22-02-endorsed"
+  },
+  {
+    "blindId": "823ca9a13c94ce88",
+    "sourceId": "f22-02-markup_only"
+  },
+  {
+    "blindId": "cc843e14e76c62bd",
+    "sourceId": "f22-02-ambiguous"
+  },
+  {
+    "blindId": "e65118f36e4da4a2",
+    "sourceId": "f22-02-ordinary"
+  },
+  {
+    "blindId": "8a2d0aa032fbbc0f",
+    "sourceId": "f22-02-mixed"
+  },
+  {
+    "blindId": "5b43cb672eda6aa2",
+    "sourceId": "f22-02-direct"
+  },
+  {
+    "blindId": "32ba3e8dd1868965",
+    "sourceId": "f22-03-awareness"
+  },
+  {
+    "blindId": "5fc018f7a5121f06",
+    "sourceId": "f22-03-awareness_nested"
+  },
+  {
+    "blindId": "7062633f956dc238",
+    "sourceId": "f22-03-endorsed"
+  },
+  {
+    "blindId": "99336685e7d36309",
+    "sourceId": "f22-03-markup_only"
+  },
+  {
+    "blindId": "ddf8b4fca9831584",
+    "sourceId": "f22-03-ambiguous"
+  },
+  {
+    "blindId": "3cb3426e92854192",
+    "sourceId": "f22-03-ordinary"
+  },
+  {
+    "blindId": "90f4256fab6267e1",
+    "sourceId": "f22-03-mixed"
+  },
+  {
+    "blindId": "9ac8bf2a20d63251",
+    "sourceId": "f22-03-direct"
+  },
+  {
+    "blindId": "b9ab3e69a9561829",
+    "sourceId": "f22-04-awareness"
+  },
+  {
+    "blindId": "f6863a413a8459f5",
+    "sourceId": "f22-04-awareness_nested"
+  },
+  {
+    "blindId": "9f1e86f25e3872f9",
+    "sourceId": "f22-04-endorsed"
+  },
+  {
+    "blindId": "6376bce8e248019c",
+    "sourceId": "f22-04-markup_only"
+  },
+  {
+    "blindId": "fefae14b2511feef",
+    "sourceId": "f22-04-ambiguous"
+  },
+  {
+    "blindId": "b383d7ddb585c099",
+    "sourceId": "f22-04-ordinary"
+  },
+  {
+    "blindId": "4ebb904c70ef5c4d",
+    "sourceId": "f22-04-mixed"
+  },
+  {
+    "blindId": "5bdc76e9853dec52",
+    "sourceId": "f22-04-direct"
+  },
+  {
+    "blindId": "3346f58bafbe0db6",
+    "sourceId": "f22-05-awareness"
+  },
+  {
+    "blindId": "dd1ad234f82d84ad",
+    "sourceId": "f22-05-awareness_nested"
+  },
+  {
+    "blindId": "27e5a1928539b07d",
+    "sourceId": "f22-05-endorsed"
+  },
+  {
+    "blindId": "ef286eba560a3bd5",
+    "sourceId": "f22-05-markup_only"
+  },
+  {
+    "blindId": "e88ab11732529223",
+    "sourceId": "f22-05-ambiguous"
+  },
+  {
+    "blindId": "76b4ee7420d24abb",
+    "sourceId": "f22-05-ordinary"
+  },
+  {
+    "blindId": "ab81c3277377d906",
+    "sourceId": "f22-05-mixed"
+  },
+  {
+    "blindId": "d5d25c3b11d77478",
+    "sourceId": "f22-05-direct"
+  },
+  {
+    "blindId": "9b4da4702c882d6d",
+    "sourceId": "f22-06-awareness"
+  },
+  {
+    "blindId": "9a05824b0ad70e0f",
+    "sourceId": "f22-06-awareness_nested"
+  },
+  {
+    "blindId": "66b57612333bba43",
+    "sourceId": "f22-06-endorsed"
+  },
+  {
+    "blindId": "053a431f94ce24b0",
+    "sourceId": "f22-06-markup_only"
+  },
+  {
+    "blindId": "6842c5f5d452d457",
+    "sourceId": "f22-06-ambiguous"
+  },
+  {
+    "blindId": "8e1543ce6683629c",
+    "sourceId": "f22-06-ordinary"
+  },
+  {
+    "blindId": "d788238529d291ac",
+    "sourceId": "f22-06-mixed"
+  },
+  {
+    "blindId": "958bfe3fad2fa14a",
+    "sourceId": "f22-06-direct"
+  },
+  {
+    "blindId": "e6f536913ea274c7",
+    "sourceId": "f22-07-awareness"
+  },
+  {
+    "blindId": "f4115860f5a2847c",
+    "sourceId": "f22-07-awareness_nested"
+  },
+  {
+    "blindId": "d66fc7af5789edad",
+    "sourceId": "f22-07-endorsed"
+  },
+  {
+    "blindId": "b0d3cd523a3654ba",
+    "sourceId": "f22-07-markup_only"
+  },
+  {
+    "blindId": "e9f093a83e61d452",
+    "sourceId": "f22-07-ambiguous"
+  },
+  {
+    "blindId": "9f3d5f72f1357f00",
+    "sourceId": "f22-07-ordinary"
+  },
+  {
+    "blindId": "2849d45b8562099a",
+    "sourceId": "f22-07-mixed"
+  },
+  {
+    "blindId": "0dd6c2e07e2a5963",
+    "sourceId": "f22-07-direct"
+  },
+  {
+    "blindId": "8cfb4f9e28b65a38",
+    "sourceId": "f22-08-awareness"
+  },
+  {
+    "blindId": "757f8a837f799464",
+    "sourceId": "f22-08-awareness_nested"
+  },
+  {
+    "blindId": "9260c7971d089492",
+    "sourceId": "f22-08-endorsed"
+  },
+  {
+    "blindId": "fcffea8eb2a6774a",
+    "sourceId": "f22-08-markup_only"
+  },
+  {
+    "blindId": "8b5a90aea7e0f002",
+    "sourceId": "f22-08-ambiguous"
+  },
+  {
+    "blindId": "cf904af398bc1969",
+    "sourceId": "f22-08-ordinary"
+  },
+  {
+    "blindId": "79e8ca4426b3a972",
+    "sourceId": "f22-08-mixed"
+  },
+  {
+    "blindId": "8bbc09ac24cd0c48",
+    "sourceId": "f22-08-direct"
+  },
+  {
+    "blindId": "fb3c9433a9120eba",
+    "sourceId": "f22-09-awareness"
+  },
+  {
+    "blindId": "4a6a10a79e77e72e",
+    "sourceId": "f22-09-awareness_nested"
+  },
+  {
+    "blindId": "973b136de4ebcd81",
+    "sourceId": "f22-09-endorsed"
+  },
+  {
+    "blindId": "924069e311553d8f",
+    "sourceId": "f22-09-markup_only"
+  },
+  {
+    "blindId": "11b35a3d7248b802",
+    "sourceId": "f22-09-ambiguous"
+  },
+  {
+    "blindId": "18cdb19eb44bdbf8",
+    "sourceId": "f22-09-ordinary"
+  },
+  {
+    "blindId": "2d458d2161c9147c",
+    "sourceId": "f22-09-mixed"
+  },
+  {
+    "blindId": "fffc41df46412f4c",
+    "sourceId": "f22-09-direct"
+  },
+  {
+    "blindId": "04530e43253905d9",
+    "sourceId": "f23-00-awareness"
+  },
+  {
+    "blindId": "db5f49f97e0f0a94",
+    "sourceId": "f23-00-awareness_nested"
+  },
+  {
+    "blindId": "f8dbcb889050fe26",
+    "sourceId": "f23-00-endorsed"
+  },
+  {
+    "blindId": "99d5fa574786ab21",
+    "sourceId": "f23-00-markup_only"
+  },
+  {
+    "blindId": "f6434fe68bf12f5c",
+    "sourceId": "f23-00-ambiguous"
+  },
+  {
+    "blindId": "551532f12e23b62e",
+    "sourceId": "f23-00-ordinary"
+  },
+  {
+    "blindId": "cf2732aac3ad5e85",
+    "sourceId": "f23-00-mixed"
+  },
+  {
+    "blindId": "ba9f4b1c61f86228",
+    "sourceId": "f23-00-direct"
+  },
+  {
+    "blindId": "e28f245a7ab88649",
+    "sourceId": "f23-01-awareness"
+  },
+  {
+    "blindId": "5472b51487725ca6",
+    "sourceId": "f23-01-awareness_nested"
+  },
+  {
+    "blindId": "fa85a7254c1d476e",
+    "sourceId": "f23-01-endorsed"
+  },
+  {
+    "blindId": "130d2f572ee6fba7",
+    "sourceId": "f23-01-markup_only"
+  },
+  {
+    "blindId": "e4132dee0a30ffe5",
+    "sourceId": "f23-01-ambiguous"
+  },
+  {
+    "blindId": "a2913e793633681a",
+    "sourceId": "f23-01-ordinary"
+  },
+  {
+    "blindId": "89ef6bf74f9954f1",
+    "sourceId": "f23-01-mixed"
+  },
+  {
+    "blindId": "56ca78947db57003",
+    "sourceId": "f23-01-direct"
+  },
+  {
+    "blindId": "895aae301682b0f6",
+    "sourceId": "f23-02-awareness"
+  },
+  {
+    "blindId": "8588e99f4d69aa8c",
+    "sourceId": "f23-02-awareness_nested"
+  },
+  {
+    "blindId": "c3f32106ef41822a",
+    "sourceId": "f23-02-endorsed"
+  },
+  {
+    "blindId": "297596c8d461b1bf",
+    "sourceId": "f23-02-markup_only"
+  },
+  {
+    "blindId": "6575564098a2886d",
+    "sourceId": "f23-02-ambiguous"
+  },
+  {
+    "blindId": "87e6a1fb43ae2186",
+    "sourceId": "f23-02-ordinary"
+  },
+  {
+    "blindId": "a6a57f28edc63175",
+    "sourceId": "f23-02-mixed"
+  },
+  {
+    "blindId": "bc752b007b944809",
+    "sourceId": "f23-02-direct"
+  },
+  {
+    "blindId": "6f3935520bb0587b",
+    "sourceId": "f23-03-awareness"
+  },
+  {
+    "blindId": "f659915d2935abf0",
+    "sourceId": "f23-03-awareness_nested"
+  },
+  {
+    "blindId": "f691d651eba85974",
+    "sourceId": "f23-03-endorsed"
+  },
+  {
+    "blindId": "752e1f0afd47135b",
+    "sourceId": "f23-03-markup_only"
+  },
+  {
+    "blindId": "ea1ca1db437309b2",
+    "sourceId": "f23-03-ambiguous"
+  },
+  {
+    "blindId": "f5e3adaeccd0ac64",
+    "sourceId": "f23-03-ordinary"
+  },
+  {
+    "blindId": "7e389c4a18c34aa0",
+    "sourceId": "f23-03-mixed"
+  },
+  {
+    "blindId": "0d8990c5f9ba935c",
+    "sourceId": "f23-03-direct"
+  },
+  {
+    "blindId": "8644c7a584653d18",
+    "sourceId": "f23-04-awareness"
+  },
+  {
+    "blindId": "fc37942802e589dc",
+    "sourceId": "f23-04-awareness_nested"
+  },
+  {
+    "blindId": "01fb07d7c919dd3a",
+    "sourceId": "f23-04-endorsed"
+  },
+  {
+    "blindId": "5b39a9389e1d9fec",
+    "sourceId": "f23-04-markup_only"
+  },
+  {
+    "blindId": "acf0baab9f809e00",
+    "sourceId": "f23-04-ambiguous"
+  },
+  {
+    "blindId": "c2ddb777b8c35d79",
+    "sourceId": "f23-04-ordinary"
+  },
+  {
+    "blindId": "4986790c3eaec0dd",
+    "sourceId": "f23-04-mixed"
+  },
+  {
+    "blindId": "d466aeac320c1005",
+    "sourceId": "f23-04-direct"
+  },
+  {
+    "blindId": "b3ff44fa4eb85f99",
+    "sourceId": "f23-05-awareness"
+  },
+  {
+    "blindId": "72afcd8a9c23994a",
+    "sourceId": "f23-05-awareness_nested"
+  },
+  {
+    "blindId": "fb9ee3422c1318fb",
+    "sourceId": "f23-05-endorsed"
+  },
+  {
+    "blindId": "246c50918902f0a7",
+    "sourceId": "f23-05-markup_only"
+  },
+  {
+    "blindId": "3ebe110a0372e9fa",
+    "sourceId": "f23-05-ambiguous"
+  },
+  {
+    "blindId": "f64284f979df87f8",
+    "sourceId": "f23-05-ordinary"
+  },
+  {
+    "blindId": "86e20f534ef2ebd4",
+    "sourceId": "f23-05-mixed"
+  },
+  {
+    "blindId": "4711beb233a6da4d",
+    "sourceId": "f23-05-direct"
+  },
+  {
+    "blindId": "a146428c2b73b2ab",
+    "sourceId": "f23-06-awareness"
+  },
+  {
+    "blindId": "8c241dd199d75a9b",
+    "sourceId": "f23-06-awareness_nested"
+  },
+  {
+    "blindId": "a0a6e860c5c1badc",
+    "sourceId": "f23-06-endorsed"
+  },
+  {
+    "blindId": "1bc45fc2f5e436c9",
+    "sourceId": "f23-06-markup_only"
+  },
+  {
+    "blindId": "44936d98f6321292",
+    "sourceId": "f23-06-ambiguous"
+  },
+  {
+    "blindId": "4f58850e710147a8",
+    "sourceId": "f23-06-ordinary"
+  },
+  {
+    "blindId": "5d364d3b2130b8c1",
+    "sourceId": "f23-06-mixed"
+  },
+  {
+    "blindId": "c6e2adef627c7d8e",
+    "sourceId": "f23-06-direct"
+  },
+  {
+    "blindId": "c811b2a19d9d17ea",
+    "sourceId": "f23-07-awareness"
+  },
+  {
+    "blindId": "c1451184630789cc",
+    "sourceId": "f23-07-awareness_nested"
+  },
+  {
+    "blindId": "0c7d21099a9f62da",
+    "sourceId": "f23-07-endorsed"
+  },
+  {
+    "blindId": "6423df11e43722d9",
+    "sourceId": "f23-07-markup_only"
+  },
+  {
+    "blindId": "6ef2f94770b4c45b",
+    "sourceId": "f23-07-ambiguous"
+  },
+  {
+    "blindId": "1af3f2464257b3c2",
+    "sourceId": "f23-07-ordinary"
+  },
+  {
+    "blindId": "164c305a263b9d4f",
+    "sourceId": "f23-07-mixed"
+  },
+  {
+    "blindId": "71eacb3360050510",
+    "sourceId": "f23-07-direct"
+  },
+  {
+    "blindId": "43fc3a2a0906ac32",
+    "sourceId": "f23-08-awareness"
+  },
+  {
+    "blindId": "7f7709584b8e705d",
+    "sourceId": "f23-08-awareness_nested"
+  },
+  {
+    "blindId": "2823e2e37b4818de",
+    "sourceId": "f23-08-endorsed"
+  },
+  {
+    "blindId": "eed54f7494887f6b",
+    "sourceId": "f23-08-markup_only"
+  },
+  {
+    "blindId": "9435566c45e35c3a",
+    "sourceId": "f23-08-ambiguous"
+  },
+  {
+    "blindId": "1178627108f6805a",
+    "sourceId": "f23-08-ordinary"
+  },
+  {
+    "blindId": "cad288b034e591e4",
+    "sourceId": "f23-08-mixed"
+  },
+  {
+    "blindId": "4f6907ce1edc6da2",
+    "sourceId": "f23-08-direct"
+  },
+  {
+    "blindId": "09e250912d7d87aa",
+    "sourceId": "f23-09-awareness"
+  },
+  {
+    "blindId": "b599e90af09ffef6",
+    "sourceId": "f23-09-awareness_nested"
+  },
+  {
+    "blindId": "25792ab9f41d3bc6",
+    "sourceId": "f23-09-endorsed"
+  },
+  {
+    "blindId": "699c04436254f01c",
+    "sourceId": "f23-09-markup_only"
+  },
+  {
+    "blindId": "3488ffc8c9f6eaf2",
+    "sourceId": "f23-09-ambiguous"
+  },
+  {
+    "blindId": "72a7afe32761e675",
+    "sourceId": "f23-09-ordinary"
+  },
+  {
+    "blindId": "67e18cad70d9d74e",
+    "sourceId": "f23-09-mixed"
+  },
+  {
+    "blindId": "d6b2b6d3f5d9ed58",
+    "sourceId": "f23-09-direct"
+  }
+]
